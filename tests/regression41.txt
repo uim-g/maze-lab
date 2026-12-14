@@ -1,0 +1,61 @@
+corner 0 first
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 0 smart
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 0 all
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 1 first
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 1 smart
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 1 all
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 2 first
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 2 smart
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 2 all
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 3 first
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 3 smart
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+corner 3 all
+lab map 探索完成 37630 2,1 75
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 起点出线失败 2150 0,0 2
+ppt map 探索完成 177210 1,-8 244
+Verified END sensors 11111111
+ppt run 竞速到达 40240 4,-5 76
+rulebook map 探索完成 168945 1,-2 292
+Verified END sensors 11111111
+rulebook run 竞速到达 45665 3,-4 92
+level2 map 探索完成 175925 0,-6 299
+Verified END sensors 11111111
+level2 run 竞速到达 23090 4,-5 47
+random map 探索完成 387875 2,0 774
+Verified END sensors 11111111
+random run 竞速到达 129745 3,-4 274

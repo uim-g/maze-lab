@@ -1,0 +1,5 @@
+12000 layouts checked, minimum line clearance mm 170
+random map 探索完成 294480 2,0 589
+Verified END sensors 11111111
+random run 竞速到达 91970 3,-4 200
+seed 5 minimum chassis envelope clearance mm 20.000000000000018
