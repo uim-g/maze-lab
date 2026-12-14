@@ -1,0 +1,11 @@
+.DS_Store
+node_modules/
+*.log
+*.tmp
+*.o
+__pycache__/
+.cache/
+.env*
+/Phase*.html
+/MazeSimulator.html
+/sprint/*/Maze*.html

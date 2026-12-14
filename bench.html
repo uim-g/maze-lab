@@ -1,0 +1,90 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Maze Lab · 01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10161d;color:#e4edf5;font:14px system-ui}main{max-width:1380px;margin:auto;padding:22px}
+header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:18px}b{color:#62dfcb}h1{font-size:22px;margin:0}small,label,p{color:#aabcca}p{line-height:1.65}section,aside,details{border:1px solid #30404e;background:#18222d;border-radius:14px;padding:16px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:14px}button,select,input{color:inherit;background:#233344;border:1px solid #405164;padding:8px;border-radius:7px;font:inherit;accent-color:#56dac7}button,select{cursor:pointer}button:hover{border-color:#6ae1ce}#play{background:#6be3cc;color:#10222b;font-weight:bold}canvas{width:100%;display:block;margin:14px 0;border-radius:9px;background:#edf1f4}
+h3{font-size:14px;margin:0 0 12px}output,code{color:#74e4cf;font:15px monospace}input[type=range]{width:100%;margin:9px 0 14px}.row{justify-content:space-between}hr{border:0;border-top:1px solid #30404e;margin:18px 0}
+#ir{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;text-align:center}#ir div{padding:7px 0;background:#263543;border-radius:6px;font:14px monospace}#ir .on{background:#69e5cb;color:#132b2b}#ir span{display:block;font-size:11px;margin-top:6px}details{margin-top:14px}summary{cursor:pointer}#params{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px;margin:14px 0}#params input{width:100%;margin-top:4px}#metrics .row{margin:12px 0} @media(max-width:860px){.layout{grid-template-columns:1fr}main{padding:10px}}
+</style>
+<main><header><h1><b>MAZE LAB</b>　底盘与红外测试台</h1><small>PHASE 01　 /　开环测试　·　无自动循迹</small></header>
+<div class="layout"><section>
+<nav><select id="scene"><option value="cross">十字路口</option><option value="turn">左直角弯</option><option value="gap">断线 150 mm</option><option value="line">直线</option></select>
+<button id="play">运行</button><button id="one">+10 ms</button><button id="reset">复位</button><select id="rate"><option>1×</option><option>0.25×</option><option>0.1×</option></select><button id="save">导出 CSV</button></nav>
+<canvas width="1520" height="850" id="view"></canvas>
+<div class="row"><h3>八路红外　左 → 右</h3><small>数字输出（1 为黑） / 当前黑线覆盖率</small></div><div id="ir"></div>
+<p>青色虚线为驱动轴实际轨迹。画面跟随车轴平移，网格间距 50 mm。橙色圆圈为光斑，数字输出有采样延迟。</p></section>
+<aside><h3>左右电机 PWM</h3>
+<div class="row">左轮<output id="lo"></output></div><input id="l" type="range" min="-100" max="100" value="30">
+<div class="row">右轮<output id="ro"></output></div><input id="r" type="range" min="-100" max="100" value="30">
+<nav><button id="equal">同速指令</button><button id="spin">原地转</button><button id="coast">滑行</button><button id="stop">制动</button></nav>
+<p id="mode"></p><hr><h3>物理真值　<small>仅供观察</small></h3><div id="metrics"></div><hr>
+<label>起步横移 mm（正值向左）<input id="shift" type="range" min="-55" max="55" value="0"></label><div class="row"><output id="pos"></output><button id="center">居中复位</button></div>
+</aside></div>
+<details><summary>调整模型参数　·　修改后点击应用并复位</summary><p>◆ 设计值或 CAD 推算，其余为未标定估算或测试设置。质量与惯量独立。正偏差使右轮更快。</p><form id="form"><div id="params"></div><button>应用并复位</button> <button type="button" id="restore">恢复默认参数</button></form></details>
+<p>建议先把电机偏差设为 0，在十字路口观察八路全黑，再改回 3% 对比偏航。每次复位会清空记录，单次最多运行 60 秒。</p></main>
+<script>
+/*PLANT*/
+const $=id=>document.getElementById(id),ctx=$('view').getContext('2d')
+const fields={
+ mass:['质量 kg',.1,2],inertia:['偏航惯量 kg·m²',.0003,.02],track:['◆ 轮距 m',.08,.2],radius:['◆ 轮半径 m',.02,.05],load:['驱动轴承重比例',.1,1],
+ rpm:['◆ 空载 RPM',100,800],stall:['◆ 堵转力矩 N·m',.03,.4],tau:['时间常数 s',.02,.5],dead:['死区比例',0,.5],bias:['电机偏差 ±%',-30,30],volts:['电压 V',5,8.4],resistance:['内阻 Ω',0,.4],capacity:['◆ 容量 Ah',.5,8],
+ staticMu:['静摩擦系数',.01,2],slideMu:['动摩擦系数',.01,2],drag:['滚动阻力系数',0,.2],offset:['◆ 探头前距 m',.03,.15],pitch:['◆ 探头间距 m',.005,.015],height:['◆ 光学高度 m',.005,.06],threshold:['判黑阈值',0,1],spread:['通道阈值偏差',0,.3],noise:['噪声幅度',0,.5],ambient:['环境光偏移',-.5,.5],black:['黑反射率',0,1],white:['白反射率',0,1],delay:['延迟 ms',0,100],width:['◆ 线宽 m',.005,.06],seed:['随机种子',1,2147483647]}
+let p={...defaults},body,eye,floor,run=false,brake=false,rows,trail,last,remain
+const keys=Object.keys(fields)
+$('params').innerHTML=keys.map(k=>{let [name,min,max]=fields[k];return '<label>'+name+'<input required type="number" id="p_'+k+'" min="'+min+'" max="'+max+'" step="'+(['seed','delay'].includes(k)?1:'any')+'" value="'+p[k]+'"></label>'}).join('')
+$('form').onsubmit=e=>{e.preventDefault();let q=Object.fromEntries(keys.map(k=>[k,+$('p_'+k).value]));if(q.staticMu<q.slideMu||q.black>=q.white)return alert('静摩擦系数须 ≥ 动摩擦系数，黑反射率须低于白反射率');p=q;reset()}
+$('restore').onclick=()=>{$('form').reset();p={...defaults};reset()}
+function reset(){
+ run=false;remain=0;body=new Plant(p);body.y=+$('shift').value/1000;eye=new Optics(p);floor=floorRects(p,$('scene').value)
+ trail=[];rows=[];sample();draw()
+}
+function sample(){
+ eye.sample(body,floor)
+ const a=body
+ rows.push([a.tick,$('l').value,$('r').value,+brake,a.x,a.y,a.yaw,a.v,a.w,...a.omega.map(o=>o*30/PI),...a.angle,...a.slip.map(Number),a.V,a.current,...eye.bits,...eye.channels.map(z=>z.coverage),...eye.channels.map(z=>z.signal)].map(v=>typeof v==='number'?+v.toFixed(7):v).join(','))
+ if(a.tick%10===0)trail.push([a.x,a.y])
+}
+function advance(n){
+ for(let j=0;j<n&&body.tick<60000;j++){
+  body.step($('l').value/100,$('r').value/100,brake)
+  if(!(body.tick%2))sample()
+ }
+ if(body.tick>=60000)run=false
+}
+function draw(){
+ const a=body,g=ctx,x=a.x-.25,y=a.y
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1520,850)
+ g.setTransform(2000,0,0,-2000,-2000*x,425+2000*y)
+ g.fillStyle='#d4dde2'
+ for(let i=Math.floor(x*20);i<x*20+16;i++)g.fillRect(i/20,y-.22,.0006,.44)
+ for(let i=Math.floor(y*20)-5;i<y*20+5;i++)g.fillRect(x,i/20,.76,.0006)
+ g.fillStyle='#151b21';for(let [X,Y,R,T] of floor)g.fillRect(X,Y,R-X,T-Y)
+ g.strokeStyle='#00b89c';g.lineWidth=.0025;g.setLineDash([.006,.003]);g.beginPath();for(let z of trail)g.lineTo(...z);g.stroke();g.setLineDash([])
+ g.save();g.translate(a.x,a.y);g.rotate(a.yaw)
+ g.fillStyle='#3a5169aa';g.fillRect(-.035,-.05,.175,.1)
+ for(let i=0;i<2;i++){
+  let t=(i?-.5:.5)*p.track
+  g.fillStyle='#182432';g.fillRect(-p.radius,t-.013,2*p.radius,.026)
+  g.fillStyle='#93a7b5';for(let j=0;j<12;j++){let h=a.angle[i]+j*PI/6;if(Math.cos(h)>0)g.fillRect(Math.sin(h)*p.radius,t-.011,.0017,.022)}
+ }
+ g.fillStyle='#b6c6d3';g.beginPath();g.arc(.121,0,.009,0,2*PI);g.fill()
+ g.fillStyle='#69e5cb';g.fillRect(-.001,-.05,.002,.1);g.beginPath();g.moveTo(.05,0);g.lineTo(.025,.014);g.lineTo(.025,-.014);g.fill();g.restore()
+ eye.channels.forEach((z,i)=>{g.beginPath();g.arc(z.x,z.y,eye.radius,0,2*PI);g.fillStyle=eye.bits[i]?'#56ffd4':'#fff9';g.fill();g.strokeStyle='#ee8b26';g.lineWidth=.001;g.stroke()})
+ $('ir').innerHTML=eye.channels.map((z,i)=>'<div class="'+(eye.bits[i]?'on':'')+'">'+eye.bits[i]+'<span>'+Math.round(z.coverage*100)+'%</span></div>').join('')
+ $('metrics').innerHTML=Object.entries({'时间 s':(a.tick/1000).toFixed(3),'轮速 RPM':a.omega.map(o=>(o*30/PI).toFixed(1)).join(' / '),'速度 m/s':a.v.toFixed(3),'航向 °':(a.yaw*180/PI).toFixed(1),'X / Y mm':[a.x,a.y].map(v=>Math.round(v*1000)).join(' / '),'轮胎状态':a.slip.map(v=>v?'滑动':'滚动').join(' / '),'电压 V / 电流 A':a.V.toFixed(2)+' / '+a.current.toFixed(2)}).map(([k,v])=>'<div class="row"><label>'+k+'</label><code>'+v+'</code></div>').join('')
+ $('play').textContent=run?'暂停':'运行';$('lo').value=$('l').value+'%';$('ro').value=$('r').value+'%';$('pos').value=$('shift').value+' mm'
+ $('mode').textContent=brake?'主动制动中，调节 PWM 可解除': '正值前进，负值倒车。制动后需继续运行才能观察停车过程。'
+}
+$('play').onclick=()=>{if(body.tick>=60000)reset();run=!run;last=performance.now();draw()}
+$('one').onclick=()=>{run=false;advance(10);draw()}
+$('reset').onclick=$('scene').onchange=$('shift').oninput=reset
+$('center').onclick=()=>{$('shift').value=0;reset()}
+$('l').oninput=$('r').oninput=()=>{brake=false;draw()}
+for(let [id,l,r] of [['equal',30,30],['spin',-25,25],['coast',0,0],['stop',0,0]])$(id).onclick=()=>{$('l').value=l;$('r').value=r;brake=id==='stop';draw()}
+$('save').onclick=()=>{
+ const head='ms,left_pct,right_pct,brake,x_m,y_m,yaw_rad,v_m_s,yaw_rad_s,left_rpm,right_rpm,left_rad,right_rad,slip_l,slip_r,V,A,'+['IR','coverage','signal'].flatMap(k=>eye.bits.map((_,i)=>k+(i+1))).join(',')
+ let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([[head,...rows].join('\n')],{type:'text/csv'}));link.download='phase1-'+$('scene').value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
+}
+function frame(now){if(run){remain+=Math.max(0,Math.min(100,now-last))*parseFloat($('rate').value);let n=Math.floor(remain);remain-=n;advance(n);draw()}last=now;requestAnimationFrame(frame)}
+reset();requestAnimationFrame(frame)
+</script></html>

@@ -1,0 +1,16 @@
+PASS straight, x m 0.6055572786123226
+PASS no slip wheel travel
+PASS dead zone
+PASS reverse
+PASS motor mismatch, y mm 2.1563478794651165
+PASS pivot
+PASS low voltage
+PASS slip
+PASS brake vs coast, travel mm 35.27120647666982 61.934374318326824
+PASS cross
+PASS gap
+PASS turn: no automatic steering
+PASS deterministic batching
+PASS sensor delay
+PASS centered
+PASS partial optical coverage
