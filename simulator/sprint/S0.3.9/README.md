@@ -11,4 +11,4 @@
 
 五种场景均用种子 5，轮径差为 0、±2、±4 mm，陀螺零偏为 −1、0.35、1 °/s，不叠加随机故障。75 组全部完成探图和标定竞速。轮径差绝对误差中位数 0.052 mm，最大 0.206 mm。零偏绝对误差中位数 0.0645 °/s，最大 0.402 °/s。未应用自动标定的常规竞速 84/84。持续打滑、漏计及轮距误差可能污染估计，实车精度未知。
 
-在 maze_simulator_new 下执行 node sprint/S0.3.9/check.cjs lab ppt level2 rulebook random 可复测。
+在 simulator 下执行 node sprint/S0.3.9/check.cjs lab ppt level2 rulebook random 可复测。

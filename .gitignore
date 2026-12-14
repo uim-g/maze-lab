@@ -6,6 +6,6 @@ node_modules/
 __pycache__/
 .cache/
 .env*
-/Phase*.html
-/MazeSimulator.html
-/sprint/*/Maze*.html
+/simulator/Phase*.html
+/simulator/MazeSimulator.html
+/simulator/sprint/*/Maze*.html

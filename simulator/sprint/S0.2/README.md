@@ -25,4 +25,4 @@
 
 ## 复现
 
-在 maze_simulator_new 下运行 node sprint/S0.2/compile.cjs（需要 clang++，已附 Wasm 可跳过），再运行 node sprint/S0.2/build.cjs。运行 node sprint/S0.2/maps.cjs 生成临时地图缓存 ../maps02.json，然后 node sprint/S0.2/test.cjs base 35-0.18-58。results.csv 保留全部 30 组配置，case 依次为前探距离、差速修正、半径。失败行 time_s 是停止时刻，不能算作完赛成绩。
+在 simulator 下运行 node sprint/S0.2/compile.cjs（需要 clang++，已附 Wasm 可跳过），再运行 node sprint/S0.2/build.cjs。运行 node sprint/S0.2/maps.cjs 生成临时地图缓存 ../maps02.json，然后 node sprint/S0.2/test.cjs base 35-0.18-58。results.csv 保留全部 30 组配置，case 依次为前探距离、差速修正、半径。失败行 time_s 是停止时刻，不能算作完赛成绩。

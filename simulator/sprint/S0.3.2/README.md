@@ -27,4 +27,4 @@
 - 修正同路段反复退回。同节点同向且相距 120 mm 内最多两次回退恢复，仍未通过则停车。侧支要求最外侧探头确认。差速弯后扫线失败不再继续盲退。竞速时对比陀螺和编码器 100 ms 内航向增量，相差超过 0.24 rad，或全白时超过 0.15 rad，停车。阈值为实验值。初版发现的 80 mm 缺口循环、探头偏移错转和两例竞速越界在本轮未重现。
 - 原 84 组开发场景探图和竞速全部完成，累计 3021.425 s 和 1578.000 s。训练场 50 次暂时全白均完成探图与无故障复跑，10 次持续全白均停车。Chrome 离线验证 25 mm 缺口，探图 7.240 s，竞速 5.135 s，重载竞速记录后六个导出文件相同。未使用留出集或实体车。
 
-从 maze_simulator_new 执行 node sprint/S0.3.2/build.cjs 构建。执行 node sprint/S0.3.2/stress.cjs lab level2 ppt rulebook 复跑环境测试。test.cjs .16-30 -3 80 复跑常规组，loss.cjs 与 critical.cjs 复跑八路全白组。下一步优先研究航向异常出现时如何提前降速，避免带着定位误差冲入路口。
+从 simulator 执行 node sprint/S0.3.2/build.cjs 构建。执行 node sprint/S0.3.2/stress.cjs lab level2 ppt rulebook 复跑环境测试。test.cjs .16-30 -3 80 复跑常规组，loss.cjs 与 critical.cjs 复跑八路全白组。下一步优先研究航向异常出现时如何提前降速，避免带着定位误差冲入路口。

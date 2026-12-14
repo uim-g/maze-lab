@@ -33,4 +33,4 @@
 
 reg.csv 的 previous 是旧版竞速秒数，stress.csv 的 previous 是旧版同扰动竞速状态。stress.csv 中 recovery、margin_mm 和 slip_ms 为探图指标，race_s、adaptive_events 为同扰动竞速指标，未完赛行的时间只表示中止时刻。统计时不要把失败算作更快完赛。
 
-在 maze_simulator_new 下运行 node sprint/S0.3.3/build.cjs。测试脚本在同一版本目录，参数为 stress.cjs lab level2 ppt rulebook 和 test.cjs .16-30 -3 80。另运行 loss.cjs、critical.cjs 复核全白组。构建使用既有稳定版和早期 Sprint 源码。
+在 simulator 下运行 node sprint/S0.3.3/build.cjs。测试脚本在同一版本目录，参数为 stress.cjs lab level2 ppt rulebook 和 test.cjs .16-30 -3 80。另运行 loss.cjs、critical.cjs 复核全白组。构建使用既有稳定版和早期 Sprint 源码。

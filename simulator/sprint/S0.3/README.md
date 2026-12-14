@@ -6,4 +6,4 @@
 
 26 组配置 × 84 图。四张固定图加随机 1–80，13–80 含车况扰动，共用同一组已探地图。选定组 84/84，全部缩时。累计 1655.190 → 1578.000 s，减少 4.66%。中位 16.500 → 15.850 s，P90 37.535 → 35.750 s。累计仿真打滑标记 125 → 579 ms。相对稳定版 2503.150 s 缩短 36.96%。这是开发集结果，未使用 101–200 验证集或实体车。Chrome 断网训练场 4.935 s。计时至终点确认后的控制器到达事件，非实车完全停稳时间。
 
-在 maze_simulator_new 目录执行 node sprint/S0.3/build.cjs 构建。已附 Wasm，若修改 C++ 则先运行同目录 compile.cjs。先执行 node sprint/S0.2/maps.cjs，再执行 node sprint/S0.3/test.cjs 0.9-2.2-1.8-130-0.1。results.csv 的 case 顺序为速度上限、加速、规划减速度、预留毫米、起步速度。base_s 为 S0.2。失败行 time_s 为中止时间。
+在 simulator 目录执行 node sprint/S0.3/build.cjs 构建。已附 Wasm，若修改 C++ 则先运行同目录 compile.cjs。先执行 node sprint/S0.2/maps.cjs，再执行 node sprint/S0.3/test.cjs 0.9-2.2-1.8-130-0.1。results.csv 的 case 顺序为速度上限、加速、规划减速度、预留毫米、起步速度。base_s 为 S0.2。失败行 time_s 为中止时间。

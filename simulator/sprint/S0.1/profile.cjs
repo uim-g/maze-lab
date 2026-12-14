@@ -1,4 +1,4 @@
-// Run from maze_simulator_new. Instrument the simulation clock only.
+// Run from simulator. Instrument the simulation clock only.
 const fs=require('fs'),assert=require('assert/strict'),upgrade=require('../../v8/upgrade.cjs')
 const core=require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')
 const source=upgrade(core).replace('let peak=0','let ms={},turns=0;let peak=0').replace('advanceSix(a,cpu,eye,floor,pilot,c)\n  travel',`const state=pilot.state

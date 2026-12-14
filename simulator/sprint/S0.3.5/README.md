@@ -28,4 +28,4 @@
 
 reg、stress、mix 为新版明细。edge、angle、fresh 含两版对照。mix 从 2289302996 起，fresh 从 49300 起，各 10 个种子 × 5 张图，六项混合每分钟 30 次、每次 0.5 秒。critical 和 loss 合计 50 次短时失读均完成探图及复跑，10 次持续失读停车。单项故障仍有 7 次越界和 1 次误判终点，新种子探图也有退步。实车建议先低速记录八路掩码、时间戳、双轮里程和陀螺仪角速度，核对斜入时差和转弯过冲。
 
-在 maze_simulator_new 根目录执行 node sprint/S0.3.5/build.cjs 构建，执行 node sprint/S0.3.5/angle.cjs 输出两版对照。
+在 simulator 根目录执行 node sprint/S0.3.5/build.cjs 构建，执行 node sprint/S0.3.5/angle.cjs 输出两版对照。

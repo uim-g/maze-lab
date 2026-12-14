@@ -1,5 +1,6 @@
 #!/bin/sh
 set -eu
+cd "$(dirname "$0")"
 node build.cjs
 node phase2.cjs
 for n in 3 4 41 42 43 5 6 61 7 8 9

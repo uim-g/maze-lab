@@ -1,6 +1,6 @@
 # Maze Lab · Phase 1
 
-双击 Phase1.html，离线运行。当前仅包含开环物理与光学测试。下一阶段须等待用户确认。原项目保留，目标目录 maze_simulator_new。
+双击 Phase1.html，离线运行。当前仅包含开环物理与光学测试。下一阶段须等待用户确认。原项目保留，目标目录 simulator。
 
 ## 检查步骤
 

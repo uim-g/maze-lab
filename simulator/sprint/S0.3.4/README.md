@@ -16,4 +16,4 @@
 
 84 组常规竞速全部通过，累计 1578.290 s。231 组单项环境试验有 216 次完成探图，重复扰动后 193 次竞速到达。另有 50 次短时全白后可完成探图和无故障竞速，10 次持续全白停车。Chrome 离线 Rule Book 示例 29.300 s 到达，15.710 s 进入陀螺搜线，15.725 s 已确认中间信号，未走完整个扫描范围。导出与重载的六份文件一致。
 
-在 maze_simulator_new 目录运行 node sprint/S0.3.4/build.cjs 构建。node sprint/S0.3.4/mix.cjs 10 lab ppt rulebook level2 random 重跑混合组。mix.csv 的 gyroScans 只计探图事件，空白表示未获得可竞速地图。reg.csv 和 stress.csv 是常规与环境组，critical.csv 和 loss.csv 是固定时刻全白组。
+在 simulator 目录运行 node sprint/S0.3.4/build.cjs 构建。node sprint/S0.3.4/mix.cjs 10 lab ppt rulebook level2 random 重跑混合组。mix.csv 的 gyroScans 只计探图事件，空白表示未获得可竞速地图。reg.csv 和 stress.csv 是常规与环境组，critical.csv 和 loss.csv 是固定时刻全白组。

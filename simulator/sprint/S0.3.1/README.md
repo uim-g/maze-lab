@@ -8,4 +8,4 @@
 
 闭环训练场十个时刻注入八路同时固定白。每时刻 40、120、300、700、1500 ms 各一次，50/50 探图后关闭故障按保存地图竞速到达。每时刻另测 30 s 全白，10/10 丢线停车。仅验证电子失读，不能代表实体横向偏出、光照和轮胎打滑的恢复概率。初版曾有 11 次恢复后竞速失败，回退重读修正后在同一批用例复测。
 
-从 maze_simulator_new 执行 node sprint/S0.3.1/build.cjs。测试命令为 node sprint/S0.3.1/test.cjs .16-30 -3 80，基准将 .16-30 换成 base。运行 loss.cjs、critical.cjs 分别重现直道和关键位置失读。replay_status 是故障关闭后独立竞速结果。记录文件仅限本版复算。
+从 simulator 执行 node sprint/S0.3.1/build.cjs。测试命令为 node sprint/S0.3.1/test.cjs .16-30 -3 80，基准将 .16-30 换成 base。运行 loss.cjs、critical.cjs 分别重现直道和关键位置失读。replay_status 是故障关闭后独立竞速结果。记录文件仅限本版复算。

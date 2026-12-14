@@ -1,6 +1,6 @@
 # Maze Lab 8｜使用与验收
 
-双击 MazeSimulator.html，推荐在支持 WebGL 2 的 Chrome 中打开。模型和控制器已内嵌，可离线用。Mac 上也可以双击 Start Simulator.command，以 Python 3 在本机随机端口预览单页，终端按 Ctrl+C 停止。修改源码后需重新构建并刷新。
+下载并双击 [Phase8.html](https://github.com/uim-g/maze-lab/releases/download/v0.8.0-phase8/Phase8.html)，推荐在支持 WebGL 2 的 Chrome 中打开。模型和控制器已内嵌，可离线用。修改源码后需重新构建并刷新。
 
 ## 第一次运行
 
