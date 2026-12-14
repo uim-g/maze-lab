@@ -1,0 +1,8 @@
+<div id="desk">
+<div class="row"><b>时间轴</b><output id="cursor"></output><button id="replay">回放</button><button id="live">回到末尾</button><button id="fork">从此分支</button><button id="undo">返回原分支</button></div>
+<input id="timeline" type="range" min="0" max="0" step="1" value="0">
+<nav><button id="ms">+1 ms</button><button id="loop">下一控制周期</button><select id="jump"><option value="">跳至事件</option></select><small id="notice"></small></nav>
+<hr><div class="row"><b>实时示波器</b><select id="group"></select><select id="span"><option value="500">0.5 s</option><option value="2000" selected>2 s</option><option value="10000">10 s</option><option value="60000">60 s</option></select></div>
+<canvas id="scope" width="1200" height="320"></canvas><nav id="legend"></nav>
+<p id="hint">悬停读数，点击定位。回看时可创建分支再改 PID。</p>
+</div>
