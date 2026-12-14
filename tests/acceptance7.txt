@@ -1,0 +1,30 @@
+black 探索完成 11.145
+white 探索完成 11.125
+offset 探索完成 11.125
+tilt 探索完成 11.125
+motor 探索完成 11.11
+mu 探索完成 11.125
+loss 反馈异常 1 1.105
+drift 探索完成 11.125
+sag 探索完成 11.13
+fade 探索完成 12.12
+glare 探索完成 12.12
+No fault baseline passed
+12.066666666666666 [
+  {
+    type: 'motor',
+    channel: 1,
+    value: 30,
+    at: 2545,
+    duration: 500,
+    random: true
+  },
+  {
+    type: 'motor',
+    channel: 1,
+    value: 30,
+    at: 4549,
+    duration: 500,
+    random: true
+  }
+]
