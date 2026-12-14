@@ -14,7 +14,18 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 [Interactive viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/robot_3mf_viewer.html) · [Assembly 3MF](hardware/mechanical/cad/output/maze_robot_assembly.3mf) · [13 part files](hardware/mechanical/cad/output/parts/) · [CAD source and checks](hardware/mechanical/cad/)
 
-The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the viewer, drag to orbit and scroll to zoom. Move the explosion slider to separate the decks. **隐藏顶层** hides the upper deck and electronics. **全部显示** restores them.
+The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the viewer, drag to orbit and scroll to zoom. Move the explosion slider to separate the decks. **隐藏顶层** *(Hide upper deck)* hides the upper deck and electronics. **全部显示** *(Show all)* restores them.
+
+### Hardware overview
+
+| Subsystem | Selected Component / Target Spec | Notes |
+| :--- | :--- | :--- |
+| **Chassis & Envelope** | Custom double-deck Black PETG (`100 mm` plate width, `4× M3×30 mm` brass standoffs) | CAD envelope **`155 × 175 × 69.27 mm`** (rule limit `230 × 230 × 100 mm`; physical height with wiring to be verified) |
+| **Controller** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on custom 2-layer carrier PCB (`72 × 54 mm`) | Socketed on `2.54 mm` female headers; separate NVS map slots planned for Level 1 & Level 2 |
+| **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `84.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
+| **Drive & Encoders** | **2× XTARK MC310** (`7.4 V`, `450 RPM`, `1:20`, 13-line Hall) + `65 × 26 mm` rubber tires | `129 mm` wheel track; `1040 counts/rev` (`~0.20 mm/count`), XTARK `2 mm` steel U-bracket |
+| **Motor Driver** | **XTARK AT8236 (`TK-MD320A V2.0`)** dual-channel driver | Onboard `5V/5A` + `3.3V` regulators, native `3.3V` encoder ports, master switch & `VIN` sense |
+| **IMU & Power** | **GY-521 MPU6050** (I²C `0x68`) + **2S EVE 18650** (`3500 mAh 3C`, underslung quick-swap) | Front **Zave `CY-12A`** ball caster for three-point contact; all physical specs await bench calibration |
 
 For offline use, open the HTML link above, choose **Download raw file** on GitHub and double-click the saved file in a recent WebGL 2 browser. The model and rendering libraries are embedded. Geometry checks passed. Physical fit and printing tolerances still need testing.
 
@@ -64,6 +75,22 @@ Use **Hide panel** to widen the view on desktop. The appearance menu follows the
 ![Completed race and the last two seconds of wheel speed](docs/ui/en/race.png)
 
 Here the route panel estimates **4.79 s** for 1.4 m and one turn using baseline speeds. The race timeline ends at **5.015 s**. Use the measured time for comparisons. Unexplored exits mean a shorter route may still exist.
+
+#### Exploration strategies compared
+
+All seven strategies govern **unknown-maze exploration** only; once a goal is confirmed, racing always runs Dijkstra over the observed graph (state = junction + incoming heading). Simulated benchmark below uses **30 random layouts** under a first-arrival stop (`480 s` mapping budget, `0.25 m/s` explore / `0.55 m/s` sprint, see [`simulator/tests/compare43.csv`](simulator/tests/compare43.csv)):
+
+| Strategy | Decision Rule (Plain Summary) | Loop-Safe | 30-Map Simulated Result | Recommended Use |
+| :--- | :--- | :---: | :--- | :--- |
+| **Left hand (LSRB)** | Always pick Left → Straight → Right → Back | No | Baseline reference | Simple acyclic maps / fallback |
+| **DFS** | Follow an untried branch to the end, then backtrack | Yes | Baseline reference | Basic graph-traversal check |
+| **Nearest frontier** | Go to the closest unexplored junction from current pose | Yes | Minimal backtracking, ignores center | Full-coverage sweeping |
+| **Hybrid** *(default)* | Nearest frontier + attraction toward central goal region | Yes | **30/30 finished, `36.3 s` median map, 26/30 shortest** | **Default match baseline** (fast & reliable) |
+| **Flood Fill** | Optimistic grid distance from central entrances; recomputes on blocks | Yes | Goal-directed classic reference | Standard maze benchmark |
+| **A* Frontier** | Minimize `start → exit` known cost + optimistic remaining distance | Yes | 22/30 finished (`8` timeouts), **22/22 shortest** | Shortest-distance focus without tight budget |
+| **Adaptive** | Shifts from route-quality focus to nearby exits as budget tightens | Yes | **30/30 finished, `134.4 s` median map, 29/30 shortest** | When extra mapping time is available |
+
+Both **Hybrid** and **Adaptive** achieved the same median sprint time (`29.92 s`) on the 30-map set, so **Hybrid** remains the default for the shared 30-minute match clock.
 
 <a name="trace"></a>
 
