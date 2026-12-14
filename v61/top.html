@@ -1,0 +1,11 @@
+<details class="lab6" id="faultPanel"><summary>01　随机故障　·　<output id="summary61">关闭</output></summary>
+<nav><label><input type="checkbox" id="enable61"> 启用随机注入</label>
+<button id="all61">全选</button><button id="none61">清空选择</button></nav>
+<div id="types61"></div>
+<nav><label>平均频率 <input type="number" id="rate61" min=".1" max="120" step="any" value="6" required> 次 / 分钟</label>
+<output id="pace61"></output>
+<label>每次持续 <input id="dur61" type="number" min=".001" max="60" step="any" value="0.5" required> s</label>
+<label>强度 <select id="scale61"><option value=".5">轻度</option><option selected value="1">标准</option><option value="1.5">强烈</option></select></label>
+<label>故障种子 <input id="seed61" type="number" min="0" max="4294967295" value="42" required style="width:120px"></label><button id="shuffle61">换种子</button></nav>
+<small>频率由所有勾选项共享，按仿真时间随机触发。每次等概率抽取一项，侧别或探头随机。相同种子可复现。</small>
+<details><summary>高级 · 定时故障与初始偏航</summary>
