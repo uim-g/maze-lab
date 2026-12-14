@@ -1,0 +1,8 @@
+const sim=require('./nav42.cjs'),assert=require('node:assert/strict')
+let p=sim('random',null,{speed:.03,stop:'all',seed:5})
+assert(p.time>600000&&p.success)
+let timed=sim('lab',null,{budgetMs:12500})
+assert(timed.time===12500&&timed.graph.goals.length)
+assert(sim('lab',timed.graph,{budgetMs:12500}).success)
+let loop=sim('lab',null,{strategy:'lsrb',stop:'all'})
+console.log(loop.log.filter(e=>e.msg.includes('无进展')))

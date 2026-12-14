@@ -1,0 +1,6 @@
+4002 events retained
+repeated loop replanned after 20 traversals
+26 known links without repeats: no false alarm
+lab map 探图预算用完 11000 4,-2 22
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23

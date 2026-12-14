@@ -1,0 +1,6 @@
+random map 探索完成 739185 2,0 589
+lab map 探图预算用完 12500 4,-3 26
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 43435 2,0 83
+[]

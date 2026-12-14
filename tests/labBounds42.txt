@@ -1,0 +1,37 @@
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 36035 2,0 70
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 43035 1,-2 82
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 36035 2,0 70
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 43035 1,-2 82
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 36035 2,0 70
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 43035 1,-2 82
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 11125 4,-3 23
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 36035 2,0 70
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+lab map 探索完成 43035 1,-2 82
+Verified END sensors 11111111
+lab run 竞速到达 9675 4,-3 23
+minimum fixed track line clearance mm 170 lab chassis clearance mm 20
