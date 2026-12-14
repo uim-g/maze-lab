@@ -1,4 +1,4 @@
-[中文版 README](./README_CN.md)
+**[Run Maze Lab online](https://uim-g.github.io/maze-lab-simulator/)** · [中文版 README](./README_CN.md)
 
 # Maze Lab
 

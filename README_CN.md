@@ -1,4 +1,4 @@
-[English README](./README.md)
+**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab-simulator/)** · [English README](./README.md)
 
 # Maze Lab
 
