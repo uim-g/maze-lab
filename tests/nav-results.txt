@@ -1,0 +1,10 @@
+lab map 探索完成 39240 2,1 68
+lab run 竞速到达 10070 4,-4 22
+ppt map 探索完成 175735 1,-8 240
+ppt run 竞速到达 39905 4,-5 75
+rulebook map 探索完成 167520 1,-2 288
+rulebook run 竞速到达 45530 3,-4 91
+level2 map 探索完成 174105 0,-6 292
+level2 run 竞速到达 22835 4,-5 46
+random map 探索完成 436990 2,0 856
+random run 竞速到达 147290 4,-4 309
