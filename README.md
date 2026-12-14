@@ -29,6 +29,15 @@ The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the
 
 For offline use, open the HTML link above, choose **Download raw file** on GitHub and double-click the saved file in a recent WebGL 2 browser. The model and rendering libraries are embedded. Geometry checks passed. Physical fit and printing tolerances still need testing.
 
+## Engineering guides
+
+| Guide | What you can check |
+|---|---|
+| [Bill of materials](hardware/BOM.md) | Quantities for one robot, part variants and substitution checks |
+| [Hardware design](hardware/electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
+| [System architecture](docs/ARCHITECTURE.md) | Sensor and control timing, data flow and calibration measurements |
+| [Engineering record](docs/development/README.md) | Paired tests, failure cases and reproducible CAD comparisons |
+
 ## Run offline
 
 [Download MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/latest/download/MazeLab-Apple-Dark.html) and double-click the saved file in a WebGL 2 browser. The controller, Three.js, assembly and logos are embedded. No server or package installation is required.

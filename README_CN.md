@@ -29,6 +29,15 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 离线使用时，打开上方 HTML 链接，在 GitHub 点击 **Download raw file**，双击下载的文件，用支持 WebGL 2 的新版浏览器打开。模型和渲染库全部内嵌。数字几何检查已通过，实体装配与打印公差仍需验证。
 
+## 工程文档
+
+| 文档 | 内容 |
+|---|---|
+| [物料清单](hardware/BOM_CN.md) | 单车用量、零件选型与替换核查 |
+| [硬件设计](hardware/electronics/DESIGN_CN.md) | 双层布局、信号方向、供电域和装配净空 |
+| [系统架构](docs/ARCHITECTURE_CN.md) | 采样与控制时序、数据流和标定测量 |
+| [开发记录](docs/development/README_CN.md) | 配对试验、失败案例与 CAD 复核方法 |
+
 ## 离线运行
 
 [下载 MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/latest/download/MazeLab-Apple-Dark.html)，保存后双击，用支持 WebGL 2 的浏览器打开。控制器、Three.js、三维装配和徽标均已内嵌，无需服务器或安装依赖。
