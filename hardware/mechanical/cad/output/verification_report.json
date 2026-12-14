@@ -1,0 +1,217 @@
+{
+  "status": "PASS",
+  "passed": 14,
+  "expected": 14,
+  "files": {
+    "01_bottom_plate.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        100.0,
+        175.0,
+        9.0
+      ],
+      "instanced_triangles": 8554,
+      "unique_triangles": 8554,
+      "mesh_objects": 1,
+      "materials": 1
+    },
+    "02_top_plate.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        100.0,
+        175.0,
+        6.0
+      ],
+      "instanced_triangles": 5294,
+      "unique_triangles": 5294,
+      "mesh_objects": 1,
+      "materials": 1
+    },
+    "03_motor_mc310.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        24.8,
+        24.8,
+        58.4
+      ],
+      "instanced_triangles": 6884,
+      "unique_triangles": 6884,
+      "mesh_objects": 25,
+      "materials": 9
+    },
+    "04_u_bracket.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        102.0,
+        25.0,
+        30.0
+      ],
+      "instanced_triangles": 5056,
+      "unique_triangles": 5056,
+      "mesh_objects": 5,
+      "materials": 1
+    },
+    "05_wheel_65mm.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        65.0,
+        65.0,
+        26.0
+      ],
+      "instanced_triangles": 25952,
+      "unique_triangles": 25952,
+      "mesh_objects": 14,
+      "materials": 3
+    },
+    "06_caster_cy12a.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        47.0,
+        27.4,
+        15.0
+      ],
+      "instanced_triangles": 12168,
+      "unique_triangles": 12168,
+      "mesh_objects": 4,
+      "materials": 3
+    },
+    "07_ir_sensor_8ch.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        91.11,
+        36.5,
+        13.5
+      ],
+      "instanced_triangles": 18088,
+      "unique_triangles": 18088,
+      "mesh_objects": 246,
+      "materials": 13
+    },
+    "08_motor_driver_at8236.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        70.5,
+        58.7,
+        13.028
+      ],
+      "instanced_triangles": 35800,
+      "unique_triangles": 35800,
+      "mesh_objects": 216,
+      "materials": 18
+    },
+    "09_custom_carrier_pcb.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        72.0,
+        54.0,
+        14.158
+      ],
+      "instanced_triangles": 65076,
+      "unique_triangles": 65076,
+      "mesh_objects": 326,
+      "materials": 13
+    },
+    "10_esp32_s3_devkit.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        63.45,
+        28.5,
+        10.58
+      ],
+      "instanced_triangles": 25560,
+      "unique_triangles": 25560,
+      "mesh_objects": 248,
+      "materials": 13
+    },
+    "11_mpu6050_gy521.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        21.0,
+        16.0,
+        8.335
+      ],
+      "instanced_triangles": 7096,
+      "unique_triangles": 7096,
+      "mesh_objects": 80,
+      "materials": 8
+    },
+    "12_battery_2s_18650.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        77.0,
+        41.0,
+        20.45
+      ],
+      "instanced_triangles": 11880,
+      "unique_triangles": 11880,
+      "mesh_objects": 22,
+      "materials": 4
+    },
+    "13_standoffs_fasteners.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        20.14,
+        6.35085,
+        30.0
+      ],
+      "instanced_triangles": 3392,
+      "unique_triangles": 3392,
+      "mesh_objects": 5,
+      "materials": 2
+    },
+    "maze_robot_assembly.3mf": {
+      "status": "PASS",
+      "size_mm": [
+        155.0,
+        175.0,
+        69.27
+      ],
+      "instanced_triangles": 324580,
+      "unique_triangles": 236432,
+      "mesh_objects": 1210,
+      "materials": 37
+    }
+  },
+  "assembly": {
+    "bounds_mm": [
+      [
+        -77.5,
+        -35.0,
+        0.0
+      ],
+      [
+        77.5,
+        140.0,
+        69.27
+      ]
+    ],
+    "ground_z_mm": {
+      "Left 65 mm wheel": 0.0,
+      "Right 65 mm wheel": 0.0,
+      "CY-12A caster": 0.0
+    },
+    "top_deck_over_motor_z_mm": 2.6,
+    "motor_to_motor_x_mm": 3.2,
+    "battery_signed_axis_gaps_mm": {
+      "Left MC310 motor": [
+        -36.9,
+        2.6,
+        -17.85
+      ],
+      "Right MC310 motor": [
+        -36.9,
+        2.6,
+        -17.85
+      ],
+      "YB-MUX04-2.0 infrared sensor": [
+        -84.055,
+        2.0,
+        4.05
+      ]
+    },
+    "battery_over_bottom_deck_z_mm": 9.55,
+    "driver_to_carrier_y_mm": 35.65,
+    "deck_datums_and_apertures": "PASS"
+  },
+  "failures": []
+}

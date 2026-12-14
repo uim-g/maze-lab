@@ -1,4 +1,4 @@
-**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · [English README](./README.md)
+**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · **[查看 3D 装配](https://uim-g.github.io/maze-lab/cad/)** · [English README](./README.md)
 
 # Maze Lab
 
@@ -7,6 +7,16 @@
 IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 循迹迷宫机器人项目。可直接查看[仿真工程](simulator/)或[实车固件进度](firmware/)。
+
+## 底盘与三维装配
+
+[![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
+
+[在线查看](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/robot_3mf_viewer.html) · [3MF 总装](hardware/mechanical/cad/output/maze_robot_assembly.3mf) · [13 类零件](hardware/mechanical/cad/output/parts/) · [CAD 源码与验证](hardware/mechanical/cad/)
+
+展示图中的线缆为示意，3MF 总装不含线缆。打开查看器，拖动旋转、滚轮缩放。拖动爆炸图滑块分离上下层，点 **隐藏顶层** 查看底盘内部，再点 **全部显示** 恢复。
+
+离线使用时，打开上方 HTML 链接，在 GitHub 点击 **Download raw file**，双击下载的文件，用支持 WebGL 2 的新版浏览器打开。模型和渲染库全部内嵌。数字几何检查已通过，实体装配与打印公差仍需验证。
 
 ## 离线运行
 
@@ -139,6 +149,7 @@ sh simulator/rebuild.sh
 
 | 路径 | 内容 |
 |---|---|
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | 参数化建模、3MF 零件、总装与离线查看器 |
 | [simulator/](simulator/) | 仿真源码、构建脚本和[离线成品](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | 浏览器使用的 C++ 与 WASM 控制器 |
 | [simulator/sprint/](simulator/sprint/) | 竞速实验、性能数据和最新界面 |

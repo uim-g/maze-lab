@@ -1,4 +1,4 @@
-**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · [中文版 README](./README_CN.md)
+**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · **[Explore 3D assembly](https://uim-g.github.io/maze-lab/cad/)** · [中文版 README](./README_CN.md)
 
 # Maze Lab
 
@@ -7,6 +7,16 @@
 IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 A line-maze robotics project. Start with the [simulator](simulator/) or check [robot firmware status](firmware/).
+
+## Chassis and 3D assembly
+
+[![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
+
+[Interactive viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/robot_3mf_viewer.html) · [Assembly 3MF](hardware/mechanical/cad/output/maze_robot_assembly.3mf) · [13 part files](hardware/mechanical/cad/output/parts/) · [CAD source and checks](hardware/mechanical/cad/)
+
+The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the viewer, drag to orbit and scroll to zoom. Move the explosion slider to separate the decks. **隐藏顶层** hides the upper deck and electronics. **全部显示** restores them.
+
+For offline use, open the HTML link above, choose **Download raw file** on GitHub and double-click the saved file in a recent WebGL 2 browser. The model and rendering libraries are embedded. Geometry checks passed. Physical fit and printing tolerances still need testing.
 
 ## Run offline
 
@@ -139,6 +149,7 @@ sh simulator/rebuild.sh
 
 | Path | Contents |
 |---|---|
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | Parametric models, 3MF parts, assembly and offline viewer |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | C++ and WASM controller for the browser |
 | [simulator/sprint/](simulator/sprint/) | Racing experiments, performance records and current UI |
