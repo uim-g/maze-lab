@@ -1,0 +1,15 @@
+const fs=require('fs')
+require('./build8.cjs')
+const img=(name,alt)=>'<img alt="'+alt+'" src="data:image/'+(name.endsWith('jpg')?'jpeg':'png')+';base64,'+fs.readFileSync('v9/'+name,'base64')+'">'
+let h=fs.readFileSync('MazeSimulator.html','utf8')
+.replace('Lab · 08','Lab | Bugs Help Bugs')
+.replace(/<header>.*?<nav>/,'<header><div class="brand">'+img('team.jpg','Bugs Help Bugs')+'<div><h1>Maze Lab</h1><strong>Bugs Help Bugs</strong></div></div><div class="marks">'+img('UIM_logo.png','UIM')+'</div><nav>')
+.replace('</main>','</main><footer style="max-width:96%;margin:16px auto;padding:12px;font-size:12px;line-height:1.6;text-align:center" translate="no"><span lang="en">Maze Lab is an independent student project by Bugs Help Bugs. It is not an official project of the University of Nottingham or IEEE. Neither institution endorses or sponsors this simulator.</span><br><span lang="zh">Maze Lab 由 Bugs Help Bugs 学生团队独立开发，非诺丁汉大学或 IEEE 官方项目，未获两机构背书或赞助。</span></footer>')
+.replace('</style>',fs.readFileSync('v9/style.css','utf8')+'</style>')
+.replace('const words=','Object.assign(dictionary,'+fs.readFileSync('v9/en.json','utf8')+')\nconst words=')
+.replace("english=!english;","english=!english;document.documentElement.lang=english?'en':'zh';")
+.replace('launch3D().catch',()=>fs.readFileSync('v9/layout.js','utf8')+'\nlaunch3D().catch')
+fs.writeFileSync('MazeSimulator.html',h)
+const palette={'0x111d2a':'0xe5e9ec','0x35465b':'0xb8c1c8','#0c151f':'#f7f8fa','#273a48':'#d5dce3','#98adc0':'#526274','#f6f9ff':'#26394c','#68e8ce':'#006d62','#ffbd74':'#a44a06','#8faaff':'#185fa0','#ff848a':'#b83240','#d9a2ff':'#75459b','#a5d977':'#577512','#79d9ff':'#00728c','#ff92c8':'#ae3679'}
+for(const [old,next] of Object.entries(palette))h=h.replaceAll(old,next)
+fs.writeFileSync('MazeSimulator.html',h)

@@ -2,12 +2,14 @@
 
 # Maze Lab
 
+> Maze Lab 由 Bugs Help Bugs 学生团队独立开发，非诺丁汉大学或 IEEE 官方项目，未获两机构背书或赞助。
+
 IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 基于传感器闭环的循迹迷宫机器人仿真器。
 
-已知直行路口免停，差速过弯。两组均完成 84/84，总用时减少 28.98%。附件由源码重建。
+单文件集成三枚标识、浅色界面与双语切换。离线训练场竞速记录为 6.385 秒。
 
 [Changelog · 更新日志](CHANGELOG.md) · [MIT](LICENSE)
 
-[Phase 1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.8.0-phase8)
+[Phase 1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab-simulator/releases/tag/v0.9.0-phase9)
