@@ -1,0 +1,24 @@
+<details class="lab6" id="faultPanel"><summary>01　故障注入　·　按仿真时间触发</summary>
+<p>默认无故障。添加后点击应用并复位。不同故障可叠加，同一通道同类故障取最后一项。</p>
+<nav><select id="faultType"></select><select id="channel6"></select>
+<label>强度 <input id="amount6" type="number" step="any"><span id="unit6"></span></label>
+<label>开始 s <input id="at6" type="number" min="0" value="1" step=".1"></label>
+<label>持续 s <input id="duration6" type="number" min=".001" value="1" step=".1"></label>
+<button id="add6">添加</button></nav><div id="list6"></div>
+<nav><label>初始偏航 ° <input id="angle6" type="number" min="-15" max="15" step="any" value="0"></label>
+<button id="commit6">应用并复位</button><button id="clear6">清空并复位</button><output id="plan6"></output></nav>
+</details>
+<details class="lab6" id="batchPanel"><summary>02　批量测试与自动调参　·　独立后台运行</summary>
+<nav><select id="mode6"><option value="run">当前算法批测</option><option value="compare">七种算法对比</option><option value="tune">PID 自动调参</option></select>
+<select id="maps6"><option value="random">随机迷宫</option><option value="current">当前场地类型</option></select>
+<label>首个种子 <input type="number" min="1" max="2147481600" value="31" id="seed6"></label>
+<label>每组次数 <input type="number" min="1" max="1000" value="5" id="n6"></label>
+<label>单次上限 s <input type="number" min="1" max="3600" value="480" id="limit6"></label>
+<label><input type="checkbox" id="perturb6" checked>随机扰动</label><label><input type="checkbox" id="race6" checked>接续竞速</label>
+</nav><p>使用已应用的物理参数与故障。调参比较六组循迹 PID，再用新种子验证原参数和候选。先比较成功次数，再比较耗时、打滑、搜线和误差。</p>
+<nav><button id="go6">开始批测</button><button id="cancel6" disabled>停止批测</button><progress id="bar6" value="0" max="1"></progress><output id="progress6">0</output><button id="export6" disabled>批测 ZIP</button><button id="apply6" disabled>采用验证参数</button></nav>
+<p id="verdict6" role="status"></p>
+<div class="scroll6"><table><thead><tr><th>组别</th><th>算法</th><th>Kp / Ki / Kd</th><th>成功</th><th>平均探图 s</th><th>综合成本 ↓</th></tr></thead><tbody id="table6"></tbody></table></div>
+<nav><select id="filter6"><option value="all">所有试次</option><option value="failed">仅失败</option></select><select id="trial6"></select><button id="repro6" disabled>载入试次并复位</button></nav>
+<small>载入后点运行可复查探图。竞速失败需先完成探图并启动竞速。固定场地关闭随机扰动时，重复试次相同。</small>
+</details>
