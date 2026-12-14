@@ -1,0 +1,6 @@
+const fs=require('fs'),read=f=>fs.readFileSync(__dirname+'/'+f,'utf8')
+let h=read('../S1.1/MazeSimulator-Sprint-S1.1.html')
+.replace("$('play').textContent=run?","$('play').classList.toggle('running',!!run);$('play').textContent=run?")
+.replace('</style>',()=>read('apple.css')+'</style>')
+.replace("$('lang').click()",()=>read('layout.js')+"\n$('lang').click()")
+fs.writeFileSync(__dirname+'/MazeLab-Apple.html',h)
