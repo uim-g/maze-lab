@@ -1,5 +1,5 @@
 {
-  "id": "req_436",
+  "id": "req_211",
   "ok": true,
   "result": {
     "passed": true,
@@ -9,10 +9,10 @@
     "summary": {
       "fatal": 0,
       "error": 0,
-      "warn": 34,
+      "warn": 35,
       "info": 0,
       "unknown": 0,
-      "total": 34
+      "total": 35
     },
     "violations": [
       {
@@ -55,13 +55,13 @@
             {
               "designator": "J4",
               "name": "13",
-              "primitiveId": "dbb666b131e804b1-e50",
+              "primitiveId": "24a440eb8483d283-e50",
               "sheet": "f90fee84dea2d34c"
             },
             {
               "designator": "J4",
               "name": "14",
-              "primitiveId": "dbb666b131e804b1-e6",
+              "primitiveId": "24a440eb8483d283-e6",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -84,20 +84,8 @@
             },
             {
               "designator": "SW1",
-              "name": "3",
-              "primitiveId": "84a304aea8fccc4f-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW1",
               "name": "4",
               "primitiveId": "84a304aea8fccc4f-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW2",
-              "name": "3",
-              "primitiveId": "2864f9a4896365ce-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -108,20 +96,8 @@
             },
             {
               "designator": "SW3",
-              "name": "3",
-              "primitiveId": "9663ce61e8b20781-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW3",
               "name": "4",
               "primitiveId": "9663ce61e8b20781-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW4",
-              "name": "3",
-              "primitiveId": "edaffa18be0893f0-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -132,20 +108,8 @@
             },
             {
               "designator": "SW5",
-              "name": "3",
-              "primitiveId": "748b023a1493f940-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW5",
               "name": "4",
               "primitiveId": "748b023a1493f940-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW6",
-              "name": "3",
-              "primitiveId": "21798740caef6238-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -182,6 +146,12 @@
               "designator": "C5",
               "name": "2",
               "primitiveId": "42e900d4e87251fa-e9",
+              "sheet": "f90fee84dea2d34c"
+            },
+            {
+              "designator": "R4",
+              "name": "2",
+              "primitiveId": "f1ae620dc04a50b8-e3",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -229,13 +199,13 @@
             {
               "designator": "J4",
               "name": "13",
-              "primitiveId": "dbb666b131e804b1-e50",
+              "primitiveId": "24a440eb8483d283-e50",
               "sheet": "f90fee84dea2d34c"
             },
             {
               "designator": "J4",
               "name": "14",
-              "primitiveId": "dbb666b131e804b1-e6",
+              "primitiveId": "24a440eb8483d283-e6",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -258,20 +228,8 @@
             },
             {
               "designator": "SW1",
-              "name": "3",
-              "primitiveId": "84a304aea8fccc4f-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW1",
               "name": "4",
               "primitiveId": "84a304aea8fccc4f-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW2",
-              "name": "3",
-              "primitiveId": "2864f9a4896365ce-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -282,20 +240,8 @@
             },
             {
               "designator": "SW3",
-              "name": "3",
-              "primitiveId": "9663ce61e8b20781-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW3",
               "name": "4",
               "primitiveId": "9663ce61e8b20781-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW4",
-              "name": "3",
-              "primitiveId": "edaffa18be0893f0-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -306,20 +252,8 @@
             },
             {
               "designator": "SW5",
-              "name": "3",
-              "primitiveId": "748b023a1493f940-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW5",
               "name": "4",
               "primitiveId": "748b023a1493f940-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW6",
-              "name": "3",
-              "primitiveId": "21798740caef6238-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -361,13 +295,13 @@
             {
               "designator": "J4",
               "name": "13",
-              "primitiveId": "dbb666b131e804b1-e50",
+              "primitiveId": "24a440eb8483d283-e50",
               "sheet": "f90fee84dea2d34c"
             },
             {
               "designator": "J4",
               "name": "14",
-              "primitiveId": "dbb666b131e804b1-e6",
+              "primitiveId": "24a440eb8483d283-e6",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -390,20 +324,8 @@
             },
             {
               "designator": "SW1",
-              "name": "3",
-              "primitiveId": "84a304aea8fccc4f-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW1",
               "name": "4",
               "primitiveId": "84a304aea8fccc4f-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW2",
-              "name": "3",
-              "primitiveId": "2864f9a4896365ce-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -414,20 +336,8 @@
             },
             {
               "designator": "SW3",
-              "name": "3",
-              "primitiveId": "9663ce61e8b20781-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW3",
               "name": "4",
               "primitiveId": "9663ce61e8b20781-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW4",
-              "name": "3",
-              "primitiveId": "edaffa18be0893f0-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -438,20 +348,8 @@
             },
             {
               "designator": "SW5",
-              "name": "3",
-              "primitiveId": "748b023a1493f940-e14",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW5",
               "name": "4",
               "primitiveId": "748b023a1493f940-e18",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW6",
-              "name": "3",
-              "primitiveId": "21798740caef6238-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -468,7 +366,7 @@
       {
         "level": "warn",
         "type": "warn",
-        "rule": "Undefined-Undefined",
+        "rule": "Undefined-IN",
         "raw": {
           "net": "VIN_ADC",
           "primitives": [
@@ -479,25 +377,19 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "J4",
-              "name": "10",
-              "primitiveId": "dbb666b131e804b1-e22",
+              "designator": "R3",
+              "name": "2",
+              "primitiveId": "58f1b10207ba35f1-e3",
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "J1",
-              "name": "4",
-              "primitiveId": "c35490b8f482337b-e17",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "J4",
-              "name": "10",
-              "primitiveId": "dbb666b131e804b1-e22",
+              "designator": "R4",
+              "name": "1",
+              "primitiveId": "f1ae620dc04a50b8-e7",
               "sheet": "f90fee84dea2d34c"
             }
           ],
-          "rule": "Undefined-Undefined",
+          "rule": "Undefined-IN",
           "type": "warn"
         }
       },
@@ -521,12 +413,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW1",
-              "name": "2",
-              "primitiveId": "84a304aea8fccc4f-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J1",
               "name": "5",
               "primitiveId": "c35490b8f482337b-e21",
@@ -536,12 +422,6 @@
               "designator": "SW1",
               "name": "1",
               "primitiveId": "84a304aea8fccc4f-e6",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW1",
-              "name": "2",
-              "primitiveId": "84a304aea8fccc4f-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -565,7 +445,7 @@
             {
               "designator": "J4",
               "name": "7",
-              "primitiveId": "dbb666b131e804b1-e26",
+              "primitiveId": "24a440eb8483d283-e26",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -577,7 +457,7 @@
             {
               "designator": "J4",
               "name": "7",
-              "primitiveId": "dbb666b131e804b1-e26",
+              "primitiveId": "24a440eb8483d283-e26",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -601,7 +481,7 @@
             {
               "designator": "J4",
               "name": "5",
-              "primitiveId": "dbb666b131e804b1-e18",
+              "primitiveId": "24a440eb8483d283-e18",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -613,7 +493,7 @@
             {
               "designator": "J4",
               "name": "5",
-              "primitiveId": "dbb666b131e804b1-e18",
+              "primitiveId": "24a440eb8483d283-e18",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -637,7 +517,7 @@
             {
               "designator": "J4",
               "name": "8",
-              "primitiveId": "dbb666b131e804b1-e30",
+              "primitiveId": "24a440eb8483d283-e30",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -649,7 +529,7 @@
             {
               "designator": "J4",
               "name": "8",
-              "primitiveId": "dbb666b131e804b1-e30",
+              "primitiveId": "24a440eb8483d283-e30",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -673,7 +553,7 @@
             {
               "designator": "J4",
               "name": "6",
-              "primitiveId": "dbb666b131e804b1-e38",
+              "primitiveId": "24a440eb8483d283-e38",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -685,7 +565,7 @@
             {
               "designator": "J4",
               "name": "6",
-              "primitiveId": "dbb666b131e804b1-e38",
+              "primitiveId": "24a440eb8483d283-e38",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -713,12 +593,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW4",
-              "name": "2",
-              "primitiveId": "edaffa18be0893f0-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J1",
               "name": "17",
               "primitiveId": "c35490b8f482337b-e69",
@@ -728,12 +602,6 @@
               "designator": "SW4",
               "name": "1",
               "primitiveId": "edaffa18be0893f0-e6",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW4",
-              "name": "2",
-              "primitiveId": "edaffa18be0893f0-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -761,12 +629,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW3",
-              "name": "2",
-              "primitiveId": "9663ce61e8b20781-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J1",
               "name": "18",
               "primitiveId": "c35490b8f482337b-e73",
@@ -776,12 +638,6 @@
               "designator": "SW3",
               "name": "1",
               "primitiveId": "9663ce61e8b20781-e6",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW3",
-              "name": "2",
-              "primitiveId": "9663ce61e8b20781-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1381,7 +1237,7 @@
             {
               "designator": "J4",
               "name": "1",
-              "primitiveId": "dbb666b131e804b1-e2",
+              "primitiveId": "24a440eb8483d283-e2",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1393,7 +1249,7 @@
             {
               "designator": "J4",
               "name": "1",
-              "primitiveId": "dbb666b131e804b1-e2",
+              "primitiveId": "24a440eb8483d283-e2",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1417,7 +1273,7 @@
             {
               "designator": "J4",
               "name": "3",
-              "primitiveId": "dbb666b131e804b1-e10",
+              "primitiveId": "24a440eb8483d283-e10",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1429,7 +1285,7 @@
             {
               "designator": "J4",
               "name": "3",
-              "primitiveId": "dbb666b131e804b1-e10",
+              "primitiveId": "24a440eb8483d283-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1453,7 +1309,7 @@
             {
               "designator": "J4",
               "name": "2",
-              "primitiveId": "dbb666b131e804b1-e54",
+              "primitiveId": "24a440eb8483d283-e54",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1465,7 +1321,7 @@
             {
               "designator": "J4",
               "name": "2",
-              "primitiveId": "dbb666b131e804b1-e54",
+              "primitiveId": "24a440eb8483d283-e54",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1489,7 +1345,7 @@
             {
               "designator": "J4",
               "name": "4",
-              "primitiveId": "dbb666b131e804b1-e46",
+              "primitiveId": "24a440eb8483d283-e46",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1501,7 +1357,7 @@
             {
               "designator": "J4",
               "name": "4",
-              "primitiveId": "dbb666b131e804b1-e46",
+              "primitiveId": "24a440eb8483d283-e46",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1529,12 +1385,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW2",
-              "name": "2",
-              "primitiveId": "2864f9a4896365ce-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J2",
               "name": "20",
               "primitiveId": "78ef3d830422755c-e81",
@@ -1544,12 +1394,6 @@
               "designator": "SW2",
               "name": "1",
               "primitiveId": "2864f9a4896365ce-e6",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW2",
-              "name": "2",
-              "primitiveId": "2864f9a4896365ce-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1651,7 +1495,7 @@
             {
               "designator": "J4",
               "name": "12",
-              "primitiveId": "dbb666b131e804b1-e14",
+              "primitiveId": "24a440eb8483d283-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1669,7 +1513,7 @@
             {
               "designator": "J4",
               "name": "12",
-              "primitiveId": "dbb666b131e804b1-e14",
+              "primitiveId": "24a440eb8483d283-e14",
               "sheet": "f90fee84dea2d34c"
             },
             {
@@ -1703,12 +1547,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW5",
-              "name": "2",
-              "primitiveId": "748b023a1493f940-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J3",
               "name": "3",
               "primitiveId": "caac72051447eb34-e13",
@@ -1718,12 +1556,6 @@
               "designator": "SW5",
               "name": "1",
               "primitiveId": "748b023a1493f940-e6",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW5",
-              "name": "2",
-              "primitiveId": "748b023a1493f940-e10",
               "sheet": "f90fee84dea2d34c"
             }
           ],
@@ -1751,12 +1583,6 @@
               "sheet": "f90fee84dea2d34c"
             },
             {
-              "designator": "SW6",
-              "name": "2",
-              "primitiveId": "21798740caef6238-e10",
-              "sheet": "f90fee84dea2d34c"
-            },
-            {
               "designator": "J3",
               "name": "4",
               "primitiveId": "caac72051447eb34-e17",
@@ -1767,15 +1593,33 @@
               "name": "1",
               "primitiveId": "21798740caef6238-e6",
               "sheet": "f90fee84dea2d34c"
-            },
-            {
-              "designator": "SW6",
-              "name": "2",
-              "primitiveId": "21798740caef6238-e10",
-              "sheet": "f90fee84dea2d34c"
             }
           ],
           "rule": "Undefined-Undefined",
+          "type": "warn"
+        }
+      },
+      {
+        "level": "warn",
+        "type": "warn",
+        "rule": "Undefined-IN",
+        "raw": {
+          "net": "ADC_RAW",
+          "primitives": [
+            {
+              "designator": "J4",
+              "name": "10",
+              "primitiveId": "24a440eb8483d283-e22",
+              "sheet": "f90fee84dea2d34c"
+            },
+            {
+              "designator": "R3",
+              "name": "1",
+              "primitiveId": "58f1b10207ba35f1-e7",
+              "sheet": "f90fee84dea2d34c"
+            }
+          ],
+          "rule": "Undefined-IN",
           "type": "warn"
         }
       }
