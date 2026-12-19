@@ -1,0 +1,171 @@
+﻿{
+  "id": "req_1205",
+  "type": "response",
+  "version": "v1",
+  "windowId": "ba5a7726-35b1-4198-a69c-04cba2b81c22",
+  "createdAt": "2026-12-17T20:07:13.0028461Z",
+  "ok": true,
+  "result": {
+    "differentialPairs": [],
+    "equalLengthNetGroups": [],
+    "netClasses": [],
+    "netCount": 34,
+    "nets": [
+      {
+        "length": 0,
+        "net": "GND"
+      },
+      {
+        "length": 1579.148304,
+        "net": "ESP_5V"
+      },
+      {
+        "length": 811.38018,
+        "net": "BZ_VCC"
+      },
+      {
+        "length": 437.362482,
+        "net": "BZ_DRV"
+      },
+      {
+        "length": 600.623949,
+        "net": "BZ_BASE"
+      },
+      {
+        "length": 543.199479,
+        "net": "L_IN2"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D6"
+      },
+      {
+        "length": 311.546595,
+        "net": "BUZZER_PWM"
+      },
+      {
+        "length": 447.702485,
+        "net": "IR_D1"
+      },
+      {
+        "length": 543.199408,
+        "net": "L_IN1"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D3"
+      },
+      {
+        "length": 1316.275404,
+        "net": "VIN_ADC"
+      },
+      {
+        "length": 1252.514564,
+        "net": "IR_KEY"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D4"
+      },
+      {
+        "length": 674.961152,
+        "net": "BTN_RIGHT"
+      },
+      {
+        "length": 3381.827996,
+        "net": "I2C_SDA"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D5"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D8"
+      },
+      {
+        "length": 801.180258,
+        "net": "ADC_RAW"
+      },
+      {
+        "length": 877.127286,
+        "net": "BTN_LEFT"
+      },
+      {
+        "length": 2054.55424,
+        "net": "L_ENC_B"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D2"
+      },
+      {
+        "length": 447.702414,
+        "net": "IR_D7"
+      },
+      {
+        "length": 3250.726126,
+        "net": "I2C_SCL"
+      },
+      {
+        "length": 1910.885021,
+        "net": "L_ENC_A"
+      },
+      {
+        "length": 1356.553412,
+        "net": "BTN_DOWN"
+      },
+      {
+        "length": 1815.988432,
+        "net": "R_ENC_B"
+      },
+      {
+        "length": 1587.450962,
+        "net": "R_ENC_A"
+      },
+      {
+        "length": 3589.252286,
+        "net": "3V3"
+      },
+      {
+        "length": 3288.508835,
+        "net": "AT8236_5V"
+      },
+      {
+        "length": 1139.391795,
+        "net": "R_IN2"
+      },
+      {
+        "length": 841.41091,
+        "net": "R_IN1"
+      },
+      {
+        "length": 979.634998,
+        "net": "IR_RST"
+      },
+      {
+        "length": 1519.001452,
+        "net": "BTN_UP"
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 282,
+  "seqAbandoned": 0
+}
