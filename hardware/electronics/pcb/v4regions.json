@@ -1,9 +1,9 @@
 {
-  "id": "req_499",
+  "id": "req_557",
   "type": "response",
   "version": "v1",
   "windowId": "dc83b621-fdc2-427a-87ac-456e99dae781",
-  "createdAt": "2026-12-17T17:19:32.8931246Z",
+  "createdAt": "2026-12-17T17:36:55.4266121Z",
   "ok": true,
   "result": {
     "count": 2,
@@ -101,7 +101,7 @@
     "pageVisibility": "visible"
   },
   "mutationContextAvailable": true,
-  "seq": 405,
+  "seq": 448,
   "seqAbandoned": 1,
   "abandonedIds": [
     "req_128"
