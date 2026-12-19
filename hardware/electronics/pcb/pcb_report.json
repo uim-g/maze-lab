@@ -1,9 +1,9 @@
 {
-  "id": "req_611",
+  "id": "req_975",
   "type": "response",
   "version": "v1",
   "windowId": "74708f0a-f1fc-4058-9027-2e0e23474437",
-  "createdAt": "2026-12-18T05:09:29.2739398Z",
+  "createdAt": "2026-12-18T05:25:43.9347366Z",
   "ok": true,
   "result": {
     "differentialPairs": [],
@@ -44,7 +44,7 @@
         "net": "IR_D4"
       },
       {
-        "length": 674.961152,
+        "length": 755.237268,
         "net": "BTN_RIGHT"
       },
       {
@@ -60,7 +60,7 @@
         "net": "ADC_RAW"
       },
       {
-        "length": 877.127286,
+        "length": 1014.364385,
         "net": "BTN_LEFT"
       },
       {
@@ -72,27 +72,27 @@
         "net": "IR_D7"
       },
       {
-        "length": 3250.726126,
+        "length": 3551.690776,
         "net": "I2C_SCL"
       },
       {
-        "length": 1910.885021,
+        "length": 2303.259506,
         "net": "L_ENC_A"
       },
       {
-        "length": 1356.553412,
+        "length": 1535.220594,
         "net": "BTN_DOWN"
       },
       {
-        "length": 1815.988432,
+        "length": 2199.981748,
         "net": "R_ENC_B"
       },
       {
-        "length": 3769.771361,
+        "length": 3933.96643,
         "net": "3V3"
       },
       {
-        "length": 3381.87894,
+        "length": 3770.442526,
         "net": "I2C_SDA"
       },
       {
@@ -100,7 +100,7 @@
         "net": "IR_RST"
       },
       {
-        "length": 1519.001452,
+        "length": 1795.755399,
         "net": "BTN_UP"
       },
       {
@@ -124,7 +124,7 @@
         "net": "R_ENC_A"
       },
       {
-        "length": 2062.783345,
+        "length": 2243.154839,
         "net": "L_ENC_B"
       },
       {
@@ -140,7 +140,7 @@
         "net": "AT8236_5V"
       },
       {
-        "length": 1734.685226,
+        "length": 1791.165202,
         "net": "VIN_ADC"
       },
       {
@@ -166,6 +166,6 @@
     "pageVisibility": "visible"
   },
   "mutationContextAvailable": true,
-  "seq": 536,
+  "seq": 839,
   "seqAbandoned": 0
 }

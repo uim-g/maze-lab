@@ -1,0 +1,16 @@
+[1044.695, 536.763, 11, 34.125] [1109.208, 394.631, 1, 10.352] 237
+1 [575.067, 189.278, 1, 10.352]
+2 [534.141, 205.353, 0, 8.881]
+compare [('components', True), ('silk', True), ('outline', True)] [('vias', False), ('regions', True), ('fills', True)]
+DRC 0
+Cu 2 4539.63 M3 3.8015994399999897 rf area 0.0
+via misses []
+adc 0.0 adc 0.0 adc 0.0 adc 0.0 adc 0.0 adc 0.319 adc 0.0 adc 0.0 adc 0.0 adc 0.0 
+Cu 1 4193.27 M3 3.8015994399999897 rf area 0.0
+via misses []
+R_IN2 0.3317399000000023 scl 1.0169385475819306
+central 652.903628131149
+central 629.5663193603493
+GND 2 [(4176.69, 25), (95.76, 2), (281.52, 5)]
+GND 1 [(4234.38, 46)]
+DFM {'danglingEnds': 0, 'acuteAngles': 0, 'nonOrthogonal': 0, 'trackOverPad': 0, 'clearance': 592, 'silkscreenFlipped': 0, 'overlappingVias': 0, 'singleLayerVias': 0, 'widthMismatches': 3, 'duplicateSegments': 0, 'parallelCoupling': 5, 'antennaKeepout': 0, 'netlessPours': 0, 'viaCrossesPlane': 0, 'floatingIslands': 0, 'powerNotPoured': 2, 'netlessViaInPad': 0, 'widthUnderSpec': 0, 'silkOverPad': 0, 'silkOffBoard': 0, 'decapTooFar': 0, 'viaInPad': 0, 'copperNearEdge': 0, 'fiducialMissing': 1, 'zoneViolation': 0, 'internalOnEdge': 0, 'connectorPlugClearance': 2, 'connectorMatingBlocked': 0, 'connectorOpeningInward': 0, 'errors': 592, 'warnings': 601, 'total': 605}

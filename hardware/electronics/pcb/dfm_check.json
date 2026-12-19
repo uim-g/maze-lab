@@ -5,7 +5,7 @@
     "acuteAngles": 0,
     "nonOrthogonal": 0,
     "trackOverPad": 0,
-    "clearance": 539,
+    "clearance": 592,
     "silkscreenFlipped": 0,
     "overlappingVias": 0,
     "singleLayerVias": 0,
@@ -30,12 +30,12 @@
     "connectorPlugClearance": 2,
     "connectorMatingBlocked": 0,
     "connectorOpeningInward": 0,
-    "errors": 539,
-    "warnings": 548,
-    "total": 552
+    "errors": 592,
+    "warnings": 601,
+    "total": 605
   },
-  "trackCount": 200,
-  "viaCount": 27,
+  "trackCount": 237,
+  "viaCount": 28,
   "padCount": 141,
   "findings": [
     {
@@ -90,20 +90,6 @@
       "level": "WARN",
       "nets": [
         "AT8236_5V",
-        "BTN_DOWN"
-      ],
-      "layer": 2,
-      "primitives": [
-        "ae3f017260bb58bb",
-        "6359ae50312cf879"
-      ],
-      "message": "parallel traces 32.9 mil apart over 81 mil (\u003c 90.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
-    },
-    {
-      "type": "parallel-coupling",
-      "level": "WARN",
-      "nets": [
-        "AT8236_5V",
         "IR_RST"
       ],
       "layer": 1,
@@ -140,6 +126,20 @@
         "9b1d49c975048426"
       ],
       "message": "parallel traces 50.9 mil apart over 113 mil (\u003c 90.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
+    },
+    {
+      "type": "parallel-coupling",
+      "level": "WARN",
+      "nets": [
+        "AT8236_5V",
+        "BTN_DOWN"
+      ],
+      "layer": 2,
+      "primitives": [
+        "6359ae50312cf879",
+        "302f546c0715b138"
+      ],
+      "message": "parallel traces 32.8 mil apart over 81 mil (\u003c 90.0 mil = 3×W) — crosstalk/3W risk [规范 §4.2 减少串扰 — pcb-design-rules.md]"
     },
     {
       "type": "fiducial-missing",
@@ -198,7 +198,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "1ede7e7d191faba1"
+        "ee6bd85808bfd235"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -258,7 +258,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "1ede7e7d191faba1"
+        "ee6bd85808bfd235"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -273,7 +273,22 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "591e99b7686a9d21"
+        "e3945f58cb6f42a1"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 959.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "1166bd85d3bce561"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -288,7 +303,7 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "d2740a4e46ccfd4d"
+        "10ae4a7f902dca4c"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -303,9 +318,9 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "e9c3ee0b1b324f13"
+        "63d98b15c7d08ef0"
       ],
-      "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net VIN_ADC) runs 6.3mil from the drill of pad J1.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 959.4,
         "y": -1378
@@ -321,21 +336,6 @@
         "5a0e0166c1fdf544"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1059.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1059.4,
         "y": -1378
@@ -363,36 +363,6 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "1ede7e7d191faba1"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1059.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "591e99b7686a9d21"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1059.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
         "b96dc0813547e7b5"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
@@ -404,13 +374,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SDA",
+      "net": "3V3",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "663715e83513e65c"
+        "ee6bd85808bfd235"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1059.4,
         "y": -1378
@@ -419,13 +389,28 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SDA",
+      "net": "3V3",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "2bd8bde44fb4e5e4"
+        "e3945f58cb6f42a1"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "1166bd85d3bce561"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1059.4,
         "y": -1378
@@ -438,7 +423,7 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "d2740a4e46ccfd4d"
+        "10ae4a7f902dca4c"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -453,9 +438,54 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "e9c3ee0b1b324f13"
+        "63d98b15c7d08ef0"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "5c563f00fd69f6d7"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "d8aa41eed8ff1cbd"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1059.4,
         "y": -1378
@@ -524,36 +554,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.1mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1159.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1159.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "BUZZER_PWM",
       "layer": 1,
       "designator": "J1",
@@ -588,39 +588,69 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "1ede7e7d191faba1"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1159.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "591e99b7686a9d21"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1159.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
         "b96dc0813547e7b5"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "ee6bd85808bfd235"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "e3945f58cb6f42a1"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "1166bd85d3bce561"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1159.4,
         "y": -1378
@@ -633,7 +663,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "663715e83513e65c"
+        "5c563f00fd69f6d7"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -648,7 +678,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "2bd8bde44fb4e5e4"
+        "d8aa41eed8ff1cbd"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -764,41 +794,11 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_B",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "3cb68ada5f5134a1"
-      ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "L_ENC_B",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "8797bb6d7a786edc"
-      ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "3V3",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "1ede7e7d191faba1"
+        "ee6bd85808bfd235"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -813,7 +813,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "591e99b7686a9d21"
+        "e3945f58cb6f42a1"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -824,13 +824,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SDA",
+      "net": "3V3",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "663715e83513e65c"
+        "1166bd85d3bce561"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1259.4,
         "y": -1378
@@ -839,13 +839,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SDA",
+      "net": "L_ENC_B",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "2bd8bde44fb4e5e4"
+        "5ab2f18fd68d3903"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1259.4,
         "y": -1378
@@ -858,7 +858,7 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "d2740a4e46ccfd4d"
+        "10ae4a7f902dca4c"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -873,9 +873,39 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "e9c3ee0b1b324f13"
+        "63d98b15c7d08ef0"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "5c563f00fd69f6d7"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "d8aa41eed8ff1cbd"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1259.4,
         "y": -1378
@@ -914,56 +944,11 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "I2C_SCL",
       "layer": 2,
       "designator": "J1",
       "primitives": [
         "6bae62d7eff3c783"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "bcf6d04dfdc2a23d"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "4b863af1ce5ee32e"
       ],
       "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1004,43 +989,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
+      "net": "I2C_SCL",
+      "layer": 2,
       "designator": "J1",
       "primitives": [
-        "6271653c5aa2aad9"
+        "dfb36abff10a6504"
       ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1359.4,
         "y": -1378
@@ -1053,54 +1008,9 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "3cb68ada5f5134a1"
+        "5ab2f18fd68d3903"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "L_ENC_B",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "8797bb6d7a786edc"
-      ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SDA",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "663715e83513e65c"
-      ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SDA",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "2bd8bde44fb4e5e4"
-      ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1359.4,
         "y": -1378
@@ -1113,7 +1023,7 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "d2740a4e46ccfd4d"
+        "10ae4a7f902dca4c"
       ],
       "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1124,13 +1034,28 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "VIN_ADC",
+      "net": "BTN_UP",
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "e9c3ee0b1b324f13"
+        "a3db6c9004fbf176"
       ],
-      "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1359.4,
         "y": -1378
@@ -1143,11 +1068,41 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "b4319c4a902e4d87"
+        "b6c86bdf96e4ece6"
       ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1459.4,
+        "x": 1359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "5c563f00fd69f6d7"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "d8aa41eed8ff1cbd"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J1.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1359.4,
         "y": -1378
       }
     },
@@ -1161,96 +1116,6 @@
         "6bae62d7eff3c783"
       ],
       "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "bcf6d04dfdc2a23d"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "4b863af1ce5ee32e"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "a16c985bc1a76c75"
-      ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6271653c5aa2aad9"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1459.4,
         "y": -1378
@@ -1278,41 +1143,41 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "6bae62d7eff3c783"
+        "dfb36abff10a6504"
       ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1559.4,
+        "x": 1459.4,
         "y": -1378
       }
     },
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
+      "net": "BTN_UP",
+      "layer": 1,
       "designator": "J1",
       "primitives": [
-        "bcf6d04dfdc2a23d"
+        "a3db6c9004fbf176"
       ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1559.4,
+        "x": 1459.4,
         "y": -1378
       }
     },
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
+      "net": "BTN_UP",
+      "layer": 1,
       "designator": "J1",
       "primitives": [
-        "4b863af1ce5ee32e"
+        "180340906999f592"
       ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1559.4,
+        "x": 1459.4,
         "y": -1378
       }
     },
@@ -1323,39 +1188,54 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "a16c985bc1a76c75"
+        "20d777977fa8326a"
       ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1559.4,
+        "x": 1459.4,
         "y": -1378
       }
     },
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
+      "net": "L_ENC_A",
+      "layer": 2,
       "designator": "J1",
       "primitives": [
-        "6271653c5aa2aad9"
+        "b6c86bdf96e4ece6"
       ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1559.4,
+        "x": 1459.4,
         "y": -1378
       }
     },
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
+      "net": "L_ENC_A",
+      "layer": 2,
       "designator": "J1",
       "primitives": [
-        "6c5c5c335f1ae4a3"
+        "b7444509f1ce67ad"
       ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "6bae62d7eff3c783"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1559.4,
         "y": -1378
@@ -1394,13 +1274,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_B",
+      "net": "I2C_SCL",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "3cb68ada5f5134a1"
+        "dfb36abff10a6504"
       ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1559.4,
         "y": -1378
@@ -1413,7 +1293,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "8797bb6d7a786edc"
+        "5ab2f18fd68d3903"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1424,15 +1304,75 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 5.2mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "b4319c4a902e4d87"
+        "20d777977fa8326a"
       ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 1659.4,
+        "x": 1559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "ee3a1536364785ce"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "dc943545ab87b67e"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.8 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1559.4,
         "y": -1378
       }
     },
@@ -1454,66 +1394,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "bcf6d04dfdc2a23d"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1659.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "4b863af1ce5ee32e"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1659.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6271653c5aa2aad9"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1659.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1659.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_A",
       "layer": 1,
       "designator": "J1",
@@ -1544,13 +1424,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_B",
+      "net": "I2C_SCL",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "3cb68ada5f5134a1"
+        "dfb36abff10a6504"
       ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1659.4,
         "y": -1378
@@ -1563,9 +1443,39 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "8797bb6d7a786edc"
+        "5ab2f18fd68d3903"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "ed405f800ac616d2"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1659.4,
         "y": -1378
@@ -1578,9 +1488,54 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "b4319c4a902e4d87"
+        "b6c86bdf96e4ece6"
       ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "b7444509f1ce67ad"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "ce30629b061d0073"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.9 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1759.4,
         "y": -1378
@@ -1589,13 +1544,28 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
+      "net": "BTN_UP",
+      "layer": 1,
       "designator": "J1",
       "primitives": [
-        "4b863af1ce5ee32e"
+        "ed405f800ac616d2"
       ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1759.4,
         "y": -1378
@@ -1608,7 +1578,37 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "a16c985bc1a76c75"
+        "20d777977fa8326a"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "ee3a1536364785ce"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "dc943545ab87b67e"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1623,9 +1623,69 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "b4319c4a902e4d87"
+        "b6c86bdf96e4ece6"
       ],
-      "message": "track (net L_ENC_A) runs 0.4mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "b7444509f1ce67ad"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J1.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_A",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "5a84f39e39aba9c8"
+      ],
+      "message": "track (net R_ENC_A) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_A",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "94db402a7e75bc4f"
+      ],
+      "message": "track (net R_ENC_A) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "d32c090117f1aa79"
+      ],
+      "message": "track (net BTN_UP) runs 4.9mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1859.4,
         "y": -1378
@@ -1638,7 +1698,82 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "a16c985bc1a76c75"
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "ed405f800ac616d2"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "20d777977fa8326a"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "ee3a1536364785ce"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "dc943545ab87b67e"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1655,51 +1790,6 @@
       "primitives": [
         "5a84f39e39aba9c8"
       ],
-      "message": "track (net R_ENC_A) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1859.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_A",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "94db402a7e75bc4f"
-      ],
-      "message": "track (net R_ENC_A) runs 0.0mil from the drill of pad J1.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1859.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "a16c985bc1a76c75"
-      ],
-      "message": "track (net R_ENC_B) runs 0.4mil from the drill of pad J1.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1959.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_A",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "5a84f39e39aba9c8"
-      ],
       "message": "track (net R_ENC_A) runs 0.0mil from the drill of pad J1.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1959.4,
@@ -1728,7 +1818,112 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "fa324d2aebda95fe"
+        "cd5234bd76398948"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1959.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "926494853be70aba"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1959.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1959.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "71d8aa2c95db7704"
+      ],
+      "message": "track (net BTN_LEFT) runs 6.0mil from the drill of pad J1.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "cd5234bd76398948"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "926494853be70aba"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2059.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "cd5234bd76398948"
       ],
       "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1739,11 +1934,161 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "926494853be70aba"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2159.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "405337a418eeff04"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "71f61eec961536a3"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "25839937cfe28d0b"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "cd5234bd76398948"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "926494853be70aba"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "ecfef2c2a1801119"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "90b8fac39354e893"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2259.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "BTN_RIGHT",
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "93f4c1c2d6f293a0"
+        "b3e58c9912939eb0"
       ],
       "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -1758,126 +2103,6 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "fa324d2aebda95fe"
-      ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_LEFT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "405337a418eeff04"
-      ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_LEFT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "71f61eec961536a3"
-      ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_LEFT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "25839937cfe28d0b"
-      ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2259.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "fedb49e14bd62e25"
-      ],
-      "message": "track (net BTN_RIGHT) runs 2.8mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6fb46ad747c190c8"
-      ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "93f4c1c2d6f293a0"
-      ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_LEFT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "fa324d2aebda95fe"
-      ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_LEFT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
         "405337a418eeff04"
       ],
       "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
@@ -1979,28 +2204,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_DOWN",
-      "layer": 2,
+      "net": "BTN_LEFT",
+      "layer": 1,
       "designator": "J1",
       "primitives": [
-        "c14f1cf354263010"
+        "926494853be70aba"
       ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_DOWN",
-      "layer": 2,
-      "designator": "J1",
-      "primitives": [
-        "c645158449790639"
-      ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 2359.4,
         "y": -1378
@@ -2013,11 +2223,131 @@
       "layer": 1,
       "designator": "J1",
       "primitives": [
-        "fa324d2aebda95fe"
+        "ecfef2c2a1801119"
       ],
-      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 2459.4,
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "90b8fac39354e893"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a21f7617a9085dcf"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "389b053bed91441b"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "795a27d73c09461c"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "b3e58c9912939eb0"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "36604e49d055cdfc"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "fef71a30e7d50a0a"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
         "y": -1378
       }
     },
@@ -2129,11 +2459,86 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "926494853be70aba"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "ecfef2c2a1801119"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_LEFT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "90b8fac39354e893"
+      ],
+      "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a8d87ac9015b0ae2"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "a21f7617a9085dcf"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "BTN_DOWN",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c14f1cf354263010"
+        "36604e49d055cdfc"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -2148,56 +2553,11 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c645158449790639"
+        "fef71a30e7d50a0a"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 2459.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "fedb49e14bd62e25"
-      ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "6fb46ad747c190c8"
-      ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
-        "y": -1378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
-      "designator": "J1",
-      "primitives": [
-        "93f4c1c2d6f293a0"
-      ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
         "y": -1378
       }
     },
@@ -2249,11 +2609,86 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "1974a5b45a5a6e27"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "53ac7164f62151e5"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "389b053bed91441b"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "795a27d73c09461c"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "b3e58c9912939eb0"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "BTN_DOWN",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c14f1cf354263010"
+        "36604e49d055cdfc"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -2268,7 +2703,7 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c645158449790639"
+        "fef71a30e7d50a0a"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -2279,30 +2714,30 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
+      "net": "BTN_DOWN",
+      "layer": 2,
       "designator": "J1",
       "primitives": [
-        "6fb46ad747c190c8"
+        "64401811a724ffe5"
       ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 2659.4,
+        "x": 2559.4,
         "y": -1378
       }
     },
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_RIGHT",
-      "layer": 1,
+      "net": "BTN_DOWN",
+      "layer": 2,
       "designator": "J1",
       "primitives": [
-        "93f4c1c2d6f293a0"
+        "24088e834e53903a"
       ],
-      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 2659.4,
+        "x": 2559.4,
         "y": -1378
       }
     },
@@ -2339,11 +2774,86 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "1974a5b45a5a6e27"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "53ac7164f62151e5"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "389b053bed91441b"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "795a27d73c09461c"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "b3e58c9912939eb0"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "BTN_DOWN",
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c14f1cf354263010"
+        "36604e49d055cdfc"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -2358,7 +2868,37 @@
       "layer": 2,
       "designator": "J1",
       "primitives": [
-        "c645158449790639"
+        "fef71a30e7d50a0a"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "64401811a724ffe5"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "24088e834e53903a"
       ],
       "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -2378,6 +2918,126 @@
       "message": "track (net BTN_LEFT) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "a914d8e336f74980"
+      ],
+      "message": "track (net BTN_RIGHT) runs 5.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "1974a5b45a5a6e27"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_RIGHT",
+      "layer": 1,
+      "designator": "J1",
+      "primitives": [
+        "53ac7164f62151e5"
+      ],
+      "message": "track (net BTN_RIGHT) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "fef71a30e7d50a0a"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "64401811a724ffe5"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "24088e834e53903a"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2759.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "64401811a724ffe5"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.21 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2859.4,
+        "y": -1378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J1",
+      "primitives": [
+        "24088e834e53903a"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J1.21 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2859.4,
         "y": -1378
       }
     },
@@ -3149,13 +3809,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SDA",
-      "layer": 2,
+      "net": "VIN_ADC",
+      "layer": 1,
       "designator": "J2",
       "primitives": [
-        "596f7cef51b54488"
+        "aded53ac423eeb07"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J2.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1759.4,
         "y": -2378
@@ -3164,13 +3824,13 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "VIN_ADC",
-      "layer": 1,
+      "net": "I2C_SDA",
+      "layer": 2,
       "designator": "J2",
       "primitives": [
-        "aded53ac423eeb07"
+        "88cec3ae70b1749d"
       ],
-      "message": "track (net VIN_ADC) runs 0.0mil from the drill of pad J2.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.10 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1759.4,
         "y": -2378
@@ -3314,11 +3974,26 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "VIN_ADC",
+      "layer": 1,
+      "designator": "J2",
+      "primitives": [
+        "aded53ac423eeb07"
+      ],
+      "message": "track (net VIN_ADC) runs 3.9mil from the drill of pad J2.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1859.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "L_ENC_B",
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "ce5b2f0ae6d280c9"
+        "bf4e25cf0ded5b4f"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J2.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -3333,39 +4008,9 @@
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "2bd8bde44fb4e5e4"
+        "88cec3ae70b1749d"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1859.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SDA",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "596f7cef51b54488"
-      ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1859.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "VIN_ADC",
-      "layer": 1,
-      "designator": "J2",
-      "primitives": [
-        "aded53ac423eeb07"
-      ],
-      "message": "track (net VIN_ADC) runs 3.9mil from the drill of pad J2.11 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1859.4,
         "y": -2378
@@ -3543,7 +4188,7 @@
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "ce5b2f0ae6d280c9"
+        "bf4e25cf0ded5b4f"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J2.12 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -3629,21 +4274,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "8701e35c0b2c7859"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2059.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_A",
       "layer": 1,
       "designator": "J2",
@@ -3689,11 +4319,26 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "488b43b44ded24c4"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2059.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "L_ENC_B",
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "ce5b2f0ae6d280c9"
+        "bf4e25cf0ded5b4f"
       ],
       "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J2.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -3708,22 +4353,7 @@
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "2bd8bde44fb4e5e4"
-      ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2059.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SDA",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "596f7cef51b54488"
+        "88cec3ae70b1749d"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.13 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -3809,21 +4439,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "8701e35c0b2c7859"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2159.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_A",
       "layer": 1,
       "designator": "J2",
@@ -3869,21 +4484,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "ce5b2f0ae6d280c9"
-      ],
-      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J2.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2159.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "AT8236_5V",
       "layer": 1,
       "designator": "J2",
@@ -3914,11 +4514,41 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "488b43b44ded24c4"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2159.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "bf4e25cf0ded5b4f"
+      ],
+      "message": "track (net L_ENC_B) runs 0.0mil from the drill of pad J2.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2159.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "I2C_SDA",
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "596f7cef51b54488"
+        "88cec3ae70b1749d"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J2.14 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -4019,21 +4649,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.5mil from the drill of pad J2.15 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2259.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "AT8236_5V",
       "layer": 1,
       "designator": "J2",
@@ -4116,51 +4731,6 @@
         "c97617fb5a524dde"
       ],
       "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "8701e35c0b2c7859"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2359.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "a16c985bc1a76c75"
-      ],
-      "message": "track (net R_ENC_B) runs 0.5mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 2359.4,
         "y": -2378
@@ -4259,6 +4829,36 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "488b43b44ded24c4"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "5fb77d3cb5459c74"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.16 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2359.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "L_IN1",
       "layer": 2,
       "designator": "J2",
@@ -4304,51 +4904,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2459.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_DOWN",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "ae3f017260bb58bb"
-      ],
-      "message": "track (net BTN_DOWN) runs 0.5mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2459.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "8701e35c0b2c7859"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2459.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_B",
       "layer": 2,
       "designator": "J2",
@@ -4369,21 +4924,6 @@
       "designator": "J2",
       "primitives": [
         "b2ce24c51113a9bf"
-      ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2459.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "a16c985bc1a76c75"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -4514,6 +5054,96 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "ec3503bfc96c96cd"
+      ],
+      "message": "track (net BTN_DOWN) runs 1.1mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "302f546c0715b138"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.5mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "4ef8f09c4e1d7477"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "0640bbfc0d1df710"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "488b43b44ded24c4"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "5fb77d3cb5459c74"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.17 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2459.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "L_IN2",
       "layer": 2,
       "designator": "J2",
@@ -4574,36 +5204,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_DOWN",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "ae3f017260bb58bb"
-      ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_B",
       "layer": 2,
       "designator": "J2",
@@ -4624,21 +5224,6 @@
       "designator": "J2",
       "primitives": [
         "b2ce24c51113a9bf"
-      ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2559.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "a16c985bc1a76c75"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -4769,6 +5354,81 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "ec3503bfc96c96cd"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "302f546c0715b138"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "4ef8f09c4e1d7477"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "0640bbfc0d1df710"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "5fb77d3cb5459c74"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.18 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2559.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "L_IN2",
       "layer": 2,
       "designator": "J2",
@@ -4814,36 +5474,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "L_ENC_A",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "b4319c4a902e4d87"
-      ],
-      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2659.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_DOWN",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "ae3f017260bb58bb"
-      ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2659.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "R_ENC_B",
       "layer": 2,
       "designator": "J2",
@@ -4864,21 +5494,6 @@
       "designator": "J2",
       "primitives": [
         "b2ce24c51113a9bf"
-      ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2659.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "a16c985bc1a76c75"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -5024,6 +5639,81 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "ec3503bfc96c96cd"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "302f546c0715b138"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "4ef8f09c4e1d7477"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "R_ENC_B",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "0640bbfc0d1df710"
+      ],
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "L_ENC_A",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "5fb77d3cb5459c74"
+      ],
+      "message": "track (net L_ENC_A) runs 0.0mil from the drill of pad J2.19 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2659.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "R_ENC_B",
       "layer": 2,
       "designator": "J2",
@@ -5044,21 +5734,6 @@
       "designator": "J2",
       "primitives": [
         "b2ce24c51113a9bf"
-      ],
-      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 2759.4,
-        "y": -2378
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "R_ENC_B",
-      "layer": 2,
-      "designator": "J2",
-      "primitives": [
-        "a16c985bc1a76c75"
       ],
       "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -5219,15 +5894,15 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_DOWN",
+      "net": "R_ENC_B",
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "ae3f017260bb58bb"
+        "0640bbfc0d1df710"
       ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.21 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net R_ENC_B) runs 0.0mil from the drill of pad J2.20 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 2859.4,
+        "x": 2759.4,
         "y": -2378
       }
     },
@@ -5328,11 +6003,11 @@
       "layer": 2,
       "designator": "J2",
       "primitives": [
-        "ae3f017260bb58bb"
+        "302f546c0715b138"
       ],
-      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.22 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.21 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
-        "x": 2959.4,
+        "x": 2859.4,
         "y": -2378
       }
     },
@@ -5406,6 +6081,21 @@
         "a21e2b7e246ed2ba"
       ],
       "message": "track (net AT8236_5V) runs 0.0mil from the drill of pad J2.22 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 2959.4,
+        "y": -2378
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_DOWN",
+      "layer": 2,
+      "designator": "J2",
+      "primitives": [
+        "302f546c0715b138"
+      ],
+      "message": "track (net BTN_DOWN) runs 0.0mil from the drill of pad J2.22 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 2959.4,
         "y": -2378
@@ -6813,9 +7503,24 @@
       "layer": 2,
       "designator": "J5",
       "primitives": [
-        "98f29879b050e5d3"
+        "d429797c5a138d97"
       ],
-      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "message": "track (net I2C_SDA) runs 3.3mil from the drill of pad J5.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -1029.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J5",
+      "primitives": [
+        "b61b1c5ccc4a4149"
+      ],
+      "message": "track (net I2C_SDA) runs 3.3mil from the drill of pad J5.7 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 149.6,
         "y": -1029.5
@@ -6899,11 +7604,56 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
+        "eec64c334fdde2d5"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -929.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
+        "f51d2e544b4ccc05"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -929.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "I2C_SDA",
       "layer": 2,
       "designator": "J5",
       "primitives": [
-        "98f29879b050e5d3"
+        "d429797c5a138d97"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -929.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J5",
+      "primitives": [
+        "b61b1c5ccc4a4149"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.6 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7004,11 +7754,56 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
+        "eec64c334fdde2d5"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -829.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
+        "f51d2e544b4ccc05"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -829.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "I2C_SDA",
       "layer": 2,
       "designator": "J5",
       "primitives": [
-        "98f29879b050e5d3"
+        "d429797c5a138d97"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -829.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J5",
+      "primitives": [
+        "b61b1c5ccc4a4149"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.5 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7098,6 +7893,36 @@
       "layer": 1,
       "designator": "J5",
       "primitives": [
+        "eec64c334fdde2d5"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -729.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
+        "f51d2e544b4ccc05"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -729.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 1,
+      "designator": "J5",
+      "primitives": [
         "2d52ff12a2032688"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
@@ -7143,7 +7968,7 @@
       "layer": 1,
       "designator": "J5",
       "primitives": [
-        "aba16ae94cb190d0"
+        "eec64c334fdde2d5"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7158,7 +7983,7 @@
       "layer": 1,
       "designator": "J5",
       "primitives": [
-        "49848700cc7ad2df"
+        "f51d2e544b4ccc05"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7173,7 +7998,22 @@
       "layer": 2,
       "designator": "J5",
       "primitives": [
-        "98f29879b050e5d3"
+        "d429797c5a138d97"
+      ],
+      "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 149.6,
+        "y": -629.5
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SDA",
+      "layer": 2,
+      "designator": "J5",
+      "primitives": [
+        "b61b1c5ccc4a4149"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7278,22 +8118,7 @@
       "layer": 1,
       "designator": "J5",
       "primitives": [
-        "aba16ae94cb190d0"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 149.6,
-        "y": -529.5
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 1,
-      "designator": "J5",
-      "primitives": [
-        "49848700cc7ad2df"
+        "eec64c334fdde2d5"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J5.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7308,7 +8133,7 @@
       "layer": 2,
       "designator": "J5",
       "primitives": [
-        "98f29879b050e5d3"
+        "d429797c5a138d97"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J5.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7354,21 +8179,6 @@
       "designator": "J6",
       "primitives": [
         "6bae62d7eff3c783"
-      ],
-      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1508.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J6",
-      "primitives": [
-        "bcf6d04dfdc2a23d"
       ],
       "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7499,51 +8309,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "6271653c5aa2aad9"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1508.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1508.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1508.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "3V3",
       "layer": 2,
       "designator": "J6",
@@ -7566,6 +8331,51 @@
         "33c7b0773c2b7ccf"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1508.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J6",
+      "primitives": [
+        "dfb36abff10a6504"
+      ],
+      "message": "track (net I2C_SCL) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1508.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1508.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.1 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1508.3,
         "y": -1141.7
@@ -7634,21 +8444,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "I2C_SCL",
-      "layer": 2,
-      "designator": "J6",
-      "primitives": [
-        "bcf6d04dfdc2a23d"
-      ],
-      "message": "track (net I2C_SCL) runs 3.7mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1408.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "I2C_SDA",
       "layer": 1,
       "designator": "J6",
@@ -7754,11 +8549,26 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "I2C_SCL",
+      "layer": 2,
+      "designator": "J6",
+      "primitives": [
+        "dfb36abff10a6504"
+      ],
+      "message": "track (net I2C_SCL) runs 3.7mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1408.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "BTN_UP",
       "layer": 1,
       "designator": "J6",
       "primitives": [
-        "6271653c5aa2aad9"
+        "a3db6c9004fbf176"
       ],
       "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7773,22 +8583,7 @@
       "layer": 1,
       "designator": "J6",
       "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1408.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "9b5e5f01f096f285"
+        "180340906999f592"
       ],
       "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7803,7 +8598,7 @@
       "layer": 2,
       "designator": "J6",
       "primitives": [
-        "663715e83513e65c"
+        "5c563f00fd69f6d7"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J6.2 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -7964,51 +8759,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1308.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1308.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J6",
-      "primitives": [
-        "591e99b7686a9d21"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1308.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "3V3",
       "layer": 2,
       "designator": "J6",
@@ -8054,11 +8804,56 @@
     {
       "type": "clearance",
       "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J6",
+      "primitives": [
+        "1166bd85d3bce561"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1308.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1308.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1308.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
       "net": "I2C_SDA",
       "layer": 2,
       "designator": "J6",
       "primitives": [
-        "663715e83513e65c"
+        "5c563f00fd69f6d7"
       ],
       "message": "track (net I2C_SDA) runs 0.0mil from the drill of pad J6.3 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
@@ -8144,51 +8939,6 @@
     {
       "type": "clearance",
       "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "6c5c5c335f1ae4a3"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1208.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "BTN_UP",
-      "layer": 1,
-      "designator": "J6",
-      "primitives": [
-        "9b5e5f01f096f285"
-      ],
-      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1208.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
-      "net": "3V3",
-      "layer": 2,
-      "designator": "J6",
-      "primitives": [
-        "591e99b7686a9d21"
-      ],
-      "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
-      "at": {
-        "x": 1208.3,
-        "y": -1141.7
-      }
-    },
-    {
-      "type": "clearance",
-      "level": "ERROR",
       "net": "3V3",
       "layer": 2,
       "designator": "J6",
@@ -8226,6 +8976,51 @@
         "33c7b0773c2b7ccf"
       ],
       "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1208.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "3V3",
+      "layer": 2,
+      "designator": "J6",
+      "primitives": [
+        "1166bd85d3bce561"
+      ],
+      "message": "track (net 3V3) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1208.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "a3db6c9004fbf176"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
+      "at": {
+        "x": 1208.3,
+        "y": -1141.7
+      }
+    },
+    {
+      "type": "clearance",
+      "level": "ERROR",
+      "net": "BTN_UP",
+      "layer": 1,
+      "designator": "J6",
+      "primitives": [
+        "180340906999f592"
+      ],
+      "message": "track (net BTN_UP) runs 0.0mil from the drill of pad J6.4 — under the 6.9mil hole-to-track rule [规范 §1.1 最小间距 — pcb-design-rules.md]",
       "at": {
         "x": 1208.3,
         "y": -1141.7
