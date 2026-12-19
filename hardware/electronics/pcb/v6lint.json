@@ -6,9 +6,9 @@
       "complete": true,
       "componentsInventoryKnown": true,
       "padsInventoryKnown": true,
-      "componentCount": 22,
-      "totalPads": 126,
-      "knownGeometryPads": 126,
+      "componentCount": 28,
+      "totalPads": 141,
+      "knownGeometryPads": 141,
       "unsupportedGeometryPads": 0,
       "exactClearancePads": 0,
       "unknownGeometryPads": 0,
@@ -16,17 +16,17 @@
     },
     "score": 0,
     "verdict": "very-hard",
-    "componentCount": 22,
+    "componentCount": 28,
     "minGapMil": 5.98,
     "overlaps": null,
     "outsideOutline": null,
     "tightSpacing": null,
     "sides": {
-      "top": 22
+      "top": 28
     },
-    "signalNets": 28,
-    "ratsnestLenMil": 28613.5,
-    "crossingCount": 59,
+    "signalNets": 31,
+    "ratsnestLenMil": 30231.66,
+    "crossingCount": 70,
     "crossings": [
       {
         "netA": "ADC_RAW",
@@ -221,6 +221,72 @@
         "y": -1331.88
       },
       {
+        "netA": "BZ_BASE",
+        "netB": "I2C_SCL",
+        "x": 1782.55,
+        "y": -1758.17
+      },
+      {
+        "netA": "BZ_BASE",
+        "netB": "L_ENC_A",
+        "x": 1753.89,
+        "y": -1770.96
+      },
+      {
+        "netA": "BZ_BASE",
+        "netB": "L_ENC_B",
+        "x": 1719.11,
+        "y": -1786.49
+      },
+      {
+        "netA": "BZ_BASE",
+        "netB": "L_ENC_B",
+        "x": 1686.76,
+        "y": -1735.61
+      },
+      {
+        "netA": "BZ_DRV",
+        "netB": "I2C_SDA",
+        "x": 1576.99,
+        "y": -1748.55
+      },
+      {
+        "netA": "BZ_DRV",
+        "netB": "VIN_ADC",
+        "x": 1324.12,
+        "y": -1684.09
+      },
+      {
+        "netA": "ESP_5V",
+        "netB": "I2C_SCL",
+        "x": 1938.49,
+        "y": -1960.85
+      },
+      {
+        "netA": "ESP_5V",
+        "netB": "L_ENC_A",
+        "x": 1845.67,
+        "y": -1956.4
+      },
+      {
+        "netA": "ESP_5V",
+        "netB": "L_ENC_B",
+        "x": 1826.55,
+        "y": -1955.48
+      },
+      {
+        "netA": "ESP_5V",
+        "netB": "R_ENC_A",
+        "x": 1982.21,
+        "y": -1962.96
+      },
+      {
+        "netA": "ESP_5V",
+        "netB": "R_ENC_B",
+        "x": 1970.55,
+        "y": -1962.39
+      },
+      {
         "netA": "I2C_SCL",
         "netB": "I2C_SDA",
         "x": 1227.04,
@@ -383,6 +449,6 @@
         "y": -2602.13
       }
     ],
-    "summary": "score 0/100 (very-hard): 22 comps, 0 short, 0 overlap, 0 off-board, 0 tight; 28 signal nets, ratsnest 28614mil, 59 crossings"
+    "summary": "score 0/100 (very-hard): 28 comps, 0 short, 0 overlap, 0 off-board, 0 tight; 31 signal nets, ratsnest 30232mil, 70 crossings"
   }
 }

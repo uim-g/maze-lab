@@ -1,9 +1,9 @@
 ﻿{
-  "id": "req_774",
+  "id": "req_979",
   "type": "response",
   "version": "v1",
-  "windowId": "dc83b621-fdc2-427a-87ac-456e99dae781",
-  "createdAt": "2026-12-17T18:31:52.8102229Z",
+  "windowId": "ba5a7726-35b1-4198-a69c-04cba2b81c22",
+  "createdAt": "2026-12-17T19:49:33.4247551Z",
   "ok": true,
   "result": {
     "saved": true
@@ -25,10 +25,6 @@
     "pageVisibility": "visible"
   },
   "mutationContextAvailable": true,
-  "seq": 596,
-  "seqAbandoned": 2,
-  "abandonedIds": [
-    "req_128",
-    "req_567"
-  ]
+  "seq": 133,
+  "seqAbandoned": 0
 }
