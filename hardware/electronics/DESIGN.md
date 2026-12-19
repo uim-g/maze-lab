@@ -18,15 +18,16 @@ The table identifies signal direction and purpose. Pin numbers, connector orient
 
 | Signal | Direction | Interpretation and check |
 |---|---|---|
-| D1–D8 | IR array → MCU | Eight parallel bits. Cover one channel at a time and record the order. The simulator uses left to right with black = 1. |
-| Left A/B, right A/B | Encoders → MCU | Quadrature feedback. Record direction and counts over several full revolutions per wheel. |
-| SDA, SCL | MCU ↔ IMU | I²C. Record stationary bias and the sign of a known rotation. |
-| Left and right input pairs | MCU → driver | Independent PWM and direction commands. Check that command, wheel and feedback labels refer to the same side. |
-| Voltage observation | Driver sense output → MCU | Proposed analog reading. Record the conversion scale and compare with an independent measurement. |
+| D1–D8 | IR array → MCU | `GPIO 4–7, 15–18` (`J3.5–J3.12`). Bench-confirmed `≤ 3.3 V` logic; `KEY`/`RST` active-low to `GND`. |
+| Left A/B, right A/B | Encoders → MCU | `GPIO 40/41` (left), `GPIO 38/39` (right) via `J4.5–J4.8`. Verify direction and counts per revolution. |
+| SDA, SCL | MCU ↔ IMU & OLED | `GPIO 8/9` shared I²C bus (`GY-521` on `J5`, `0.96"` OLED on `J6`). `R1/R2` (`4.7kΩ`) left `DNP` by default. |
+| Left and right input pairs | MCU → driver | `GPIO 10/11` (`L_IN1/2`), `GPIO 12/13` (`R_IN1/2`) via `J4.1–J4.4`. |
+| Voltage observation | Driver sense → MCU | `GPIO 1` (`VIN_ADC`) via `J4.10` → `R3` (`0Ω`, hold open until `8.4 V` bench measurement) / `R4` (`DNP`). |
+| HMI & buzzer | Carrier ↔ MCU | `GPIO 2/14/21/47` (`UP/DN/L/R` diagonal switches) + `GPIO 42` (`MLT-7525` passive buzzer via `SS8050` low-side switch). |
 
 ## Power domains
 
-The reference layout separates the 2S motor supply, the regulated supply for the controller board and IR module, and the low-voltage logic and IMU domain. Module supply voltage does not establish the level of a digital output. Record the board revision, rail readings under load, signal levels and connector orientation before finalizing the carrier.
+The finalized [`BHB_v1.0_RevB` carrier PCB](pcb/) separates `AT8236_5V` (feeding `J3` IR directly) from `ESP_5V` via a `D1 SS34` Schottky anti-backfeed diode, filtered by `2× 220µF/16V` (`C1/C2`) and `100nF` (`C3`). The passive buzzer (`MLT-7525`) is powered from `ESP_5V` through `R6` (`10Ω`) to avoid dipping the ESP32 onboard `3.3 V` LDO, which supplies only `MPU6050` (`J5`) and `OLED` (`J6`). Driver `3V3` pins (`J4.9/J4.11`) are explicitly `NC`.
 
 ## Assembly review
 

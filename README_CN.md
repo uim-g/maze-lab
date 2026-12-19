@@ -21,13 +21,25 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 | 子系统 | 选型与设计参数 | 说明 |
 | :--- | :--- | :--- |
 | **底盘与包络** | 自制双层黑色 PETG 板（板宽 `100 mm`，`4× M3×30 mm` 铜柱） | CAD 包络 **`155 × 175 × 69.27 mm`**（规则上限 `230 × 230 × 100 mm`，带线实高待测） |
-| **主控与载板** | **YD-ESP32-S3-N16R8**（44 针双 USB-C）+ 定制双层 PCB（`72 × 54 mm`） | 2.54 mm 排母插接不直焊；计划用独立 NVS 槽位隔离 Level 1 / Level 2 地图 |
+| **主控与载板** | **YD-ESP32-S3-N16R8**（44 针双 USB-C）+ 定版 **`BHB_v1.0_RevB`** 双层 PCB（`80.0 × 76.0 mm`，28 颗器件） | `25.40 mm` 排母插接、双层天线禁铜区、集成 `0.96"` I²C OLED、6 颗对角按键与 `MLT-7525` 无源蜂鸣器（`GPIO 42`） |
 | **循迹传感** | **亚博 `YB-MUX04-2.0`** 八路数字红外（间距 `11.1 mm`，轴前 `84.95 mm`） | 8 路并行 GPIO 低延迟读取 + 板载 `KEY` 一键校准 |
 | **动力与编码** | **2× 塔克 MC310**（`7.4 V`, `450 RPM`, `1:20`, 13 线霍尔）+ `65 × 26 mm` 橡胶胎 | 轮距 `129 mm`；四倍频 `1040 counts/rev`（`~0.20 mm/count`），配 `2 mm` 钢制 U 型支架 |
 | **驱动与稳压** | **塔克 AT8236（`TK-MD320A V2.0`）** 双路驱动模块 | 集成 `5V/5A` + `3.3V` 稳压、原生 `3.3V` 编码器口、总开关与 `VIN` 电压检测 |
 | **姿态与供电** | **GY-521 MPU6050**（I²C `0x68`）+ **2S EVE 18650**（`3500 mAh 3C` 底部快换） | 前置 **Zave `CY-12A`** 牛眼轮三点支承；所有物理参数均待实车装调标定 |
 
 离线使用时，打开上方 HTML 链接，在 GitHub 点击 **Download raw file**，双击下载的文件，用支持 WebGL 2 的新版浏览器打开。模型和渲染库全部内嵌。数字几何检查已通过，实体装配与打印公差仍需验证。
+
+### 主控载板 PCB（`BHB_v1.0_RevB` · 最终打样版）
+
+| 顶面渲染（`top.png`） | 底面渲染（`bottom.png`） |
+| :---: | :---: |
+| ![顶面渲染](hardware/electronics/pcb/top.png) | ![底面渲染](hardware/electronics/pcb/bottom.png) |
+
+[PCB 目录与装焊清单](hardware/electronics/pcb/) · [嘉立创 EDA Pro 工程](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [最终打样 Gerber](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28 器件原理图](hardware/electronics/pcb/SCH_P1.png) · [硬件发布页 `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
+
+- **`80.0 × 76.0 mm`（`R2` 圆角）、双层 FR-4（`1.6 mm`，`1 oz`）**，`72.0 × 68.0 mm` M3 孔距；**28 器件 / 141 焊盘 / 34 网络 / 237 走线 / 28 过孔（22 个 GND 缝合 + 6 个信号）/ 115 泪滴 / 原生 DRC 0 违例**。
+- **供电与保护**：`D1 SS34` 防倒灌二极管、`2× 220µF/16V` 主滤波 + `3× 100nF` 去耦；`J4.9/J4.11`（`3V3`）悬空 `NC`；`R1/R2/R4` 默认 `DNP`；`R3`（`0Ω`）待 8.4 V 满电实测 `J4.10` 后再焊。
+- **人机交互与声光反馈**：`0.96"` I²C OLED（`J6`）、6 颗对角接线按键（`UP/DN/L/R` + 红外 `KEY/RST`），以及 `MLT-7525` 无源蜂鸣器（`GPIO 42` 经 `SS8050` + `1N4148W` + `R5 470Ω` + `R6 10Ω` + `R7 47kΩ` 由 `ESP_5V` 驱动）。
 
 ## 工程文档
 
@@ -40,7 +52,7 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 ## 离线运行
 
-[下载 MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/latest/download/MazeLab-Apple-Dark.html)，保存后双击，用支持 WebGL 2 的浏览器打开。控制器、Three.js、三维装配和徽标均已内嵌，无需服务器或安装依赖。
+[下载 MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/download/v1.1.0-s1.1-appearance/MazeLab-Apple-Dark.html)，保存后双击，用支持 WebGL 2 的浏览器打开。控制器、Three.js、三维装配和徽标均已内嵌，无需服务器或安装依赖。
 
 选择闭环训练场，先探图，再在同一地图上竞速。比较策略时固定地图和故障种子。换图前可导出记录，在回放中检查路口读数，也可以从较早的状态建立分支。
 
@@ -185,6 +197,7 @@ sh simulator/rebuild.sh
 
 | 路径 | 内容 |
 |---|---|
+| [hardware/electronics/pcb/](hardware/electronics/pcb/) | 定版 `BHB_v1.0_RevB` 主控载板（`.epro2`、Gerber、原理图、双面渲染与 DRC） |
 | [hardware/mechanical/cad/](hardware/mechanical/cad/) | 参数化建模、3MF 零件、总装与离线查看器 |
 | [simulator/](simulator/) | 仿真源码、构建脚本和[离线成品](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | 浏览器使用的 C++ 与 WASM 控制器 |
@@ -200,3 +213,5 @@ sh simulator/rebuild.sh
 Phase 从开环台架发展到离线竞速，Sprint 逐步优化速度、稳定性、路线与界面。历史依据留存文件重建，提交日期为整理发布时间。详见[双语更新日志](CHANGELOG.md)中的依据和附件。
 
 [Phase 1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab/releases/tag/v0.9.0-phase9) · [S0.1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-s0.1) · [S0.2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-s0.2) · [S0.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-s0.3) · [S0.3.1](https://github.com/uim-g/maze-lab/releases/tag/v0.3.1-s0.3.1) · [S0.3.2](https://github.com/uim-g/maze-lab/releases/tag/v0.3.2-s0.3.2) · [S0.3.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.3-s0.3.3) · [S0.3.4](https://github.com/uim-g/maze-lab/releases/tag/v0.3.4-s0.3.4) · [S0.3.5](https://github.com/uim-g/maze-lab/releases/tag/v0.3.5-s0.3.5) · [S0.3.6](https://github.com/uim-g/maze-lab/releases/tag/v0.3.6-s0.3.6) · [S0.3.7](https://github.com/uim-g/maze-lab/releases/tag/v0.3.7-s0.3.7) · [S0.3.8](https://github.com/uim-g/maze-lab/releases/tag/v0.3.8-s0.3.8) · [S0.3.9](https://github.com/uim-g/maze-lab/releases/tag/v0.3.9-s0.3.9) · [S0.4.0](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-s0.4.0) · [S0.4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-s0.4.1) · [S1.0](https://github.com/uim-g/maze-lab/releases/tag/v1.0.0-s1.0) · [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) · [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) · [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance)
+
+**主控载板 PCB 里程碑：** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B（最终打样版）](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)**

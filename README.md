@@ -21,13 +21,25 @@ The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the
 | Subsystem | Selected Component / Target Spec | Notes |
 | :--- | :--- | :--- |
 | **Chassis & Envelope** | Custom double-deck Black PETG (`100 mm` plate width, `4× M3×30 mm` brass standoffs) | CAD envelope **`155 × 175 × 69.27 mm`** (rule limit `230 × 230 × 100 mm`; physical height with wiring to be verified) |
-| **Controller** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on custom 2-layer carrier PCB (`72 × 54 mm`) | Socketed on `2.54 mm` female headers; separate NVS map slots planned for Level 1 & Level 2 |
+| **Controller & Carrier PCB** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on finalized **`BHB_v1.0_RevB`** 2-layer PCB (`80.0 × 76.0 mm`, 28 parts) | `25.40 mm` socketed headers, dual-layer antenna keepout, `0.96"` I²C OLED, 6 diagonal buttons & `MLT-7525` buzzer (`GPIO 42`) |
 | **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `84.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
 | **Drive & Encoders** | **2× XTARK MC310** (`7.4 V`, `450 RPM`, `1:20`, 13-line Hall) + `65 × 26 mm` rubber tires | `129 mm` wheel track; `1040 counts/rev` (`~0.20 mm/count`), XTARK `2 mm` steel U-bracket |
 | **Motor Driver** | **XTARK AT8236 (`TK-MD320A V2.0`)** dual-channel driver | Onboard `5V/5A` + `3.3V` regulators, native `3.3V` encoder ports, master switch & `VIN` sense |
 | **IMU & Power** | **GY-521 MPU6050** (I²C `0x68`) + **2S EVE 18650** (`3500 mAh 3C`, underslung quick-swap) | Front **Zave `CY-12A`** ball caster for three-point contact; all physical specs await bench calibration |
 
 For offline use, open the HTML link above, choose **Download raw file** on GitHub and double-click the saved file in a recent WebGL 2 browser. The model and rendering libraries are embedded. Geometry checks passed. Physical fit and printing tolerances still need testing.
+
+### Carrier PCB (`BHB_v1.0_RevB` — Final Tapeout)
+
+| Top Render (`top.png`) | Bottom Render (`bottom.png`) |
+| :---: | :---: |
+| ![Top Render](hardware/electronics/pcb/top.png) | ![Bottom Render](hardware/electronics/pcb/bottom.png) |
+
+[PCB folder & checklist](hardware/electronics/pcb/) · [EasyEDA Pro project](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [Final Gerber ZIP](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28-part schematic](hardware/electronics/pcb/SCH_P1.png) · [Hardware release `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
+
+- **`80.0 × 76.0 mm` (`R2`), 2-layer FR-4 (`1.6 mm`, `1 oz`)**, `72.0 × 68.0 mm` M3 mounting pattern, **28 parts / 141 pads / 34 nets / 237 tracks / 28 vias (`22 GND` stitching + `6 signal`) / 115 teardrops / 0 native DRC errors**.
+- **Power & Protection**: `D1 SS34` anti-backfeed diode, `2× 220µF/16V` bulk + `3× 100nF` decoupling; `J4.9/J4.11` (`3V3`) left `NC`; `R1/R2/R4` `DNP`; `R3` (`0Ω`) held open until `J4.10` is bench-verified at `8.4 V`.
+- **HMI & Audio**: `0.96"` I²C OLED (`J6`), 6 diagonal-wired tactile switches (`UP/DN/L/R` + IR `KEY/RST`), and `MLT-7525` passive buzzer (`GPIO 42`, `SS8050` + `1N4148W` + `R5 470Ω` + `R6 10Ω` + `R7 47kΩ` powered from `ESP_5V`).
 
 ## Engineering guides
 
@@ -40,7 +52,7 @@ For offline use, open the HTML link above, choose **Download raw file** on GitHu
 
 ## Run offline
 
-[Download MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/latest/download/MazeLab-Apple-Dark.html) and double-click the saved file in a WebGL 2 browser. The controller, Three.js, assembly and logos are embedded. No server or package installation is required.
+[Download MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/download/v1.1.0-s1.1-appearance/MazeLab-Apple-Dark.html) and double-click the saved file in a WebGL 2 browser. The controller, Three.js, assembly and logos are embedded. No server or package installation is required.
 
 Choose Loop course, press Run, then select Race saved route on the same map. To compare strategies, keep the maze and fault seeds fixed. Export a trace before changing maps. Use replay to inspect a junction and branch from an earlier state.
 
@@ -185,6 +197,7 @@ sh simulator/rebuild.sh
 
 | Path | Contents |
 |---|---|
+| [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic, renders & DRC) |
 | [hardware/mechanical/cad/](hardware/mechanical/cad/) | Parametric models, 3MF parts, assembly and offline viewer |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | C++ and WASM controller for the browser |
@@ -200,3 +213,5 @@ Team code uses the [MIT license](LICENSE). [Three.js](simulator/render/LICENSE) 
 Phases cover the bench through offline racing. Sprints cover speed, robustness, routing and appearance. This timeline was reconstructed from preserved files. Commit dates record publication work. See the [bilingual changelog](CHANGELOG.md) for evidence and assets.
 
 [Phase 1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab/releases/tag/v0.9.0-phase9) · [S0.1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-s0.1) · [S0.2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-s0.2) · [S0.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-s0.3) · [S0.3.1](https://github.com/uim-g/maze-lab/releases/tag/v0.3.1-s0.3.1) · [S0.3.2](https://github.com/uim-g/maze-lab/releases/tag/v0.3.2-s0.3.2) · [S0.3.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.3-s0.3.3) · [S0.3.4](https://github.com/uim-g/maze-lab/releases/tag/v0.3.4-s0.3.4) · [S0.3.5](https://github.com/uim-g/maze-lab/releases/tag/v0.3.5-s0.3.5) · [S0.3.6](https://github.com/uim-g/maze-lab/releases/tag/v0.3.6-s0.3.6) · [S0.3.7](https://github.com/uim-g/maze-lab/releases/tag/v0.3.7-s0.3.7) · [S0.3.8](https://github.com/uim-g/maze-lab/releases/tag/v0.3.8-s0.3.8) · [S0.3.9](https://github.com/uim-g/maze-lab/releases/tag/v0.3.9-s0.3.9) · [S0.4.0](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-s0.4.0) · [S0.4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-s0.4.1) · [S1.0](https://github.com/uim-g/maze-lab/releases/tag/v1.0.0-s1.0) · [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) · [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) · [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance)
+
+**Carrier PCB milestones:** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B (Final Tapeout)](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)**
