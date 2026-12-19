@@ -1,16 +1,12 @@
 {
-  "id": "req_346",
+  "id": "req_483",
   "type": "response",
   "version": "v1",
   "windowId": "dc83b621-fdc2-427a-87ac-456e99dae781",
-  "createdAt": "2026-12-17T16:53:53.5363238Z",
+  "createdAt": "2026-12-17T17:19:15.5757477Z",
   "ok": true,
   "result": {
-    "arcCount": 0,
-    "arcs": [],
-    "arcsAvailable": true,
-    "count": 0,
-    "lines": []
+    "saved": true
   },
   "context": {
     "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
@@ -29,7 +25,7 @@
     "pageVisibility": "visible"
   },
   "mutationContextAvailable": true,
-  "seq": 294,
+  "seq": 396,
   "seqAbandoned": 1,
   "abandonedIds": [
     "req_128"

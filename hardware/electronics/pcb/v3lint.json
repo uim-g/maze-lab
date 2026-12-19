@@ -1,0 +1,508 @@
+{
+  "report": {
+    "ok": true,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 22,
+      "totalPads": 126,
+      "knownGeometryPads": 126,
+      "unsupportedGeometryPads": 0,
+      "exactClearancePads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "score": 0,
+    "verdict": "very-hard",
+    "componentCount": 22,
+    "minGapMil": 5.98,
+    "overlaps": null,
+    "outsideOutline": null,
+    "tightSpacing": null,
+    "sides": {
+      "top": 22
+    },
+    "signalNets": 28,
+    "ratsnestLenMil": 36470.58,
+    "crossingCount": 79,
+    "crossings": [
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_IN1",
+        "x": 2054.76,
+        "y": -2582.46
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_IN2",
+        "x": 2066.38,
+        "y": -2661.22
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_IN1",
+        "x": 2057.08,
+        "y": -2598.2
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_IN2",
+        "x": 2064.86,
+        "y": -2650.92
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "I2C_SCL",
+        "x": 2248.81,
+        "y": -2298.62
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D1",
+        "x": 852.18,
+        "y": -2843.76
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D2",
+        "x": 953.69,
+        "y": -2841.13
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D3",
+        "x": 1055.21,
+        "y": -2838.5
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D4",
+        "x": 1156.73,
+        "y": -2835.86
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D5",
+        "x": 1258.25,
+        "y": -2833.23
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D6",
+        "x": 1359.77,
+        "y": -2830.59
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D7",
+        "x": 1461.29,
+        "y": -2827.96
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D8",
+        "x": 1562.81,
+        "y": -2825.33
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_KEY",
+        "x": 648.56,
+        "y": -2849.05
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_RST",
+        "x": 750.88,
+        "y": -2846.39
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_ENC_A",
+        "x": 1869.33,
+        "y": -2817.37
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_ENC_B",
+        "x": 1957.09,
+        "y": -2815.1
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN1",
+        "x": 2234.08,
+        "y": -2422.67
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN1",
+        "x": 1788.79,
+        "y": -2819.46
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN2",
+        "x": 2222.25,
+        "y": -2522.32
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN2",
+        "x": 1891.79,
+        "y": -2816.79
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_IN1",
+        "x": 2224.61,
+        "y": -2502.41
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_IN2",
+        "x": 2217.33,
+        "y": -2563.75
+      },
+      {
+        "netA": "BTN_DOWN",
+        "netB": "BTN_LEFT",
+        "x": 2307.74,
+        "y": -1114.42
+      },
+      {
+        "netA": "BTN_DOWN",
+        "netB": "ESP_5V",
+        "x": 2701.92,
+        "y": -2158.72
+      },
+      {
+        "netA": "BTN_LEFT",
+        "netB": "BTN_RIGHT",
+        "x": 2484.97,
+        "y": -1252.86
+      },
+      {
+        "netA": "BTN_LEFT",
+        "netB": "BTN_UP",
+        "x": 1880.99,
+        "y": -781.07
+      },
+      {
+        "netA": "BTN_LEFT",
+        "netB": "IR_RST",
+        "x": 1961.14,
+        "y": -843.68
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "I2C_SCL",
+        "x": 1343.04,
+        "y": -1239.69
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "I2C_SDA",
+        "x": 1265.77,
+        "y": -1305.57
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "IR_KEY",
+        "x": 1439.92,
+        "y": -1157.1
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "IR_RST",
+        "x": 2124.38,
+        "y": -573.56
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "IR_KEY",
+        "x": 1380.7,
+        "y": -1283.72
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "IR_RST",
+        "x": 1565.01,
+        "y": -1499.2
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "L_ENC_A",
+        "x": 1608.61,
+        "y": -1550.17
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "L_ENC_B",
+        "x": 1494.33,
+        "y": -1416.57
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "R_ENC_A",
+        "x": 1799.11,
+        "y": -1772.88
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "R_ENC_B",
+        "x": 1747.54,
+        "y": -1712.59
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IR_KEY",
+        "x": 1328.17,
+        "y": -1396.03
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "IR_RST",
+        "x": 1487.65,
+        "y": -1627.2
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "L_ENC_A",
+        "x": 1682.59,
+        "y": -1909.77
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "L_ENC_B",
+        "x": 1634.42,
+        "y": -1839.94
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "R_ENC_A",
+        "x": 1829.14,
+        "y": -2122.19
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "R_ENC_B",
+        "x": 1841.31,
+        "y": -2139.83
+      },
+      {
+        "netA": "I2C_SDA",
+        "netB": "VIN_ADC",
+        "x": 1831.77,
+        "y": -2126
+      },
+      {
+        "netA": "IR_D8",
+        "netB": "L_ENC_A",
+        "x": 1789.93,
+        "y": -2431.47
+      },
+      {
+        "netA": "IR_D8",
+        "netB": "L_ENC_B",
+        "x": 1815.49,
+        "y": -2387.15
+      },
+      {
+        "netA": "IR_D8",
+        "netB": "R_ENC_A",
+        "x": 1847.2,
+        "y": -2332.16
+      },
+      {
+        "netA": "IR_KEY",
+        "netB": "VIN_ADC",
+        "x": 1284.54,
+        "y": -1489.3
+      },
+      {
+        "netA": "IR_RST",
+        "netB": "L_ENC_A",
+        "x": 1589.71,
+        "y": -1458.32
+      },
+      {
+        "netA": "IR_RST",
+        "netB": "L_ENC_B",
+        "x": 1537.01,
+        "y": -1545.53
+      },
+      {
+        "netA": "IR_RST",
+        "netB": "R_ENC_B",
+        "x": 1664.55,
+        "y": -1334.47
+      },
+      {
+        "netA": "IR_RST",
+        "netB": "VIN_ADC",
+        "x": 1438.46,
+        "y": -1708.61
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_ENC_B",
+        "x": 1723.8,
+        "y": -2110.05
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_IN1",
+        "x": 1857.21,
+        "y": -2758.49
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_IN2",
+        "x": 1872.71,
+        "y": -2833.8
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "R_IN1",
+        "x": 1848.74,
+        "y": -2717.31
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "R_IN2",
+        "x": 1859.27,
+        "y": -2768.47
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "VIN_ADC",
+        "x": 1725.29,
+        "y": -2117.3
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "L_IN1",
+        "x": 1919.89,
+        "y": -2702.65
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "L_IN2",
+        "x": 1942.66,
+        "y": -2771.46
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_ENC_A",
+        "x": 1864.71,
+        "y": -2535.9
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_IN1",
+        "x": 1912.65,
+        "y": -2680.77
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_IN2",
+        "x": 1928.56,
+        "y": -2728.85
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "VIN_ADC",
+        "x": 1727.01,
+        "y": -2119.74
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_ENC_A",
+        "x": 1881.95,
+        "y": -2736.45
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_ENC_B",
+        "x": 1957.48,
+        "y": -2669.14
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_IN1",
+        "x": 2001.34,
+        "y": -2630.07
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_IN2",
+        "x": 1822.3,
+        "y": -2789.6
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_ENC_B",
+        "x": 1973.84,
+        "y": -2743.68
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_IN1",
+        "x": 2280.37,
+        "y": -2470.53
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_IN2",
+        "x": 2101.34,
+        "y": -2630.07
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_ENC_B",
+        "x": 1823.8,
+        "y": -2060.05
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_IN1",
+        "x": 1878.83,
+        "y": -2700.11
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_IN2",
+        "x": 1883.51,
+        "y": -2754.6
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "VIN_ADC",
+        "x": 1829.47,
+        "y": -2126
+      },
+      {
+        "netA": "R_ENC_B",
+        "netB": "R_IN1",
+        "x": 1954.75,
+        "y": -2656.7
+      },
+      {
+        "netA": "R_ENC_B",
+        "netB": "R_IN2",
+        "x": 1965.9,
+        "y": -2707.5
+      },
+      {
+        "netA": "R_ENC_B",
+        "netB": "VIN_ADC",
+        "x": 1838.27,
+        "y": -2126
+      }
+    ],
+    "summary": "score 0/100 (very-hard): 22 comps, 0 short, 0 overlap, 0 off-board, 0 tight; 28 signal nets, ratsnest 36471mil, 79 crossings"
+  }
+}
