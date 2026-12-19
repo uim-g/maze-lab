@@ -1,0 +1,388 @@
+﻿{
+  "report": {
+    "ok": true,
+    "incomplete": false,
+    "coverage": {
+      "complete": true,
+      "componentsInventoryKnown": true,
+      "padsInventoryKnown": true,
+      "componentCount": 22,
+      "totalPads": 126,
+      "knownGeometryPads": 126,
+      "unsupportedGeometryPads": 0,
+      "exactClearancePads": 0,
+      "unknownGeometryPads": 0,
+      "legacyGeometryPads": 0
+    },
+    "score": 0,
+    "verdict": "very-hard",
+    "componentCount": 22,
+    "minGapMil": 5.98,
+    "overlaps": null,
+    "outsideOutline": null,
+    "tightSpacing": null,
+    "sides": {
+      "top": 22
+    },
+    "signalNets": 28,
+    "ratsnestLenMil": 28613.5,
+    "crossingCount": 59,
+    "crossings": [
+      {
+        "netA": "ADC_RAW",
+        "netB": "AT8236_5V",
+        "x": 1966.15,
+        "y": -2268.87
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_ENC_A",
+        "x": 2025.9,
+        "y": -2320.56
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_ENC_B",
+        "x": 2098.69,
+        "y": -2383.53
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_IN1",
+        "x": 2257.98,
+        "y": -2521.33
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "L_IN2",
+        "x": 2320.01,
+        "y": -2574.99
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_ENC_A",
+        "x": 2163.91,
+        "y": -2439.95
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_ENC_B",
+        "x": 2276.81,
+        "y": -2537.62
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_IN1",
+        "x": 2291.56,
+        "y": -2550.38
+      },
+      {
+        "netA": "ADC_RAW",
+        "netB": "R_IN2",
+        "x": 2334.22,
+        "y": -2587.29
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "I2C_SCL",
+        "x": 2131.68,
+        "y": -2211.98
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "I2C_SDA",
+        "x": 1905.72,
+        "y": -2289.64
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D1",
+        "x": 1056.3,
+        "y": -2581.56
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D2",
+        "x": 1177.37,
+        "y": -2539.95
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D3",
+        "x": 1298.45,
+        "y": -2498.34
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D4",
+        "x": 1419.52,
+        "y": -2456.73
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_D5",
+        "x": 1540.6,
+        "y": -2415.12
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_KEY",
+        "x": 734.17,
+        "y": -2692.27
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "IR_RST",
+        "x": 747.04,
+        "y": -2687.84
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_ENC_A",
+        "x": 1995.35,
+        "y": -2258.84
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_ENC_B",
+        "x": 2015.1,
+        "y": -2252.05
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN1",
+        "x": 2350.89,
+        "y": -2390.03
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "L_IN2",
+        "x": 2400.12,
+        "y": -2461.78
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_ENC_A",
+        "x": 2083.39,
+        "y": -2228.58
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_ENC_B",
+        "x": 2107.8,
+        "y": -2220.19
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_IN1",
+        "x": 2409.03,
+        "y": -2474.78
+      },
+      {
+        "netA": "AT8236_5V",
+        "netB": "R_IN2",
+        "x": 2439.67,
+        "y": -2519.42
+      },
+      {
+        "netA": "BTN_DOWN",
+        "netB": "BTN_LEFT",
+        "x": 2460.96,
+        "y": -1279.24
+      },
+      {
+        "netA": "BTN_DOWN",
+        "netB": "BTN_RIGHT",
+        "x": 2479.83,
+        "y": -1348.72
+      },
+      {
+        "netA": "BTN_DOWN",
+        "netB": "ESP_5V",
+        "x": 2652.14,
+        "y": -1983.1
+      },
+      {
+        "netA": "BTN_LEFT",
+        "netB": "BTN_RIGHT",
+        "x": 2500.58,
+        "y": -1318.98
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "I2C_SCL",
+        "x": 1408.17,
+        "y": -1271.52
+      },
+      {
+        "netA": "BTN_UP",
+        "netB": "I2C_SDA",
+        "x": 1323.84,
+        "y": -1331.88
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "I2C_SDA",
+        "x": 1227.04,
+        "y": -1078.81
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "L_ENC_A",
+        "x": 1684.42,
+        "y": -1630.61
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "R_ENC_A",
+        "x": 2023.52,
+        "y": -2071.38
+      },
+      {
+        "netA": "I2C_SCL",
+        "netB": "R_ENC_B",
+        "x": 2039.94,
+        "y": -2092.73
+      },
+      {
+        "netA": "IR_KEY",
+        "netB": "IR_RST",
+        "x": 723.46,
+        "y": -2676.49
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_ENC_B",
+        "x": 1910.8,
+        "y": -2088
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_IN1",
+        "x": 2179.89,
+        "y": -2631.69
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "L_IN2",
+        "x": 2221.04,
+        "y": -2714.84
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "R_IN1",
+        "x": 2176.35,
+        "y": -2624.53
+      },
+      {
+        "netA": "L_ENC_A",
+        "netB": "R_IN2",
+        "x": 2200.51,
+        "y": -2673.35
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "L_IN1",
+        "x": 2220.22,
+        "y": -2574.68
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "L_IN2",
+        "x": 2267.55,
+        "y": -2649.12
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_ENC_A",
+        "x": 2207.76,
+        "y": -2555.09
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_IN1",
+        "x": 2229.97,
+        "y": -2590.02
+      },
+      {
+        "netA": "L_ENC_B",
+        "netB": "R_IN2",
+        "x": 2259.01,
+        "y": -2635.69
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_ENC_A",
+        "x": 2216.98,
+        "y": -2579.27
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_ENC_B",
+        "x": 2263.77,
+        "y": -2513.14
+      },
+      {
+        "netA": "L_IN1",
+        "netB": "R_IN1",
+        "x": 2192.14,
+        "y": -2614.37
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_ENC_A",
+        "x": 2251.97,
+        "y": -2671.14
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_ENC_B",
+        "x": 2306.71,
+        "y": -2593.78
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_IN1",
+        "x": 2375.77,
+        "y": -2496.19
+      },
+      {
+        "netA": "L_IN2",
+        "netB": "R_IN2",
+        "x": 2292.14,
+        "y": -2614.37
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_ENC_B",
+        "x": 2010.8,
+        "y": -2038
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_IN1",
+        "x": 2222.82,
+        "y": -2594.62
+      },
+      {
+        "netA": "R_ENC_A",
+        "netB": "R_IN2",
+        "x": 2242.51,
+        "y": -2646.31
+      },
+      {
+        "netA": "R_ENC_B",
+        "netB": "R_IN1",
+        "x": 2285.64,
+        "y": -2554.2
+      },
+      {
+        "netA": "R_ENC_B",
+        "netB": "R_IN2",
+        "x": 2311.16,
+        "y": -2602.13
+      }
+    ],
+    "summary": "score 0/100 (very-hard): 22 comps, 0 short, 0 overlap, 0 off-board, 0 tight; 28 signal nets, ratsnest 28614mil, 59 crossings"
+  }
+}

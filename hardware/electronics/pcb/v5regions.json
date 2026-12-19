@@ -1,0 +1,110 @@
+﻿{
+  "id": "req_792",
+  "type": "response",
+  "version": "v1",
+  "windowId": "dc83b621-fdc2-427a-87ac-456e99dae781",
+  "createdAt": "2026-12-17T18:32:44.546241Z",
+  "ok": true,
+  "result": {
+    "count": 2,
+    "regions": [
+      {
+        "bbox": {
+          "maxX": 807.1866,
+          "maxY": -1318.7976,
+          "minX": 432.97090000000003,
+          "minY": -2441.0449
+        },
+        "geometryAvailable": true,
+        "layer": 1,
+        "lineWidth": 0.2,
+        "locked": true,
+        "primitiveId": "ac1970f617fd27b3",
+        "regionName": null,
+        "ruleType": [
+          6,
+          5,
+          7
+        ],
+        "ruleTypeNames": [
+          "no-fills",
+          "no-wires",
+          "no-pours"
+        ],
+        "source": [
+          433.0709,
+          -1318.8976,
+          "L",
+          807.0866,
+          -1318.8976,
+          807.0866,
+          -2440.9449,
+          433.0709,
+          -2440.9449,
+          433.0709,
+          -1318.8976
+        ]
+      },
+      {
+        "bbox": {
+          "maxX": 807.1866,
+          "maxY": -1318.7976,
+          "minX": 432.97090000000003,
+          "minY": -2441.0449
+        },
+        "geometryAvailable": true,
+        "layer": 2,
+        "lineWidth": 0.2,
+        "locked": true,
+        "primitiveId": "a1d8fae21bc925b6",
+        "regionName": null,
+        "ruleType": [
+          6,
+          5,
+          7
+        ],
+        "ruleTypeNames": [
+          "no-fills",
+          "no-wires",
+          "no-pours"
+        ],
+        "source": [
+          433.0709,
+          -1318.8976,
+          "L",
+          807.0866,
+          -1318.8976,
+          807.0866,
+          -2440.9449,
+          433.0709,
+          -2440.9449,
+          433.0709,
+          -1318.8976
+        ]
+      }
+    ]
+  },
+  "context": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 605,
+  "seqAbandoned": 2,
+  "abandonedIds": [
+    "req_128",
+    "req_567"
+  ]
+}
