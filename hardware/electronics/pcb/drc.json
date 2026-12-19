@@ -1,11 +1,31 @@
 {
-  "passed": true,
-  "total": 0,
-  "counts": {},
-  "netCounts": {},
-  "violations": [],
-  "nativeResult": {
+  "id": "req_208",
+  "type": "response",
+  "version": "v1",
+  "windowId": "10012ba3-c3b6-4191-8ec7-eb2b33d957c6",
+  "createdAt": "2026-12-18T22:21:42.6862837Z",
+  "ok": true,
+  "result": {
     "passed": true,
     "violations": []
-  }
+  },
+  "context": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContext": {
+    "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+    "projectName": "Bugs Help Bugs Carrier",
+    "documentUuid": "e35d09408c084f5a",
+    "documentType": "pcb",
+    "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f",
+    "pageVisibility": "visible"
+  },
+  "mutationContextAvailable": true,
+  "seq": 186,
+  "seqAbandoned": 0
 }
