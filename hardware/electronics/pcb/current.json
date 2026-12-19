@@ -1,0 +1,15 @@
+{
+  "id": "req_537",
+  "ok": true,
+  "result": {
+    "bytes": 948653,
+    "format": "epro2",
+    "path": "current.epro2",
+    "restoreVerified": false,
+    "sha256": "013a4208e9112371488362d217c4610f55c8da4f22868659725e9f1613d86b34",
+    "uuid": "94cc8e78d682403cabd198238e14bb0f",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

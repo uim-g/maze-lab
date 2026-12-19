@@ -1,0 +1,117 @@
+{
+  "id": "req_551",
+  "ok": true,
+  "result": {
+    "artifactId": "art_2cd159e5-b294-4486-bc59-d04b4ee0cdd8",
+    "artifactPath": "20261219-090617-pcb_gerber-2cd159e5.zip",
+    "artifactSha256": "8d20ae0e147692b2528e5b8fb3719751cbe63c82de772c900271c9d5f55919c9",
+    "artifactSize": 936532,
+    "colorSilkscreen": false,
+    "content": [
+      {
+        "name": "Drill_PTH_Through.DRL",
+        "size": 1898,
+        "sha256": "ff02f76d17d2c680e85694bdbb0f865f8dc2e56ad084b70feeabc8a5ebb3266a",
+        "kind": "drill"
+      },
+      {
+        "name": "Drill_PTH_Through_Via.DRL",
+        "size": 640,
+        "sha256": "71c3f5b719dcd0b0232585e0f60f1baab95d3db5d09952f252f510c5375d2aae",
+        "kind": "drill"
+      },
+      {
+        "name": "FlyingProbeTesting.json",
+        "size": 24406,
+        "sha256": "687918e54af08f47992308deff941c060225b8d4bdc8ae2a02bb886d4a479e11"
+      },
+      {
+        "name": "Gerber_BoardOutlineLayer.GKO",
+        "size": 2541,
+        "sha256": "12a010c5d2f17aa4a5adeb40a5b4a94de09cc8025b5314c889c363c14de26b21",
+        "kind": "outline"
+      },
+      {
+        "name": "Gerber_BottomLayer.GBL",
+        "size": 130564,
+        "sha256": "3c140afa3cf20e784fc561345b8cdef62e3b45f85fa251674dd6bdaccf803d32",
+        "kind": "copper"
+      },
+      {
+        "name": "Gerber_BottomSilkscreenLayer.GBO",
+        "size": 1519637,
+        "sha256": "f7f9e09abdd5746065e4ddbc336afd6cdabc0cd53f5cba6d77a1da9a58efe95e",
+        "kind": "silkscreen"
+      },
+      {
+        "name": "Gerber_BottomSolderMaskLayer.GBS",
+        "size": 3316,
+        "sha256": "38bd5f0653fe801dadc2148393a4dd0ef1e05ee7ab88c95788839b42c3ff90c3",
+        "kind": "solder-mask"
+      },
+      {
+        "name": "Gerber_DocumentLayer.GDL",
+        "size": 2773,
+        "sha256": "63c2c9e4ff566716cea752aa7e4e08b2ec9631cf91e272e5ed1fb4e2cc1e1599",
+        "kind": "gerber"
+      },
+      {
+        "name": "Gerber_DrillDrawingLayer.GDD",
+        "size": 124965,
+        "sha256": "2ba26c027e0f746ba4f3d8031348d15e4c2af9a1d9525a749b871636f83c101c",
+        "kind": "gerber"
+      },
+      {
+        "name": "Gerber_TopLayer.GTL",
+        "size": 186020,
+        "sha256": "9e5122149f16c190a52a712b9d90593cecc8deec21f791fd5ba617fd3d5dafc6",
+        "kind": "copper"
+      },
+      {
+        "name": "Gerber_TopPasteMaskLayer.GTP",
+        "size": 10486,
+        "sha256": "d1d59783f6a67a518dbf415241f565d5d4b5a1485c90fb0520a70a849067b583",
+        "kind": "paste"
+      },
+      {
+        "name": "Gerber_TopSilkscreenLayer.GTO",
+        "size": 1459655,
+        "sha256": "6f471507ac31b68d7d115dfc0d3f72aa767d2d84384f99a9646ff567aace2f05",
+        "kind": "silkscreen"
+      },
+      {
+        "name": "Gerber_TopSolderMaskLayer.GTS",
+        "size": 5259,
+        "sha256": "8fac1b64fd2f24523892ffaa3cfe6d2a5480c16cebda5239a9fce37863f68d57",
+        "kind": "solder-mask"
+      },
+      {
+        "name": "PCB下单必读.txt",
+        "size": 94,
+        "sha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      }
+    ],
+    "digitalFormat": {
+      "decimalNumber": 5,
+      "integerNumber": 4
+    },
+    "exportContext": {
+      "documentType": "pcb",
+      "documentUuid": "e35d09408c084f5a",
+      "pageVisibility": "visible",
+      "projectName": "Bugs Help Bugs Carrier",
+      "projectUuid": "94cc8e78d682403cabd198238e14bb0f",
+      "tabId": "e35d09408c084f5a@94cc8e78d682403cabd198238e14bb0f"
+    },
+    "fileName": "current.zip",
+    "fileSha256": "8d20ae0e147692b2528e5b8fb3719751cbe63c82de772c900271c9d5f55919c9",
+    "fileType": "zip",
+    "manufacturingAccepted": false,
+    "out": "logos/current.zip",
+    "semanticSha256": "b9277f118cff29387574ff3d61b4aab5596b68f97518888435394a8d37ee8a2b",
+    "size": 936532,
+    "unit": "mm"
+  },
+  "type": "response",
+  "version": "v1"
+}
