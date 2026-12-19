@@ -1,0 +1,15 @@
+{
+  "id": "req_624",
+  "ok": true,
+  "result": {
+    "bytes": 579867,
+    "format": "epro2",
+    "path": "Bugs_Help_Bugs_Carrier_RevB7.epro2",
+    "restoreVerified": false,
+    "sha256": "24decf2a5e3307ed1996dc8fd91ae52310029172f0fb325904473099b16e3a63",
+    "uuid": "94cc8e78d682403cabd198238e14bb0f",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}

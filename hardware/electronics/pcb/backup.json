@@ -1,0 +1,15 @@
+{
+  "id": "req_1",
+  "ok": true,
+  "result": {
+    "bytes": 608650,
+    "format": "epro2",
+    "path": "RevB6_backup.epro2",
+    "restoreVerified": false,
+    "sha256": "c9689314a605d6006e4ce0394863b388b7e9b0096422e54a3fabef693d3a8a8e",
+    "uuid": "94cc8e78d682403cabd198238e14bb0f",
+    "zipIntegrityVerified": true
+  },
+  "type": "response",
+  "version": "v1"
+}
