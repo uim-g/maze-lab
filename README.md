@@ -12,15 +12,15 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 [![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
 
-[Interactive viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/robot_3mf_viewer.html) · [Assembly 3MF](hardware/mechanical/cad/output/maze_robot_assembly.3mf) · [13 part files](hardware/mechanical/cad/output/parts/) · [CAD source and checks](hardware/mechanical/cad/)
+[Interactive V14 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V14_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 part files](hardware/mechanical/cad/parts/) · [V14 CAD guide](hardware/mechanical/cad/README_EN.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14_EN.md)
 
-The rendering shows illustrative wiring. The 3MF assembly omits cables. Open the viewer, drag to orbit and scroll to zoom. Move the explosion slider to separate the decks. **隐藏顶层** *(Hide upper deck)* hides the upper deck and electronics. **全部显示** *(Show all)* restores them.
+The V14 3MF assembly includes 18 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V14.3mf` and `02_Top_V14.3mf` are intended for slicing.**
 
 ### Hardware overview
 
 | Subsystem | Selected Component / Target Spec | Notes |
 | :--- | :--- | :--- |
-| **Chassis & Envelope** | Custom double-deck Black PETG (`100 mm` plate width, `4× M3×30 mm` brass standoffs) | CAD envelope **`155 × 175 × 69.27 mm`** (rule limit `230 × 230 × 100 mm`; physical height with wiring to be verified) |
+| **Chassis & Envelope (V14)** | Custom double-deck Black PETG (`100 × 175 × 3 mm`, `R7`, `4× M3×35 mm` nylon standoffs + `M3×6 mm` PCB standoffs) | Bare deck `100 × 175 mm`; modeled envelope with indicative cables **`155 × 179.53 × 80.52 mm`** (rule limit `230 × 230 × 100 mm`); 8-hole flared IR shroud & bottom battery swap window |
 | **Controller & Carrier PCB** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on finalized **`BHB_v1.0_RevB`** 2-layer PCB (`80.0 × 76.0 mm`, 28 parts) | `25.40 mm` socketed headers, dual-layer antenna keepout, `0.96"` I²C OLED, 6 diagonal buttons & `MLT-7525` buzzer (`GPIO 42`) |
 | **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `84.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
 | **Drive & Encoders** | **2× XTARK MC310** (`7.4 V`, `450 RPM`, `1:20`, 13-line Hall) + `65 × 26 mm` rubber tires | `129 mm` wheel track; `1040 counts/rev` (`~0.20 mm/count`), XTARK `2 mm` steel U-bracket |
@@ -35,7 +35,7 @@ For offline use, open the HTML link above, choose **Download raw file** on GitHu
 | :---: | :---: |
 | ![Top Render](hardware/electronics/pcb/top.png) | ![Bottom Render](hardware/electronics/pcb/bottom.png) |
 
-[PCB folder & checklist](hardware/electronics/pcb/) · [EasyEDA Pro project](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [Final Gerber ZIP](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28-part schematic](hardware/electronics/pcb/SCH_P1.png) · [Hardware release `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
+[PCB folder & checklist](hardware/electronics/pcb/) · [EasyEDA Pro project](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [Final Gerber ZIP](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28-part schematic](hardware/electronics/pcb/SCH_P1.png) · [High-res renders & PDF](hardware/electronics/pcb/renders/) · [Hardware release `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
 
 - **`80.0 × 76.0 mm` (`R2`), 2-layer FR-4 (`1.6 mm`, `1 oz`)**, `72.0 × 68.0 mm` M3 mounting pattern, **28 parts / 141 pads / 34 nets / 237 tracks / 28 vias (`22 GND` stitching + `6 signal`) / 115 teardrops / 0 native DRC errors**.
 - **Power & Protection**: `D1 SS34` anti-backfeed diode, `2× 220µF/16V` bulk + `3× 100nF` decoupling; `J4.9/J4.11` (`3V3`) left `NC`; `R1/R2/R4` `DNP`; `R3` (`0Ω`) held open until `J4.10` is bench-verified at `8.4 V`.
@@ -47,6 +47,8 @@ For offline use, open the HTML link above, choose **Download raw file** on GitHu
 |---|---|
 | [Bill of materials](hardware/BOM.md) | Quantities for one robot, part variants and substitution checks |
 | [Hardware design](hardware/electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
+| [Chassis V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14_EN.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V14 changelog](hardware/mechanical/docs/CHASSIS_CHANGELOG_EN.md) |
+| [Reference dimension drawings](hardware/reference/specs/) | Manufacturer mechanical dimension specs (`01`–`07`) used for CAD modeling |
 | [System architecture](docs/ARCHITECTURE.md) | Sensor and control timing, data flow and calibration measurements |
 | [Engineering record](docs/development/README.md) | Paired tests, failure cases and reproducible CAD comparisons |
 
@@ -197,8 +199,10 @@ sh simulator/rebuild.sh
 
 | Path | Contents |
 |---|---|
-| [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic, renders & DRC) |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/) | Parametric models, 3MF parts, assembly and offline viewer |
+| [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic, high-res renders & DRC) |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V14 parametric Python CAD, printable bottom/top 3MF decks, 18-group assembly & offline viewer |
+| [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 chassis design spec, V1–V14 changelog & review diagrams |
+| [hardware/reference/specs/](hardware/reference/specs/) | Component dimension drawings (`01`–`07`) |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | C++ and WASM controller for the browser |
 | [simulator/sprint/](simulator/sprint/) | Racing experiments, performance records and current UI |

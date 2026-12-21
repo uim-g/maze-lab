@@ -36,14 +36,13 @@ The [S1.1 start suite](../../simulator/sprint/S1.1/starts.csv) contains eight st
 
 ## 6. Connect the CAD and simulator
 
-The [3MF checks](../../hardware/mechanical/cad/output/verification_report.json) cover the assembly and 13 part files. To compare the render payload without overwriting tracked files, run these commands from the repository root with Python 3 and NumPy. Both comparisons should finish silently.
+The [V14 3MF checks](../../hardware/mechanical/cad/checks.json) cover the two printable decks and the 18-group [V14 assembly](../../hardware/mechanical/cad/03_Assembly_V14.3mf) (`428,688` triangles). Note that the frozen browser simulator (`simulator/render/mesh.bin` and `parts.json`) retains the earlier 13-part V1 chassis payload (`72 × 54 mm` placeholder carrier), whereas `hardware/mechanical/cad/` tracks the finalized V14 mechanical design (`80 × 76 mm` `BHB_v1.0_RevB` carrier). To verify that the render extractor parses the V14 assembly cleanly without overwriting tracked files, run these commands from the repository root with Python 3 and NumPy:
 
 ~~~sh
 work=$(mktemp -d)
 cp simulator/render/extract.py "$work/"
-python3 "$work/extract.py" hardware/mechanical/cad/output/maze_robot_assembly.3mf
-cmp "$work/mesh.bin" simulator/render/mesh.bin
-cmp "$work/parts.json" simulator/render/parts.json
+python3 "$work/extract.py" hardware/mechanical/cad/03_Assembly_V14.3mf
+python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["totalTris"]==428688 and len(d["parts"])==18' "$work/parts.json"
 ~~~
 
-Matching geometry confirms the render source. It leaves wheel slip, board fit and sensor latency to be [measured independently](../ARCHITECTURE.md).
+Successful extraction confirms valid 3MF mesh hierarchy and materials. Wheel slip, board fit and sensor latency remain to be [measured independently](../ARCHITECTURE.md).

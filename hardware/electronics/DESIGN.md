@@ -10,7 +10,7 @@
 
 Two independently driven wheels and a caster form the three contact points. The lower deck locates the drive assembly and front sensor. The battery hangs below the upper deck. The upper deck carries the driver and logic carrier. In the viewer, hide the upper layer to inspect the sensor and battery, then switch to the side view to inspect clearances.
 
-The [geometry report](../mechanical/cad/output/verification_report.json) gives an overall envelope of **155 × 175 × 69.27 mm**. It records a 9.55 mm vertical gap between the battery and lower deck including bosses, and 35.65 mm of separation along the model Y axis between driver and carrier. These are nominal model distances. Plugs and cable bends may occupy some of that space.
+The [V14 verification report](../mechanical/cad/checks.json) gives a bare-deck size of **100 × 175 × 3 mm** and a full modeled envelope with indicative cables of **155 × 179.53 × 80.52 mm** (within the `230 × 230 × 100 mm` competition limit). Both decks are watertight, single-body meshes with zero unintended boolean collisions. See the [V14 chassis design spec](../mechanical/docs/CHASSIS_DESIGN_V14_EN.md) and [V1–V14 changelog](../mechanical/docs/CHASSIS_CHANGELOG_EN.md) for the complete coordinate table, 8-channel IR shading shroud, and battery swap window.
 
 ## Logical interfaces
 
@@ -31,6 +31,6 @@ The finalized [`BHB_v1.0_RevB` carrier PCB](pcb/) separates `AT8236_5V` (feeding
 
 ## Assembly review
 
-1. Compare the real board outlines and header spacing with the [mounting datums](../mechanical/cad/core/layout.py). Check USB access and connector removal space.
+1. Compare the real board outlines and header spacing with the [V14 coordinate table](../mechanical/docs/CHASSIS_DESIGN_V14_EN.md) and [CAD source](../mechanical/cad/src/). Check USB access and connector removal space.
 2. Measure sensor height with the battery installed. Check left and right clearances and whether the caster changes deck pitch.
 3. Record the loaded rolling circumference of each wheel and the distance between tire contact centers. The 155 mm outer width is not the wheel track.

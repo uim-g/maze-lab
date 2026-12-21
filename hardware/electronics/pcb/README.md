@@ -17,6 +17,7 @@
 - [`Gerber_BHB_v1.0_RevB_FINAL.zip`](Gerber_BHB_v1.0_RevB_FINAL.zip) — JLCPCB-ready Gerber & Excellon manufacturing package
 - [`SCH_P1.png`](SCH_P1.png) — Final 28-component schematic
 - [`top.png`](top.png) / [`bottom.png`](bottom.png) — Top & bottom silkscreen/copper renders
+- [`renders/`](renders/) — High-resolution silkscreen/bare renders (`PCB_*_Silkscreen.png`, `PCB_*_NoSilkscreen.png`) & printable [`PCB_MazeCompetition.pdf`](renders/PCB_MazeCompetition.pdf)
 - [`drc.json`](drc.json) / [`gerber.json`](gerber.json) / [`current.json`](current.json) — Native DRC & export metadata
 
 ## Pre-Power-Up Assembly Notes / 焊装与上电核对

@@ -1,43 +1,49 @@
-# Maze Lab · 3MF assembly / 整车装配
+[English](README_EN.md) · [项目首页](../../../README_CN.md)
 
-[Open viewer · 在线查看](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML · 离线查看器](robot_3mf_viewer.html) · [Assembly · 总装](output/maze_robot_assembly.3mf) · [Parts · 零件](output/parts/) · [Report · 检查报告](output/verification_report.json)
+# 迷宫小车 V14 · 彩色 3MF 装配与打印件
 
-[![Two-deck robot chassis · 双层机器人底盘](../../../docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
+依据 [CHASSIS_DESIGN_V14.md](../docs/CHASSIS_DESIGN_V14.md)、[外设尺寸规格图](../../reference/specs/) 及 [Rev.B Gerber 生产包](../../electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) 制作。所有长度单位为 mm。本版是正式数字模型，未实车试装或切片。早期 V1 模型保留于仓库历史提交（`cdb0270`），勿混用旧版孔表。
 
-The assembly measures **155 × 175 × 69.27 mm**. Thirteen part designs appear as 15 groups because the motors and wheels are paired. The 3MF contains 324,580 instanced triangles. The illustration includes suggested cable routing. The assembly omits cables.
+## 使用
 
-总装外形为 **155 × 175 × 69.27 mm**。电机和车轮左右成对，13 类零件在查看器中分为 15 组，实例化后共 324,580 个三角面。展示图中的布线仅作示意，总装不含线缆。
+- [底板打印件](01_Bottom_V14.3mf) 与 [顶板打印件](02_Top_V14.3mf) 均为独立封闭实体，已按凸起朝上、平面贴床放置。顶板装车时沿纵轴翻转 180°。保持 100% 比例。文件不含打印机、耗材和支撑配置。切片检查首层、螺母孔、扩口及翘曲，建议先做局部试片。
+- [彩色整车](03_Assembly_V14.3mf) 是 18 组装配参考，含电芯、紧固件、绑带及示意线束。不要整车切片打印。不同软件可能忽略 3MF 显示色或自动下落零件，建议用 [离线查看器](V14_Viewer.html) 检查原位关系，支持旋转、爆炸、单独显隐和顶板透视。在浏览器打开本地 HTML 即可，不需下载库。
+- [其他独立零件](parts/) 采用装车方向，各自平移到非负坐标。它们是采购件外形和装配参考。两块板单独使用根目录 01、02。整车坐标原点为轮轴中点在地面的投影，X 向右、Y 向前、Z 向上。
 
-## Inspect / 查看
+![整车模型](Car.png)
+![左为底板，右为翻面打印的顶板](Decks.png)
 
-Download the HTML using GitHub’s **Download raw file** button. Open it locally in a modern WebGL 2 browser. Expand the control panel on small screens. Drag to orbit and scroll to zoom. No network or local server is required.
+## 历史 13 类零件复核
 
-在 GitHub 点击 **Download raw file** 下载 HTML，用支持 WebGL 2 的新版浏览器双击打开。小屏幕先展开控制面板。拖动旋转，滚轮缩放，无需联网或启动本地服务器。
-
-| Control / 控件 | Use / 用途 |
+| 部件 | 本版依据、修改和局限 |
 |---|---|
-| 展开爆炸图 · 合拢 | Separate the layers or reassemble them / 展开或合拢装配 |
-| 等轴测 · 正视 · 后视 · 侧视 · 俯视 · 仰视 | Choose a fixed camera angle / 选择固定视角 |
-| 顶板透视 · 隐藏顶层 · 全部显示 | Inspect the lower deck and restore visibility / 查看下层或恢复显示 |
-| 23×23×10 框 | Show the reference envelope in cm / 显示参考尺寸框，单位为厘米 |
-| 导出高清 PNG | Save the current view / 保存当前视图 |
+| 01 底板 | 新建 100 × 175 × 3，圆角 R7。81 × 43 R4 换电窗、双侧 S 形 49 长筋、8 个三角撑、牛眼轮座深 0.8、双 D 形凸台。支架安装 64 × 17。光轴 Y=84.95，8 个 8 × 13 上口向下扩至 9.2 × 15，间距 11.1。 |
+| 02 顶板 | 新建 100 × 175 × 3。红外槽 (−6,69) 40 × 10；后双槽 22 × 10；双绑带槽 24 × 4；电池凸台 Ø9 高 6、R1 根部、中心距 55.4。4 个嵌件预孔均 Ø4 深 6.5。 |
+| 03 MC310 | 图 01 的 58.4 总长、Ø24.8 齿轮箱、Ø24.2 电机、Ø3 D 轴、17 孔距。按照片调整为 PH2.0 6P 径向出线。插座朝上是布线假设，电机尾部、焊线、磁环需实测。 |
+| 04 U 支架 | 采用详细商品工程图 102 × 25 × 30、厚 2、轴高 18，恢复 Ø3.3 与 Ø2.4 两组孔及侧耳 Ø8、Ø3.2。钢件折弯半径为估计值。 |
+| 05 轮胎 | 图 04 的 Ø65 × 26、Ø46 内凹、对边 12 六角口。将剖面 8.8 解释为轮胎内侧到六角口的轴向退距，重建轮芯和延长联轴器。轮纹、孔底深度、联轴器长度、129 轮距仍需实物核准。 |
+| 06 CY-12A | 按图 05，法兰跨度 47、孔距 35、总高 15、主球 Ø12，改为商品图中的浅色尼龙球。保留 0.5 调平片。 |
+| 07 八路红外 | 图 06 板体 91.11 × 30.43；长槽按外跨 42.05、单槽 16.11 解释。V14 使用朝上 16P 直排针及 12P 插头，故总包络不同于原弯针图。光学组件、白座、焊脚沿用旧件近似位置。 |
+| 08 AT8236 | 模块板 68 × 58.7，58 × 49 孔距，旋转 180°，右后 VIN。改黑板、蓝端子、红白开关；含开关总宽 70.5。端子、插座及焊脚包络仍需量取。 |
+| 09 BHB Rev.B | 取代 72 × 54 旧载板。按 GKO 80 × 76 R2、1.6 厚、四孔 Ø3.2 间距 72 × 68。读取实际 DRL 通孔、过孔和 GTO 填充图形，丝印简化，器件为外形级表示。不是 PCB 制造源。 |
+| 10 ESP32-S3 | 按尺寸图 1100 × 2250 mil，即 27.94 × 57.15，含伸出天线总长 63.39，双排距 25.4，22 针跨度 53.34。双 USB、屏蔽罩等为近似外观。 |
+| 11 GY-521 | 保留旧 21 × 16 板体，旋转模块以对齐 Rev.B 左侧 J5 八孔。无实物版本尺寸，需核对插入方向和元件高度。 |
+| 12 电池盒 | 图 07 的 77.1 × 39.9 × 15，含端片长 86，孔径 3.2，孔距 55.4，电芯轴距 19.1。电芯直径暂按 18.4，装芯高估算 20.45。弹簧、端片厚度、定位凸点与底壁未实测。 |
+| 13 紧固件 | 改贯通尼龙柱 35 和 6，4 颗 M3 × 4 × 4.5 双斜纹嵌件，模拟光杆和螺纹包络。电路板螺丝头下按 2 厚绝缘片，电池盒低头暂按高 1.3，支架底部 M3×8，均为试装候选。 |
 
-## Rebuild / 重新生成
+新增 20 宽防脱绑带、横放 OLED（示意板 27 × 27.8）、12P 红外、双 6P 电机、14P 控制与 VIN 线束。线径、插头、长度和折弯均为示意，不可据此接线、裁线或校验电气极性。未展示的焊锡、胶带、余线可能改变间隙。
 
-Use Python 3.10+ and NumPy. From the repository root, run the commands below. They replace generated models, the report and the viewer. To rebuild just the viewer from the supplied assembly, run only the last command.
+## 会影响实装的决定
 
-使用 Python 3.10 或更新版本和 NumPy，在仓库根目录执行下列命令。生成过程会覆盖模型、报告和查看器。若直接使用已有总装，仅需最后一条命令。
+1. 保持 100 宽板和 155 名义整宽，轮内间距 103，单侧名义余量 1.5。若实际配套组装宽 145，则必须复核轮距和板边。先装支架、两台电机及两轮，检查两侧联轴器啮合、螺丝头及胎壁扫掠。
+2. 为容纳旧模型白座，遮光框靠车尾的两个局部区域由高 5 降为 1.95，中心 X=−24.8、−36.6，避让宽各 11.3；旧模型净空约 0.70。其余框高 5，连续底部隔墙保留。D 形凸台靠排针侧平面 Y=67.2。到货后先核对插座方向、光孔、排针焊尾和 12P 插头的最大厚度。
+3. 先装柱底螺丝、穿插头和防脱带，再装电池盒与电路板。确认板下 6.5 高度能容纳焊脚、线束及防磨层。检查电池低头螺丝是否避开电芯和包膜、端片与纵筋是否分离。无电芯检查通过后再带载调平。
+4. 预孔 Ø4 仅为初始值。用同批 PETG、相同打印方向试压嵌件。嵌件滚花外径比预孔大，装配保留预压入状态，未模拟塑料受热变形。
 
-```sh
-python3 hardware/mechanical/cad/assemble_robot.py
-python3 hardware/mechanical/cad/verify_3mf.py
-python3 hardware/mechanical/cad/build_html_viewer.py
-```
+## 实际回读与复现
 
-[Core](core/) defines shared geometry and mounting points. [Parts](parts/) contains component generators. The viewer builder embeds the repository’s [Three.js and OrbitControls](../../../simulator/render/) with their [license](../../../simulator/render/LICENSE). Keep the repository layout when rebuilding.
+[回读报告](checks.json) 和 [检查日志](check_log.txt) 来自导出后的 3MF。底板 12,308 三角面，20 个贯通特征；顶板 12,956 三角面，18 个贯通特征。各自单实体、水密、法向一致。整车 428,688 三角面、51 种显示色。含走线包络 155 × 179.53 × 80.52；裸板长 175，尾部线弧约多 4.53。软件检查不能替代实物试装。
 
-[core](core/) 定义公共几何与安装基准，[parts](parts/) 保存各零件的建模代码。查看器构建脚本从仓库内嵌入 Three.js、OrbitControls 和许可声明，构建时请保留仓库目录结构。
+逐子网格检查封闭性、体积和包围盒，再对候选对做布尔交集，报告体积超过 0.000001 mm³ 的重叠。仅检出滚花嵌件与两板预孔的预期压入重叠。检查不覆盖材料形变、真实线束、打印公差、动态转弯与装配工具空间。
 
-The checks cover file structure and selected geometric constraints. Confirm tolerances, clearances and mounting dimensions on hardware before fabrication.
-
-检查范围为文件结构及部分几何约束。加工前请按实物复核公差、间隙和安装尺寸。
+源文件在 [`src/`](src/)，Python 3.12，numpy 2.3.5、manifold3d 4.0.0、trimesh 5.2.5。进入 `src/` 目录后依次执行 `python3 export.py`、`python3 verify.py`、`python3 gauges.py` 可重新导出、回读并用射线核对孔槽尺寸。载板优先读取仓库内 [`../../electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip`](../../electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip)（同时附带 `src/revb_inputs.zip` 便携兜底）。可选执行 `python3 viewer.py` 重新生成查看器；已交付的 [`V14_Viewer.html`](V14_Viewer.html) 是将 Three.js 0.165.0 与 OrbitControls 一并打包的离线单文件版（含许可证），无需运行源文件即可直接使用。

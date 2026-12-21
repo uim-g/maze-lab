@@ -12,15 +12,15 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 [![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
 
-[在线查看](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/robot_3mf_viewer.html) · [3MF 总装](hardware/mechanical/cad/output/maze_robot_assembly.3mf) · [13 类零件](hardware/mechanical/cad/output/parts/) · [CAD 源码与验证](hardware/mechanical/cad/)
+[在线查看 V14](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/V14_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 类独立零件](hardware/mechanical/cad/parts/) · [V14 设计稿与变更记录](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
 
-展示图中的线缆为示意，3MF 总装不含线缆。打开查看器，拖动旋转、滚轮缩放。拖动爆炸图滑块分离上下层，点 **隐藏顶层** 查看底盘内部，再点 **全部显示** 恢复。
+V14 彩色总装包含 18 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V14.3mf` 与 `02_Top_V14.3mf`。**
 
 ### 核心硬件规格速查
 
 | 子系统 | 选型与设计参数 | 说明 |
 | :--- | :--- | :--- |
-| **底盘与包络** | 自制双层黑色 PETG 板（板宽 `100 mm`，`4× M3×30 mm` 铜柱） | CAD 包络 **`155 × 175 × 69.27 mm`**（规则上限 `230 × 230 × 100 mm`，带线实高待测） |
+| **底盘与包络（V14）** | 自制双层黑色 PETG 板（`100 × 175 × 3 mm`，`R7`，`4× M3×35 mm` 尼龙柱 + `M3×6 mm` 载板柱） | 裸板 `100 × 175 mm`，含示意线束包络 **`155 × 179.53 × 80.52 mm`**（规则上限 `230 × 230 × 100 mm`）；含八孔扩口遮光框与底窗快换电池仓 |
 | **主控与载板** | **YD-ESP32-S3-N16R8**（44 针双 USB-C）+ 定版 **`BHB_v1.0_RevB`** 双层 PCB（`80.0 × 76.0 mm`，28 颗器件） | `25.40 mm` 排母插接、双层天线禁铜区、集成 `0.96"` I²C OLED、6 颗对角按键与 `MLT-7525` 无源蜂鸣器（`GPIO 42`） |
 | **循迹传感** | **亚博 `YB-MUX04-2.0`** 八路数字红外（间距 `11.1 mm`，轴前 `84.95 mm`） | 8 路并行 GPIO 低延迟读取 + 板载 `KEY` 一键校准 |
 | **动力与编码** | **2× 塔克 MC310**（`7.4 V`, `450 RPM`, `1:20`, 13 线霍尔）+ `65 × 26 mm` 橡胶胎 | 轮距 `129 mm`；四倍频 `1040 counts/rev`（`~0.20 mm/count`），配 `2 mm` 钢制 U 型支架 |
@@ -35,7 +35,7 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 | :---: | :---: |
 | ![顶面渲染](hardware/electronics/pcb/top.png) | ![底面渲染](hardware/electronics/pcb/bottom.png) |
 
-[PCB 目录与装焊清单](hardware/electronics/pcb/) · [嘉立创 EDA Pro 工程](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [最终打样 Gerber](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28 器件原理图](hardware/electronics/pcb/SCH_P1.png) · [硬件发布页 `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
+[PCB 目录与装焊清单](hardware/electronics/pcb/) · [嘉立创 EDA Pro 工程](hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [最终打样 Gerber](hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28 器件原理图](hardware/electronics/pcb/SCH_P1.png) · [高清渲染与 PDF](hardware/electronics/pcb/renders/) · [硬件发布页 `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
 
 - **`80.0 × 76.0 mm`（`R2` 圆角）、双层 FR-4（`1.6 mm`，`1 oz`）**，`72.0 × 68.0 mm` M3 孔距；**28 器件 / 141 焊盘 / 34 网络 / 237 走线 / 28 过孔（22 个 GND 缝合 + 6 个信号）/ 115 泪滴 / 原生 DRC 0 违例**。
 - **供电与保护**：`D1 SS34` 防倒灌二极管、`2× 220µF/16V` 主滤波 + `3× 100nF` 去耦；`J4.9/J4.11`（`3V3`）悬空 `NC`；`R1/R2/R4` 默认 `DNP`；`R3`（`0Ω`）待 8.4 V 满电实测 `J4.10` 后再焊。
@@ -47,6 +47,8 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 |---|---|
 | [物料清单](hardware/BOM_CN.md) | 单车用量、零件选型与替换核查 |
 | [硬件设计](hardware/electronics/DESIGN_CN.md) | 双层布局、信号方向、供电域和装配净空 |
+| [V14 底盘设计与变更记录](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) | V14 完整坐标与孔位总表、红外遮光框、电池仓与 [V1–V14 变更总记录](hardware/mechanical/docs/CHASSIS_CHANGELOG.md) |
+| [元器件尺寸规格图](hardware/reference/specs/) | 建模依据的 7 份厂家机械尺寸参考图（`01`–`07`） |
 | [系统架构](docs/ARCHITECTURE_CN.md) | 采样与控制时序、数据流和标定测量 |
 | [开发记录](docs/development/README_CN.md) | 配对试验、失败案例与 CAD 复核方法 |
 
@@ -197,8 +199,10 @@ sh simulator/rebuild.sh
 
 | 路径 | 内容 |
 |---|---|
-| [hardware/electronics/pcb/](hardware/electronics/pcb/) | 定版 `BHB_v1.0_RevB` 主控载板（`.epro2`、Gerber、原理图、双面渲染与 DRC） |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/) | 参数化建模、3MF 零件、总装与离线查看器 |
+| [hardware/electronics/pcb/](hardware/electronics/pcb/) | 定版 `BHB_v1.0_RevB` 主控载板（`.epro2`、Gerber、原理图、高清渲染与 DRC） |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V14 参数化建模源码、底板/顶板可打印 3MF、18 组彩色总装与离线查看器 |
+| [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 底盘设计稿、V1–V14 变更记录与结构审核图 |
+| [hardware/reference/specs/](hardware/reference/specs/) | 外设机械尺寸规格图（`01`–`07`） |
 | [simulator/](simulator/) | 仿真源码、构建脚本和[离线成品](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | 浏览器使用的 C++ 与 WASM 控制器 |
 | [simulator/sprint/](simulator/sprint/) | 竞速实验、性能数据和最新界面 |

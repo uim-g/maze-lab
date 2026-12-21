@@ -1,0 +1,541 @@
+{
+  "01_Bottom_V14.3mf": {
+    "components": 1,
+    "solids": 1,
+    "colors": 1,
+    "triangles": 12308,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        175.0,
+        8.5
+      ]
+    ],
+    "dimensions": [
+      100.0,
+      175.0,
+      8.5
+    ],
+    "volume_mm3": 40968.43011772493,
+    "through_features": 20,
+    "watertight": true
+  },
+  "02_Top_V14.3mf": {
+    "components": 1,
+    "solids": 1,
+    "colors": 1,
+    "triangles": 12956,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        100.0,
+        175.0,
+        9.0
+      ]
+    ],
+    "dimensions": [
+      100.0,
+      175.0,
+      9.0
+    ],
+    "volume_mm3": 49497.55179127925,
+    "through_features": 18,
+    "watertight": true
+  },
+  "03_Assembly_V14.3mf": {
+    "components": 18,
+    "solids": 1327,
+    "colors": 51,
+    "triangles": 428688,
+    "bounds": [
+      [
+        -77.5,
+        -39.529961,
+        0.0
+      ],
+      [
+        77.5,
+        140.0,
+        80.51988855
+      ]
+    ],
+    "dimensions": [
+      155.0,
+      179.52996100000001,
+      80.51988855
+    ],
+    "overlaps_mm3": {
+      "Bottom pla / Bottom plate vs Standoffs  / M3 / dual knurl heat-set insert": 16.693376004134695,
+      "Top plate / Top plate vs Standoffs  / M3 / dual knurl heat-set insert": 16.693376004136844
+    },
+    "groups": {
+      "Bottom plate": [
+        100.0,
+        175.0,
+        8.5
+      ],
+      "Top plate": [
+        100.0,
+        175.0,
+        9.0
+      ],
+      "CY-12A caster": [
+        47.0,
+        27.4,
+        15.0
+      ],
+      "U-bracket": [
+        102.0,
+        25.0,
+        30.0
+      ],
+      "Right MC310 motor": [
+        58.4,
+        24.8,
+        24.8
+      ],
+      "Right 65 mm wheel": [
+        26.0,
+        65.0,
+        65.0
+      ],
+      "Left MC310 motor": [
+        58.4,
+        24.8,
+        24.8
+      ],
+      "Left 65 mm wheel": [
+        26.0,
+        65.0,
+        65.0
+      ],
+      "YB-MUX04-2.0 infrared sensor": [
+        91.11,
+        30.43,
+        18.55
+      ],
+      "2S 18650 battery holder": [
+        86.0,
+        39.9,
+        20.45
+      ],
+      "20mm retention strap": [
+        20.0,
+        48.28,
+        32.75
+      ],
+      "AT8236 driver": [
+        70.5,
+        58.7,
+        13.056
+      ],
+      "Custom carrier PCB": [
+        80.0,
+        76.0,
+        9.8
+      ],
+      "YD-ESP32-S3": [
+        63.39,
+        27.94,
+        10.58
+      ],
+      "GY-521 MPU6050": [
+        16.0,
+        21.0,
+        8.335
+      ],
+      "OLED indicative": [
+        27.0,
+        27.8,
+        8.66
+      ],
+      "Standoffs and fasteners": [
+        106.8,
+        162.6754,
+        58.14
+      ],
+      "Cable routes": [
+        78.8,
+        106.95,
+        54.3699
+      ]
+    }
+  },
+  "04_CY-12A_caster.3mf": {
+    "components": 1,
+    "solids": 4,
+    "colors": 2,
+    "triangles": 12168,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        47.0,
+        27.39999999999999,
+        15.0
+      ]
+    ],
+    "dimensions": [
+      47.0,
+      27.39999999999999,
+      15.0
+    ]
+  },
+  "05_U-bracket.3mf": {
+    "components": 1,
+    "solids": 5,
+    "colors": 1,
+    "triangles": 8808,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        102.0,
+        25.0,
+        30.0
+      ]
+    ],
+    "dimensions": [
+      102.0,
+      25.0,
+      30.0
+    ]
+  },
+  "06_Right_MC310_motor.3mf": {
+    "components": 1,
+    "solids": 23,
+    "colors": 9,
+    "triangles": 6420,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        58.4,
+        24.8,
+        24.799999999999997
+      ]
+    ],
+    "dimensions": [
+      58.4,
+      24.8,
+      24.799999999999997
+    ]
+  },
+  "07_Right_65_mm_wheel.3mf": {
+    "components": 1,
+    "solids": 3,
+    "colors": 3,
+    "triangles": 25920,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        26.0,
+        65.0,
+        65.0
+      ]
+    ],
+    "dimensions": [
+      26.0,
+      65.0,
+      65.0
+    ]
+  },
+  "08_Left_MC310_motor.3mf": {
+    "components": 1,
+    "solids": 23,
+    "colors": 9,
+    "triangles": 6420,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        58.4,
+        24.8,
+        24.799999999999997
+      ]
+    ],
+    "dimensions": [
+      58.4,
+      24.8,
+      24.799999999999997
+    ]
+  },
+  "09_Left_65_mm_wheel.3mf": {
+    "components": 1,
+    "solids": 3,
+    "colors": 3,
+    "triangles": 25920,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        26.0,
+        65.0,
+        65.0
+      ]
+    ],
+    "dimensions": [
+      26.0,
+      65.0,
+      65.0
+    ]
+  },
+  "10_YB-MUX04-2.0_infrared_sensor.3mf": {
+    "components": 1,
+    "solids": 230,
+    "colors": 13,
+    "triangles": 22544,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        91.11,
+        30.430000000000007,
+        18.55
+      ]
+    ],
+    "dimensions": [
+      91.11,
+      30.430000000000007,
+      18.55
+    ]
+  },
+  "11_2S_18650_battery_holder.3mf": {
+    "components": 1,
+    "solids": 22,
+    "colors": 4,
+    "triangles": 14220,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        86.0,
+        39.900000000000006,
+        20.45
+      ]
+    ],
+    "dimensions": [
+      86.0,
+      39.900000000000006,
+      20.45
+    ]
+  },
+  "12_20mm_retention_strap.3mf": {
+    "components": 1,
+    "solids": 2,
+    "colors": 2,
+    "triangles": 176,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        20.0,
+        48.28,
+        32.75
+      ]
+    ],
+    "dimensions": [
+      20.0,
+      48.28,
+      32.75
+    ]
+  },
+  "13_AT8236_driver.3mf": {
+    "components": 1,
+    "solids": 216,
+    "colors": 18,
+    "triangles": 35800,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        70.5,
+        58.7,
+        13.055999999999997
+      ]
+    ],
+    "dimensions": [
+      70.5,
+      58.7,
+      13.055999999999997
+    ]
+  },
+  "14_Custom_carrier_PCB.3mf": {
+    "components": 1,
+    "solids": 252,
+    "colors": 9,
+    "triangles": 60224,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        80.0,
+        76.0,
+        9.799999999999997
+      ]
+    ],
+    "dimensions": [
+      80.0,
+      76.0,
+      9.799999999999997
+    ]
+  },
+  "15_YD-ESP32-S3.3mf": {
+    "components": 1,
+    "solids": 248,
+    "colors": 13,
+    "triangles": 43704,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        63.39,
+        27.939999999999998,
+        10.579999999999998
+      ]
+    ],
+    "dimensions": [
+      63.39,
+      27.939999999999998,
+      10.579999999999998
+    ]
+  },
+  "16_GY-521_MPU6050.3mf": {
+    "components": 1,
+    "solids": 80,
+    "colors": 8,
+    "triangles": 10336,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        16.0,
+        21.0,
+        8.335000000000008
+      ]
+    ],
+    "dimensions": [
+      16.0,
+      21.0,
+      8.335000000000008
+    ]
+  },
+  "17_OLED_indicative.3mf": {
+    "components": 1,
+    "solids": 8,
+    "colors": 4,
+    "triangles": 2852,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        27.0,
+        27.80000000000001,
+        8.659999999999997
+      ]
+    ],
+    "dimensions": [
+      27.0,
+      27.80000000000001,
+      8.659999999999997
+    ]
+  },
+  "18_Standoffs_and_fasteners.3mf": {
+    "components": 1,
+    "solids": 158,
+    "colors": 6,
+    "triangles": 64256,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        106.8,
+        162.67542648,
+        58.14
+      ]
+    ],
+    "dimensions": [
+      106.8,
+      162.67542648,
+      58.14
+    ]
+  },
+  "19_Cable_routes.3mf": {
+    "components": 1,
+    "solids": 48,
+    "colors": 10,
+    "triangles": 63656,
+    "bounds": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        78.8,
+        106.949961,
+        54.369888550000006
+      ]
+    ],
+    "dimensions": [
+      78.8,
+      106.949961,
+      54.369888550000006
+    ]
+  }
+}
