@@ -1,5 +1,5 @@
-const fs=require('fs'),upgrade=require('../v8/upgrade.cjs')
-const core=require('../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')
+const fs=require('fs'),upgrade=require('../legacy/v8/upgrade.cjs')
+const core=require('../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')
 function api(h){return new Function(h+';return {Graph,createCase,runCase}')()}
 const a=api(core),b=api(upgrade(core)),{job}=require('./tuning6.json')
 console.log('map,seed,corner,perturb,baseline_s,new_s,status,searches,edge_mm')

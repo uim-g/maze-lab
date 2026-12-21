@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict'),{floorFor}=require('../v41/floors'),sim=require('./nav42.cjs')
+const assert=require('node:assert/strict'),{floorFor}=require('../legacy/v41/floors'),sim=require('./nav42.cjs')
 const margin=(x,y)=>Math.min(x+.2,1.8-x,y+1.8,.2-y)
 let min=Infinity,clearance=Infinity
 function observe(a){

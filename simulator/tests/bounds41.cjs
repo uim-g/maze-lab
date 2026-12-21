@@ -1,4 +1,4 @@
-const assert=require('node:assert/strict'),{floorFor}=require('../v41/floors'),sim=require('./nav41.cjs')
+const assert=require('node:assert/strict'),{floorFor}=require('../legacy/v41/floors'),sim=require('./nav41.cjs')
 const margin=(x,y)=>Math.min(x+.2,1.8-x,y+1.8,.2-y)
 let min=Infinity
 for(let seed=1;seed<=1000;seed++)for(let corner=0;corner<4;corner++)for(let width of [.005,.02,.06]){

@@ -1,5 +1,5 @@
 const fs=require('fs'),assert=require('node:assert/strict')
-const Pilot=new Function('Controller','Graph','move','mod',fs.readFileSync('v42/nav.js','utf8')+';return Pilot')(require('../firmware/bridge'),...Object.values(require('../navigation/graph')))
+const Pilot=new Function('Controller','Graph','move','mod',fs.readFileSync('legacy/v42/nav.js','utf8')+';return Pilot')(require('../firmware/bridge'),...Object.values(require('../navigation/graph')))
 const bytes=fs.readFileSync('navigation/drive.wasm')
 function make(){return new Pilot(bytes,{strategy:'lsrb',stop:'all'})}
 const a=make()

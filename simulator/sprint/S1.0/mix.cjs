@@ -1,4 +1,4 @@
-const fs=require('fs'),core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const fs=require('fs'),core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const {job}=require('../../tests/tuning6.json')
 console.log('version,scene,seed,map,time,cleanRace,repeatRace,gyroScans')
 for(let version of ['S1.0']){

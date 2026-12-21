@@ -1,4 +1,4 @@
-const fs=require('fs'),core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const fs=require('fs'),core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const {runCase,createCase}=new Function(require('./patch.cjs')(core).replace('return {faultCount:a.faultCount','return {log:pilot.log,faultCount:a.faultCount')+';return {runCase,createCase}')()
 const {job}=require('../../tests/tuning6.json')
 console.log('at_ms,duration_ms,time_s,status,replay_status,events')

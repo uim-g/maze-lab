@@ -1,5 +1,5 @@
 const fs=require('fs'),patch=require('./patch.cjs')
-const core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const {job}=require('../../tests/tuning6.json')
 const [cfg,first,last]=process.argv.slice(2)
 const src=cfg==='base'?require('../S0.3/patch.cjs')(core,.9,2.2,1.8,130,.1):patch(core,...cfg.split('-').map(Number))

@@ -1,4 +1,4 @@
-const fs=require('fs'),src=require('./patch.cjs')(require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')))
+const fs=require('fs'),src=require('./patch.cjs')(require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')))
 const {createCase,runCase}=new Function(src.replace('let peak=0','let maxYaw=0,startYaw=a.yaw,peak=0').replace('travel+=Math.abs(a.v)',`const [l38,r38]=cpu.count.map((x,i)=>Math.round(x*(1+(i?-1:1)*(pilot.trim38||0))))
  maxYaw=Math.max(maxYaw,Math.abs((r38-l38)*.20420352/1040/.129-(a.yaw-startYaw))*180/Math.PI)
  travel+=Math.abs(a.v)`).replace('return {faultCount:a.faultCount','return {maxYaw,faultCount:a.faultCount')+';return {createCase,runCase}')()

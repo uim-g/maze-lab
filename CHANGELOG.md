@@ -44,17 +44,15 @@ Sixteen chronological PCB snapshots (`S01` through `v1.0_RevB`) are preserved in
 
 | Release | Summary | Key Asset |
 |---|---|---|
-| Release | Summary | HTML | Evidence |
-|---|---|---|---|
 | [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) *(Pre-release)* | Initial 22-part schematic for YD-ESP32-S3, IR array, AT8236 2×7P, MPU6050, OLED, 6 buttons and SS34 diode. | [BHB_S01.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.1-s01/BHB_S01.epro2) |
 | [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) *(Pre-release)* | Rev B schematic freeze: upgraded J4 drills to 1.02 mm, switched SW1–SW6 to diagonal wiring, added R3/R4 ADC protection. | [BHB_S02.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.2-s02/BHB_S02.epro2) |
 | [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) *(Pre-release)* | Final 28-part placement (`80×76 mm`): centered C1/C2 under ESP32, relocated SW5/SW6, added 6-part MLT-7525 buzzer driver on GPIO42. | [SCH_P1.png](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.5-l06/SCH_P1.png) |
 | [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) *(Pre-release)* | Initial 2-layer routing (201 tracks, 3 vias, dual-layer GND pours, 0 native DRC errors). | [BHB_R06.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.6-r06/BHB_R06.epro2) |
 | [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) *(Pre-release)* | Widened 5V trunks, 22 dedicated GND stitching vias, ADC rerouted away from buzzer, and 115 clean native teardrops (0 stale spurs). | [BHB_R09.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.9-r09/BHB_R09.epro2) |
-| **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** *(Latest)* | **Final production tapeout**: 28 parts, 237 tracks, 28 vias, final logos & rear 24-GPIO map, 0 DRC, full Gerber/Excellon CAM verified. | [Gerber_BHB_v1.0_RevB_FINAL.zip](https://github.com/uim-g/maze-lab/releases/download/pcb-v1.0-revb/Gerber_BHB_v1.0_RevB_FINAL.zip) |
+| **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** | **Final production tapeout**: 28 parts, 237 tracks, 28 vias, final logos & rear 24-GPIO map, 0 DRC, full Gerber/Excellon CAM verified. | [Gerber_BHB_v1.0_RevB_FINAL.zip](https://github.com/uim-g/maze-lab/releases/download/pcb-v1.0-revb/Gerber_BHB_v1.0_RevB_FINAL.zip) |
 
 ## Mechanical Chassis Milestones
 
-| Milestone | Summary | Key Files |
+| Release | Summary | Key Files |
 |---|---|---|
-| **Chassis V14** | Dual-deck PETG (`100 × 175 × 3 mm`, `R7`) aligned to `BHB_v1.0_RevB` (`72 × 68 mm` holes), `4× M3×35 mm` nylon standoffs, 8-hole flared IR shading shroud, bottom battery swap window with S-curve ribs, watertight & zero-collision boolean verified (`155 × 179.53 × 80.52 mm` with cables). | [01_Bottom_V14.3mf](hardware/mechanical/cad/01_Bottom_V14.3mf) · [02_Top_V14.3mf](hardware/mechanical/cad/02_Top_V14.3mf) · [V14_Viewer.html](hardware/mechanical/cad/V14_Viewer.html) · [EN](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) / [中文](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) |
+| **[Chassis V14](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)** *(Latest)* | Dual-deck PETG (`100 × 175 × 3 mm`, `R7`) aligned to `BHB_v1.0_RevB` (`72 × 68 mm` holes), `4× M3×35 mm` nylon standoffs, 8-hole flared IR shading shroud, bottom battery swap window with S-curve ribs, watertight & zero-collision boolean verified (`155 × 179.53 × 80.52 mm` with cables). | [01_Bottom_V14.3mf](hardware/mechanical/cad/01_Bottom_V14.3mf) · [02_Top_V14.3mf](hardware/mechanical/cad/02_Top_V14.3mf) · [V14_Viewer.html](hardware/mechanical/cad/V14_Viewer.html) · [Design Spec](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) |

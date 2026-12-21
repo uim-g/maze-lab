@@ -1,5 +1,5 @@
 const fs=require('fs'),patch=require('./patch.cjs')
-const core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const measure=core.replace('let peak=0','let arc=0,probe=0,turns=0,sat=0,prevSign=0,same=0,opp=0;let peak=0').replace('advanceSix(a,cpu,eye,floor,pilot,c)\n  travel',`let st=pilot.state
  if(st==='差速过弯'){arc++;if(Math.max(Math.abs(pilot.s[3]),Math.abs(pilot.s[8]))>=.999)sat++}
  if(st==='前探'&&!pilot.fly&&pilot.route.length)probe++

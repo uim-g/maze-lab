@@ -1,6 +1,6 @@
 // Run from simulator. Instrument the simulation clock only.
-const fs=require('fs'),assert=require('assert/strict'),upgrade=require('../../v8/upgrade.cjs')
-const core=require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')
+const fs=require('fs'),assert=require('assert/strict'),upgrade=require('../../legacy/v8/upgrade.cjs')
+const core=require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')
 const source=upgrade(core).replace('let peak=0','let ms={},turns=0;let peak=0').replace('advanceSix(a,cpu,eye,floor,pilot,c)\n  travel',`const state=pilot.state
   const key=state==="前探"?(pilot.fly?"直穿前探":pilot.route.length?"弯前探":"终点前探"):state;ms[key]=(ms[key]||0)+1
   advanceSix(a,cpu,eye,floor,pilot,c)

@@ -1,5 +1,5 @@
 const fs=require('fs'),{job}=require('../../tests/tuning6.json'),fit=process.argv[2]==='train'
-const core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const src=(fit?require('../S0.3.9/patch.cjs'):require('./patch.cjs'))(core)
 const {createCase,runCase,F}=new Function(src.replace('return {faultCount:a.faultCount',`let stop40=null,arrival=pilot.log.find(e=>e.msg.includes('60 mm'))?.time
  if(graph&&valid){

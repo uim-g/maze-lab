@@ -1,5 +1,5 @@
-const fs=require('fs'),{Plant,Optics}=require('../v43/plant'),{floorFor,place41}=require('../v41/floors')
-const Pilot=new Function('Controller','Graph','move','mod',fs.readFileSync('v43/nav.js','utf8')+';return Pilot')(require('../firmware/bridge'),...Object.values(require('../navigation/graph')))
+const fs=require('fs'),{Plant,Optics}=require('../legacy/v43/plant'),{floorFor,place41}=require('../legacy/v41/floors')
+const Pilot=new Function('Controller','Graph','move','mod',fs.readFileSync('legacy/v43/nav.js','utf8')+';return Pilot')(require('../firmware/bridge'),...Object.values(require('../navigation/graph')))
 const bytes=fs.readFileSync('navigation/drive.wasm')
 function sim(name,saved=null,options={}){
  let a=new Plant(),eye=new Optics(a.p),floor=floorFor(a.p,name,options.seed,options.corner),pilot=new Pilot(bytes,options,saved),s=pilot.s

@@ -1,4 +1,4 @@
-const fs=require('fs'),src=require('./patch.cjs')(require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')))
+const fs=require('fs'),src=require('./patch.cjs')(require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')))
 const {createCase,runCase}=new Function(src.replace("previous=pilot.state", "if(graph&&o.p.stress&&a.tick>=1200&&a.tick%100===0&&a.tick<3600)console.log(a.tick,a.x.toFixed(3),a.y.toFixed(3),a.yaw.toFixed(2),pilot.state,eye.bits.join(''),pilot.holdYaw);previous=pilot.state").replace('let peak=0','let lateral=0,angle=0,peak=0').replace('travel+=Math.abs(a.v)',`lateral+=Math.abs(a.lateral||0)
  if(a.tick>=1200&&a.tick<=1400)angle=Math.max(angle,Math.abs(a.w))
  travel+=Math.abs(a.v)`).replace('return {faultCount:a.faultCount','return {lateral,angle,events:pilot.log,faultCount:a.faultCount')+';return {createCase,runCase}')()

@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('fs')
-const core=require('../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')
+const core=require('../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')
 const {runCase,defaults,Plant,Controller,Optics,installFaults,faultTick}=new Function(core+';return {runCase,defaults,Plant,Controller,Optics,installFaults,faultTick}')()
 const {job}=require('./tuning6.json')
 const baseline={...job,p:defaults,scene:'lab',seed:5}

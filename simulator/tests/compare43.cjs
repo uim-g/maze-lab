@@ -1,5 +1,5 @@
 const sim=require('./nav43.cjs'),fs=require('fs'),assert=require('assert')
-const layout=new Function(fs.readFileSync('v41/floors.js','utf8')+';return layout')()
+const layout=new Function(fs.readFileSync('legacy/v41/floors.js','utf8')+';return layout')()
 // Offline reference only. Expand polylines into unit links, stop at first END edge.
 function exact(name,seed){
  const graph=new Map()

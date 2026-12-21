@@ -44,17 +44,15 @@
 
 | 版本 | 更新内容 | 核心附件 |
 |---|---|---|
-| 版本 | 更新内容 | 离线包 | 依据 |
-|---|---|---|---|
 | [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) *(Pre-release)* | 初版 22 器件原理图，确定主控、红外、AT8236、MPU6050、OLED、6 按键与 SS34 防倒灌方案。 | [BHB_S01.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.1-s01/BHB_S01.epro2) |
 | [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) *(Pre-release)* | Rev B 原理图修订：J4 换为 1.02 mm 钻孔、按键改为对角接线、增加 R3/R4 ADC 分压预留。 | [BHB_S02.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.2-s02/BHB_S02.epro2) |
 | [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) *(Pre-release)* | 28 器件定版布局（`80×76 mm`）：C1/C2 移至 ESP32 下方、SW5/SW6 避让天线区、新增 GPIO42 蜂鸣器驱动。 | [SCH_P1.png](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.5-l06/SCH_P1.png) |
 | [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) *(Pre-release)* | 首次双层布线与双面 GND 铺铜（201 走线、3 过孔、原生 DRC 0 违例）。 | [BHB_R06.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.6-r06/BHB_R06.epro2) |
 | [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) *(Pre-release)* | 5V 主干加粗、补齐 22 个 GND 缝合过孔、ADC 绕离蜂鸣器，原工程重建 115 个干净原生泪滴。 | [BHB_R09.epro2](https://github.com/uim-g/maze-lab/releases/download/pcb-v0.9-r09/BHB_R09.epro2) |
-| **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** *(Latest)* | **最终打样版**：28 器件、237 走线、28 过孔、完整丝印与背面 24 路 GPIO 对照表，0 DRC 且通过 Gerber/Excellon 核验。 | [Gerber_BHB_v1.0_RevB_FINAL.zip](https://github.com/uim-g/maze-lab/releases/download/pcb-v1.0-revb/Gerber_BHB_v1.0_RevB_FINAL.zip) |
+| **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** | **最终打样版**：28 器件、237 走线、28 过孔、完整丝印与背面 24 路 GPIO 对照表，0 DRC 且通过 Gerber/Excellon 核验。 | [Gerber_BHB_v1.0_RevB_FINAL.zip](https://github.com/uim-g/maze-lab/releases/download/pcb-v1.0-revb/Gerber_BHB_v1.0_RevB_FINAL.zip) |
 
 ## 机械底盘里程碑
 
-| 里程碑 | 更新内容 | 核心文件 |
+| 版本 | 更新内容 | 核心文件 |
 |---|---|---|
-| **Chassis V14** | V14 双层 PETG 底盘（`100 × 175 × 3 mm`、`R7`），完整对齐 `BHB_v1.0_RevB`（`72 × 68 mm` 孔距）、`M3×35 mm` 尼龙柱、八孔扩口红外遮光框与底窗快换电池仓，双板单实体水密且布尔零干涉（含线束包络 `155 × 179.53 × 80.52 mm`）。 | [01_Bottom_V14.3mf](hardware/mechanical/cad/01_Bottom_V14.3mf) · [02_Top_V14.3mf](hardware/mechanical/cad/02_Top_V14.3mf) · [V14_Viewer.html](hardware/mechanical/cad/V14_Viewer.html) · [EN](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) / [中文](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) |
+| **[Chassis V14](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)** *(Latest)* | V14 双层 PETG 底盘（`100 × 175 × 3 mm`、`R7`），完整对齐 `BHB_v1.0_RevB`（`72 × 68 mm` 孔距）、`M3×35 mm` 尼龙柱、八孔扩口红外遮光框与底窗快换电池仓，双板单实体水密且布尔零干涉（含线束包络 `155 × 179.53 × 80.52 mm`）。 | [01_Bottom_V14.3mf](hardware/mechanical/cad/01_Bottom_V14.3mf) · [02_Top_V14.3mf](hardware/mechanical/cad/02_Top_V14.3mf) · [V14_Viewer.html](hardware/mechanical/cad/V14_Viewer.html) · [设计稿](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) |

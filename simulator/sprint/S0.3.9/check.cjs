@@ -1,4 +1,4 @@
-const fs=require('fs'),src=require('./patch.cjs')(require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')))
+const fs=require('fs'),src=require('./patch.cjs')(require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')))
 const {createCase,runCase}=new Function(src.replace('return {faultCount:a.faultCount','return {fit:pilot.fit39,faultCount:a.faultCount')+';return {createCase,runCase}')()
 const {job}=require('../../tests/tuning6.json')
 console.log('scene,diam,bias,map,fast,slow,estimate_mm,estimate_deg_s,race')

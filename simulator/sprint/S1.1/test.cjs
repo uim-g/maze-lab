@@ -1,5 +1,5 @@
 const fs=require('fs'),{job}=require('../../tests/tuning6.json')
-const core=require('../../v8/upgrade.cjs')(require('../../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8'))
+const core=require('../../legacy/v8/upgrade.cjs')(require('../../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8'))
 const {createCase,runCase,layout,floorFor,place41}=new Function(require('./patch.cjs')(core)+';return {createCase,runCase,layout,floorFor,place41}')()
 console.log('seed,corner,entry,side,map,race')
 for(let seed=1;seed<=+process.argv[3];seed++){

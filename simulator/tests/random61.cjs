@@ -1,5 +1,5 @@
 const assert=require('node:assert/strict'),fs=require('fs')
-const {installFaults,faultTick,createCase}=new Function(require('../v61/engine.cjs')+fs.readFileSync('v61/bench.js','utf8')+';return {installFaults,faultTick,createCase}')()
+const {installFaults,faultTick,createCase}=new Function(require('../legacy/v61/engine.cjs')+fs.readFileSync('legacy/v61/bench.js','utf8')+';return {installFaults,faultTick,createCase}')()
 const plan=[{type:'random',types:['motor','black'],rate:12,duration:500,scale:1,seed:42}]
 function test(p){
  const a={yaw:0,tick:0},events=[]
