@@ -4,7 +4,7 @@ function rep(a,b){
  if(!h.includes(a))throw Error(a.slice(0,90))
  h=h.replace(a,()=>b)
 }
-rep(read('v41/nav.js').trim(),read('v42/nav.js'))
+rep(read('legacy/v41/nav.js').trim(),read('legacy/v42/nav.js'))
 rep('PHASE 04.1','PHASE 04.2')
 rep('Lab · 04.1','Lab · 04.2')
 rep('<div class="layout">',`<section style="margin-bottom:12px;padding:12px"><nav>
@@ -14,7 +14,7 @@ rep('<div class="layout">',`<section style="margin-bottom:12px;padding:12px"><na
 <small>0 不限</small><output id="elapsed"></output><button id="halt">结束并保存</button>
 <small id="saved"></small><button id="partial">下载地图</button></nav>
 <small>探图预算按仿真时间计算。比赛从首次运行开始连续计时 30 分钟，暂停也计时，倍速只影响车辆。复位保留存档，刷新网页会清空。</small></section><div class="layout">`)
-rep('let pilot,archive={},key','let pilot,archive={},key\n'+read('v42/session.js'))
+rep('let pilot,archive={},key','let pilot,archive={},key\n'+read('legacy/v42/session.js'))
 rep("key=$('corner').value","key=(competitive()?'match'+matchId+'L'+level:'dev')+'-'+$('corner').value")
 rep('const config={strategy:',"planVersion=-1;csvParts=[];trailOrigin++;const config={budgetMs:budgetMs(),strategy:")
 rep('function refresh(){','function refresh(){clockPanel();')

@@ -1,5 +1,5 @@
 const fs=require('fs'),read=f=>fs.readFileSync(f,'utf8')
-let h=read('bench.html').replaceAll('01　 /　开环测试　·　无自动循迹','02　 /　C++ · WebAssembly').replace('Lab · 01','Lab · 02').replace('底盘与红外测试台','闭环控制测试台').replace('value="line"','selected value="line"')
+let h=read('legacy/bench.html').replaceAll('01　 /　开环测试　·　无自动循迹','02　 /　C++ · WebAssembly').replace('Lab · 01','Lab · 02').replace('底盘与红外测试台','闭环控制测试台').replace('value="line"','selected value="line"')
 function splice(a,b,content){let i=h.indexOf(a),j=h.indexOf(b,i);if(i<0||j<0)throw Error(a);h=h.slice(0,i)+content+h.slice(j)}
 splice('<aside>','<hr><h3>物理',`<aside><h3>控制器　·　200 Hz</h3>
 <select id="action"><option value="0">八路循迹</option><option value="90">独立左转 90°</option><option value="-90">独立右转 90°</option><option value="180">独立掉头 180°</option></select>

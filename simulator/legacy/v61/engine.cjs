@@ -24,4 +24,4 @@ rep('this.count=a.angle.map(v=>c.enc?Math.round(v*1040/(2*Math.PI)):0)',`this.la
    return c.enc?raw-Math.trunc(this.missed[i]):0
   })`)
 rep('c.biasGyro+this.drift','c.biasGyro+a.f.drift+this.drift')
-module.exports=core+read('v61/faults.js')
+module.exports=core+read('legacy/v61/faults.js')

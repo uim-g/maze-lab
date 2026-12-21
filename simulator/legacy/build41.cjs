@@ -5,8 +5,8 @@ function sub(src,file){
  if(!h.includes(s))throw Error(src)
  h=h.replace(s,()=>read(file))
 }
-sub('navigation/floors.js','v41/floors.js')
-sub('navigation/nav.js','v41/nav.js')
+sub('navigation/floors.js','legacy/v41/floors.js')
+sub('navigation/nav.js','legacy/v41/nav.js')
 h=h.replace('Lab · 04','Lab · 04.1').replace('PHASE 04','PHASE 04.1')
 .replace('<select id="scene">','<select id="corner" aria-label="起点角落"><option value="0">左下出发</option><option value="1">右下出发</option><option value="2">右上出发</option><option value="3">左上出发</option></select><select id="scene">')
 .replace("key=$('scene').value","key=$('corner').value+'-'+$('scene').value")

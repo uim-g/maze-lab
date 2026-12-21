@@ -1,7 +1,7 @@
 const fs=require('fs'),read=f=>fs.readFileSync(f,'utf8')
 let h=read('Phase4.2.html')
 function rep(a,b){if(!h.includes(a))throw Error(a.slice(0,80));h=h.replace(a,()=>b)}
-rep(read('v42/nav.js').trim(),read('v43/nav.js'))
+rep(read('legacy/v42/nav.js').trim(),read('legacy/v43/nav.js'))
 rep('PHASE 04.2','PHASE 04.3')
 rep('Lab · 04.2','Lab · 04.3')
 rep('<option value="hybrid">混合探索</option>',`<option value="hybrid">混合探索</option><option value="flood">Flood Fill · 洪泛</option><option value="astar">A* · 前沿评估</option><option value="adaptive">自适应混合</option>`)

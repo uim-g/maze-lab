@@ -8,9 +8,9 @@
 
 | 路径 | 用途 |
 |---|---|
+| [MazeLab-Apple-Dark.html](MazeLab-Apple-Dark.html) | 单文件离线仿真成品 |
 | [physics/](physics/) · [navigation/](navigation/) | 车辆动力学与路径规划 |
 | [firmware/](firmware/) | 仿真用 C++ / WASM 控制器 |
 | [render/](render/) | Three.js 渲染与装配模型 |
-| `v41/` … `v9/` | 历史阶段功能模块 |
-| [sprint/](sprint/) · [tests/](tests/) | 竞速实验与回归测试数据 |
-| [sprint/S1.1-Appearance/](sprint/S1.1-Appearance/) | 当前界面与离线打包脚本 |
+| [sprint/](sprint/) · [tests/](tests/) | 当前界面（`S1.1-Appearance`）、竞速实验与回归测试数据 |
+| [legacy/](legacy/) | 历史阶段构建脚本（`build*.cjs`）与增量补丁层（`v41`–`v9`） |

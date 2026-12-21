@@ -8,9 +8,9 @@ Open `MazeLab-Apple-Dark.html` locally in any modern WebGL 2 browser, or run `sh
 
 | Path | Purpose |
 |---|---|
+| [MazeLab-Apple-Dark.html](MazeLab-Apple-Dark.html) | Self-contained offline simulator app |
 | [physics/](physics/) · [navigation/](navigation/) | Vehicle dynamics and route planning |
 | [firmware/](firmware/) | Simulated C++ / WASM controller |
-| [render/](render/) | Three.js and 3D assembly viewer |
-| `v41/` … `v9/` | Historical phase feature layers |
-| [sprint/](sprint/) · [tests/](tests/) | Racing experiments and regression data |
-| [sprint/S1.1-Appearance/](sprint/S1.1-Appearance/) | Current UI and packaging |
+| [render/](render/) | Three.js renderer and 3D assembly mesh |
+| [sprint/](sprint/) · [tests/](tests/) | Current UI (`S1.1-Appearance`), racing experiments and regression tests |
+| [legacy/](legacy/) | Historical phase build scripts (`build*.cjs`) and incremental patch layers (`v41`–`v9`) |
