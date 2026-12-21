@@ -1,6 +1,8 @@
+[中文版](README_CN.md) · [Project home](../../../README.md)
+
 # Bugs Help Bugs Carrier PCB — v1.0 Rev B (Final Tapeout)
 
-> **Fabrication Notice / 打样提示**: Only use `Gerber_BHB_v1.0_RevB_FINAL.zip` from this folder (or the `pcb-v1.0-revb` official Release) for manufacturing. Historical commits (`S01`–`P02`) are preserved strictly as engineering revision history and must **not** be fabricated.
+> **Fabrication Notice**: Only use `Gerber_BHB_v1.0_RevB_FINAL.zip` from this folder (or the [`pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb) official Release) for manufacturing. Historical commits (`S01`–`P02`) are preserved strictly as engineering revision history and must **not** be fabricated.
 
 | Parameter | Specification |
 |---|---|
@@ -17,18 +19,17 @@
 - [`Gerber_BHB_v1.0_RevB_FINAL.zip`](Gerber_BHB_v1.0_RevB_FINAL.zip) — JLCPCB-ready Gerber & Excellon manufacturing package
 - [`SCH_P1.png`](SCH_P1.png) — Final 28-component schematic
 - [`top.png`](top.png) / [`bottom.png`](bottom.png) — Top & bottom silkscreen/copper renders
-- [`renders/`](renders/) — High-resolution silkscreen/bare renders (`PCB_*_Silkscreen.png`, `PCB_*_NoSilkscreen.png`) & printable [`PCB_MazeCompetition.pdf`](renders/PCB_MazeCompetition.pdf)
-- [`drc.json`](drc.json) / [`gerber.json`](gerber.json) / [`current.json`](current.json) — Native DRC & export metadata
+- [`renders/`](renders/) — High-resolution silkscreen/bare renders & printable [`PCB_MazeCompetition.pdf`](renders/PCB_MazeCompetition.pdf)
 
-## Pre-Power-Up Assembly Notes / 焊装与上电核对
+## Pre-Power-Up Assembly Notes
 
-1. **DNP by default (默认不焊)**: `R1`, `R2` (`4.7kΩ` backup I²C pull-ups) and `R4` (`4.7kΩ` ADC divider placeholder).
-2. **Hold `R3` (`0Ω`) open initially (先空焊 `R3`)**: Measure `J4.10` (`ADC_RAW`) at full `8.4 V` 2S battery charge before soldering `R3`; if `ADC_RAW > 3.1 V`, populate a resistor divider across `R3`/`R4`.
+1. **DNP by default**: `R1`, `R2` (`4.7kΩ` backup I²C pull-ups) and `R4` (`4.7kΩ` ADC divider placeholder).
+2. **Hold `R3` (`0Ω`) open initially**: Measure `J4.10` (`ADC_RAW`) at full `8.4 V` 2S battery charge before soldering `R3`; if `ADC_RAW > 3.1 V`, populate a resistor divider across `R3`/`R4`.
 3. **24-GPIO Allocation**: Printed directly on the bottom silkscreen (`bottom.png`).
 
-| Top View / 顶面 | Bottom View / 底面 |
+| Top View | Bottom View |
 | :---: | :---: |
 | ![Top Render](top.png) | ![Bottom Render](bottom.png) |
 
-### Schematic / 原理图
+### Schematic
 ![Schematic](SCH_P1.png)

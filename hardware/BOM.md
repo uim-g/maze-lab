@@ -16,7 +16,7 @@ This list describes **one robot** in the [3MF assembly](mechanical/cad/). Quanti
 | Drive wheels | 65 × 26 mm with hubs | 2 | Hub fit and loaded rolling circumference |
 | Motor bracket | Shared 2 mm steel U-bracket | 1 | Hole spacing and axle alignment |
 | Caster | CY-12A | 1 | Contact height and deck tilt |
-| Decks | Lower and upper plates, Black PETG `100 × 175 × 3 mm` (V14) | 1 each | Printable 3MFs in [mechanical/cad/](mechanical/cad/README_EN.md); see [V14 design](mechanical/docs/CHASSIS_DESIGN_V14_EN.md) |
+| Decks | Lower and upper plates, Black PETG `100 × 175 × 3 mm` (V14) | 1 each | Printable 3MFs in [mechanical/cad/](mechanical/cad/README.md); see [V14 design](mechanical/docs/CHASSIS_DESIGN_V14.md) |
 | Deck & PCB supports | `4× M3 × 35 mm` nylon deck standoffs + `8× M3 × 6 mm` nylon PCB standoffs + `4× M3×4×4.5` heat-set inserts | 1 set | Thread engagement, `0.5 mm` bottom washers & `2 mm` top insulating washers |
 | Fasteners and interconnects | Screws, inserts, nuts, headers and harnesses | 1 set | Confirm lengths and counts on the actual build |
 

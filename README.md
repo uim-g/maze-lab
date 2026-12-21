@@ -12,7 +12,7 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 [![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
 
-[Interactive V14 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V14_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 part files](hardware/mechanical/cad/parts/) · [V14 CAD guide](hardware/mechanical/cad/README_EN.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14_EN.md)
+[Interactive V14 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V14_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 part files](hardware/mechanical/cad/parts/) · [V14 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
 
 The V14 3MF assembly includes 18 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V14.3mf` and `02_Top_V14.3mf` are intended for slicing.**
 
@@ -47,7 +47,7 @@ For offline use, open the HTML link above, choose **Download raw file** on GitHu
 |---|---|
 | [Bill of materials](hardware/BOM.md) | Quantities for one robot, part variants and substitution checks |
 | [Hardware design](hardware/electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
-| [Chassis V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14_EN.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V14 changelog](hardware/mechanical/docs/CHASSIS_CHANGELOG_EN.md) |
+| [Chassis V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V14 changelog](hardware/mechanical/docs/CHASSIS_CHANGELOG.md) |
 | [Reference dimension drawings](hardware/reference/specs/) | Manufacturer mechanical dimension specs (`01`–`07`) used for CAD modeling |
 | [System architecture](docs/ARCHITECTURE.md) | Sensor and control timing, data flow and calibration measurements |
 | [Engineering record](docs/development/README.md) | Paired tests, failure cases and reproducible CAD comparisons |
@@ -199,8 +199,8 @@ sh simulator/rebuild.sh
 
 | Path | Contents |
 |---|---|
-| [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic, high-res renders & DRC) |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V14 parametric Python CAD, printable bottom/top 3MF decks, 18-group assembly & offline viewer |
+| [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic & high-res renders) |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V14 printable bottom/top 3MF decks, 18-group colored assembly & offline viewer |
 | [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 chassis design spec, V1–V14 changelog & review diagrams |
 | [hardware/reference/specs/](hardware/reference/specs/) | Component dimension drawings (`01`–`07`) |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |
@@ -214,7 +214,7 @@ Team code uses the [MIT license](LICENSE). [Three.js](simulator/render/LICENSE) 
 
 ## Release history
 
-Phases cover the bench through offline racing. Sprints cover speed, robustness, routing and appearance. This timeline was reconstructed from preserved files. Commit dates record publication work. See the [bilingual changelog](CHANGELOG.md) for evidence and assets.
+Phases cover the bench through offline racing. Sprints cover speed, robustness, routing and appearance. This timeline was reconstructed from preserved files. Commit dates record publication work. See the [changelog](CHANGELOG.md) for evidence and assets.
 
 [Phase 1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab/releases/tag/v0.9.0-phase9) · [S0.1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-s0.1) · [S0.2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-s0.2) · [S0.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-s0.3) · [S0.3.1](https://github.com/uim-g/maze-lab/releases/tag/v0.3.1-s0.3.1) · [S0.3.2](https://github.com/uim-g/maze-lab/releases/tag/v0.3.2-s0.3.2) · [S0.3.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.3-s0.3.3) · [S0.3.4](https://github.com/uim-g/maze-lab/releases/tag/v0.3.4-s0.3.4) · [S0.3.5](https://github.com/uim-g/maze-lab/releases/tag/v0.3.5-s0.3.5) · [S0.3.6](https://github.com/uim-g/maze-lab/releases/tag/v0.3.6-s0.3.6) · [S0.3.7](https://github.com/uim-g/maze-lab/releases/tag/v0.3.7-s0.3.7) · [S0.3.8](https://github.com/uim-g/maze-lab/releases/tag/v0.3.8-s0.3.8) · [S0.3.9](https://github.com/uim-g/maze-lab/releases/tag/v0.3.9-s0.3.9) · [S0.4.0](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-s0.4.0) · [S0.4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-s0.4.1) · [S1.0](https://github.com/uim-g/maze-lab/releases/tag/v1.0.0-s1.0) · [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) · [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) · [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance)
 
