@@ -34,15 +34,6 @@ In the [S1.0 mixed-fault log](../../simulator/sprint/S1.0/mix.csv), **27 of 50**
 
 The [S1.1 start suite](../../simulator/sprint/S1.1/starts.csv) contains eight start configurations and four distinct finish entrances. **96/96** rows show both mapping and racing complete. This checks orientation handling under the recorded conditions. It does not supersede the separate fault tests.
 
-## 6. Connect the CAD and simulator
+## 6. Check the model version
 
-The [V14 3MF verification summary](../../hardware/mechanical/cad/README.md#verification-summary) covers the two printable decks and the 18-group [V14 assembly](../../hardware/mechanical/cad/03_Assembly_V14.3mf) (`428,688` triangles). Note that the frozen browser simulator (`simulator/render/mesh.bin` and `parts.json`) retains the earlier 13-part V1 chassis payload (`72 × 54 mm` placeholder carrier), whereas `hardware/mechanical/cad/` tracks the finalized V14 mechanical design (`80 × 76 mm` `BHB_v1.0_RevB` carrier). To verify that the render extractor parses the V14 assembly cleanly without overwriting tracked files, run these commands from the repository root with Python 3 and NumPy:
-
-~~~sh
-work=$(mktemp -d)
-cp simulator/render/extract.py "$work/"
-python3 "$work/extract.py" hardware/mechanical/cad/03_Assembly_V14.3mf
-python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["totalTris"]==428688 and len(d["parts"])==18' "$work/parts.json"
-~~~
-
-Successful extraction confirms valid 3MF mesh hierarchy and materials. Wheel slip, board fit and sensor latency remain to be [measured independently](../ARCHITECTURE.md).
+The [simulator mesh metadata](../../simulator/render/parts.json) describes an earlier assembly with 15 groups and 324,580 triangles. For print dimensions use the [V14 CAD guide](../../hardware/mechanical/cad/README.md). V14 has 18 groups and 428,688 triangles including illustrative wiring. Wheel slip, physical clearance and sensor latency still need measurement.

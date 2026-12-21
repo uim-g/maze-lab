@@ -34,15 +34,6 @@ Phase 8 让小车在已知直行路口连续通过。对 [84 组配对记录](..
 
 [S1.1 出发测试](../../simulator/sprint/S1.1/starts.csv)包含八种出发配置和四个不同终点入口。**96/96** 条均完成探图和竞速。结果说明记录条件下的方向处理通过检查，不能代替单独的故障测试。
 
-## 6. 核对 CAD 与仿真模型
+## 6. 核对模型版本
 
-[V14 3MF 回读与核验结果](../../hardware/mechanical/cad/README_CN.md)覆盖两块独立打印板件与 18 组 [V14 彩色总装](../../hardware/mechanical/cad/03_Assembly_V14.3mf)（`428,688` 个三角面）。注意当前浏览器仿真器内嵌的渲染载荷（`simulator/render/mesh.bin` 与 `parts.json`）仍保留早期 13 组 V1 底盘外形（`72 × 54 mm` 占位板），而 `hardware/mechanical/cad/` 已升级至适配 `80 × 76 mm` `BHB_v1.0_RevB` 载板的 V14 定版模型。在仓库根目录使用 Python 3 和 NumPy 执行下列命令，可在临时目录验证 V14 总装模型的网格与分组提取，避免覆盖仓库文件：
-
-~~~sh
-work=$(mktemp -d)
-cp simulator/render/extract.py "$work/"
-python3 "$work/extract.py" hardware/mechanical/cad/03_Assembly_V14.3mf
-python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["totalTris"]==428688 and len(d["parts"])==18' "$work/parts.json"
-~~~
-
-提取与断言通过可确认 3MF 层级与材质数据完整。轮胎打滑、板卡装配与探头延迟仍需[独立测量](../ARCHITECTURE_CN.md)。
+[仿真器渲染数据](../../simulator/render/parts.json)保留早期装配的 15 组、324,580 个三角面。核对打印尺寸时请使用 [V14 装配说明](../../hardware/mechanical/cad/README_CN.md)。V14 有 18 组、428,688 个三角面，包含示意线束。轮胎打滑、装配间隙和传感器延迟仍需实测。

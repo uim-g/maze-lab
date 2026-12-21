@@ -1,27 +1,7 @@
-# Sprint S0.4.0 按用时选路
+[中文版](README_CN.md)
 
-在控制器的路线菜单选择 Fitted time。原估时 Legacy time 仍为默认。探图找到终点后展开 Compare race routes，三行均用新模型估时以便比较。选项只改变下一次竞速路线。导入 Example42.json 看种子 42 的复跑，旧策略 25.035 秒，新策略 24.765 秒。
+# S0.4.0 · Route time estimates
 
-## 方法与限制
+Compare Legacy time and Fitted time after exploration. Load Example42.json for the recorded comparison. The simulation reads weights.json, fitted by least squares to the decision column of train.csv using base, cells, turns, same, opposite and passes in that order.
 
-使用 S0.3.9 的 84 场旧路线决策时间拟合整程线性模型。常数项 1.717 秒，每格 0.288 秒，每个 90° 转弯 1.017 秒，间隔一格的同向弯和反向弯分别减 0.170 和 0.154 秒，直穿节点加 0.020 秒。这些是整程拟合系数，入弯与出弯合并，不能单独解释为某个动作的物理用时。额外保留上一弯方向作为搜索状态。只使用已探明的图边。未调整控制或终点规则。限速 0.90 m/s，变速及故障会影响精度。
-
-## 同图配对仿真
-
-84 场开发集在原策略下与 S0.3.9 路线和时间逐行一致。旧、最短、拟合均 84/84，决策总秒数 1583.235、1585.570、1583.005。拟合改变 3 条，最差慢 0.030 秒。模型锁定后测试随机 101–200，按种子轮换角落。每张图只探一次，三策略共享地图及扰动。全部有效完赛并停稳，没有越界和误判。
-
-|留出集 100 场|旧估时|最短距离|拟合耗时|
-|---|---:|---:|---:|
-|黑块确认合计 s|1993.515|1997.465|1993.265|
-|决策合计 s|2017.515|2021.465|2017.265|
-|停稳合计 s|2021.155|2025.106|2020.907|
-|决策中位数 s|19.6975|19.6975|19.6975|
-|P90 s|33.455|33.455|33.455|
-|最快 s|5.855|5.855|5.855|
-|最大退步 s|0|1.555|0.050|
-
-停稳取决策后连续 100 ms 线速低于 0.005 m/s、角速度低于 0.05 rad/s 的起始时间。P90 取升序第 90 项。拟合仅换 4 条路线。旧估时与新估时各自在所选路线的平均绝对误差为 8.125 和 0.191 秒。未达到原计划 20% 提速目标，保留实验选项。
-
-故障组 201–220 按种子除 4 的余数 0–3 分别施加压降 1.5 V、左动力损失 30%、左编码器漏计 50%、IR4 固定白，竞速 1.2 秒起持续 500 ms。三组均 20/20，拟合合计反而慢 0.135 秒。以上仅为仿真。
-
-CSV 中 time、cells、fit40 分别为旧估时、最短距离、拟合估时。estimate 对 cells 是格数，另外两者为各自模型秒数。arrival 为黑块确认，decision 为报告到达，rest 为停稳。loss 计搜线次数。train 是旧版数据。项目根目录运行 node sprint/S0.4.0/build.cjs。suite.cjs 依次接受组名 train/dev/hold/fault、首末编号，开发集 −3 至 80。
+From the simulator directory, run `node sprint/S0.4.0/build.cjs` after building the base simulator. Use this version for replay.

@@ -1,28 +1,7 @@
-# Maze Lab Sprint S0.2 ｜快弯实验
+[中文版](README_CN.md)
 
-打开 MazeSimulator-Sprint-S0.2.html，默认训练场点 Run 完成探图，再点 Race saved route。离线可用。实验记录只在本版加载。稳定版不变。
+# S0.2 · Fast turns
 
-## 变更与对照
+A known right-angle exit can shorten the forward probe from 50 to 35 mm when a side sensor confirms the branch on two successive control cycles. Compare the nominal 58 mm turns with the baseline in results.csv.
 
-已知直角出口在预测位置附近连续两个控制周期得到侧探头确认，且已离开持续全黑判定区，允许把前探门槛从 50 mm 降至 35 mm。其余情况沿用原门槛。新增 C++ mode 3 执行快弯，原航向保持限幅不变。设左右轮差速修正为 ±0.18 m/s，标称半径 58 mm。按 129 mm 轮距计算，中心目标速度约 0.162 m/s，内轮轻微反转。实际速度取决于闭环和接触模型。保持原起步、直道限速、路径选择与终点判据。
-
-相同 84 张已探图，四张固定、随机 1–80，其中 13–80 有车况扰动。计时到控制器报告到达。每个配置按相同种子独立重置，按终点探头与车身边界复核。开发集已用于选参，独立验证集 101–200 尚未使用。
-
-|前探 mm / 单侧差速修正 m/s / 标称半径 mm|完赛|累计秒（仅全通过）|
-|---|---:|---:|
-|稳定版 50 / 0.08 / 40.3125|84|2503.150|
-|仅提前 35 / 0.08 / 40.3125|73|—|
-|仅加快 50 / 0.18 / 40.3125|84|1845.860|
-|扩大半径 50 / 0.18 / 58|84|1796.420|
-|提前并扩大半径 35 / 0.08 / 58|84|2309.965|
-|较低差速 35 / 0.17 / 58|84|1687.205|
-|本版 35 / 0.18 / 58|84|1655.190|
-|继续加快 35 / 0.19 / 58|82|—|
-
-本版每张图都更快，最小改善 0.865 s。中位用时 25.133 → 16.500 s，P90 按最近秩为 58.195 → 37.535 s。987 次弯前确认和转向累计 828.425 s，平均 0.839 s。包含 216 次相邻同向弯及 401 次相邻反向弯。无搜线，累计打滑标记 125 ms，弧段 PWM 未达到 99.9%。0.17 候选无打滑标记。打滑统计按任一车轮触发计时，并不表示实车抓地力。
-
-训练场 Chrome 断网复测 5.520 s。仅提前起转会破坏出口对齐，须与半径和角速度一起调整。结果只适用于当前模型，尚无实体车或额外故障验证。
-
-## 复现
-
-在 simulator 下运行 node sprint/S0.2/compile.cjs（需要 clang++，已附 Wasm 可跳过），再运行 node sprint/S0.2/build.cjs。运行 node sprint/S0.2/maps.cjs 生成临时地图缓存 ../maps02.json，然后 node sprint/S0.2/test.cjs base 35-0.18-58。results.csv 保留全部 30 组配置，case 依次为前探距离、差速修正、半径。失败行 time_s 是停止时刻，不能算作完赛成绩。
+From the simulator directory, run `node sprint/S0.2/build.cjs` after building the base simulator. Use this version for replay.

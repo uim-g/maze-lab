@@ -21,6 +21,6 @@
 
 Chrome 中检查 8 个视角，闭环训练场默认策略 10 倍速，竞速事件 10.070 秒。与 Phase 3 同一测试导出的 CSV（86 列、1038 行数据）和 JSON 经 cmp 比较一致。未做实物标定或 M3 Pro 持续帧率测试。
 
-Three.js r165、OrbitControls、RoomEnvironment 及许可在 render/。render/mesh.bin 和 parts.json 来自 robot_3mf_cad/output/maze_robot_assembly.3mf，15 个装配组、324580 个三角面。node build4.cjs 以已生成的 Phase3.html 构建单文件。更新原装配时可先运行 python3 render/extract.py ../robot_3mf_cad/output/maze_robot_assembly.3mf，需 NumPy。爆炸偏移对应目前装配顺序。
+Three.js r165、OrbitControls、RoomEnvironment 及许可在 render/。render/mesh.bin 和 parts.json 来自 robot_3mf_cad/output/maze_robot_assembly.3mf，15 个装配组、324580 个三角面。node build4.cjs 以已生成的 Phase3.html 构建单文件。爆炸偏移对应目前装配顺序。
 
 下一阶段为仪表、交互和数据导出，等待用户检查后继续。

@@ -1,23 +1,5 @@
-# Maze Lab 实车日志与训练指南 · 接口草案
+[中文版](README_CN.md)
 
-本工具包提供日志格式、Mac 端接收脚本和 Markdown 草稿生成器。没有 ESP32 端完整固件。未连接实车，控制器、高层规划、采集任务和 BLE 服务仍需移植和实测。无需额外蓝牙模块。ESP32-S3 可用 BLE，不支持经典蓝牙串口。参考 [Espressif BLE 架构](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/api-guides/ble/overview.html)。
+# telemetry · BLE telemetry prototype
 
-## 先让日志可复查
-
-1. 在工具目录执行 `python3 logbook.py test03.zip > run.md`。工具直接读取模拟器分析 ZIP 的 telemetry.csv。传入实车 CSV 时需有 ms、state、V、left_rpm、right_rpm，建议含 seq。每份文件只包含一次运行，时钟严格递增。保留原始记录，不覆盖正式 LOGBOOK.md。
-2. 实车每次出发创建独立 run_id，另存固件提交号、参数、赛道、起点、电池、环境与测试者。以车载时钟为准，状态切换单独记事件。开始、终点确认、制动、完全停稳分别记时。记录原始计数、目标和反馈、探头位、PWM、航向、供电、故障码与控制周期超时。无电压采样时在转 CSV 时注明缺测，不能把零当实测值。
-3. 建议控制周期 5 ms，先写预分配的环形队列，队列满时标记丢帧，控制任务不等待存储或无线。后台批量落盘，测量最坏循环耗时和掉电损失。20 字节精简帧按 100 Hz 记录，30 分钟约 3.6 MB，完整数据更大。核对程序、地图与文件系统分区容量。只存 PSRAM 会在断电或换电池时丢失。保留 USB 导出。
-4. 训练时从完整日志抽取 20 Hz 预览，独立序号，BLE GATT Notify 单向发送。断连时继续板载记录。项目规则摘要禁止遥控、运行中人工干预及揭图后输入地图。未确认单向遥测获准，正式比赛默认关闭无线，赛后按裁判许可读取。
-
-## BLE 接口
-
-ESP32 端需先建立自定义 GATT 服务，特征 UUID 为 `72af0301-9649-447a-a40f-8ae01b381721`，Notify，无控制写入。每次通知 20 字节，格式见 packet.h。小端，IR1 在最低位，黑为 1。轮速和角速度用 0.1 RPM 和 0.1 °/s，电压 mV，PWM 有符号百分比。seq 为 16 位循环计数。state 与 flags 的数值含义需随固件版本另附码表。接收端保留数值，无法据此自动认定完赛。
-
-Mac 安装 Python 环境中的 bleak，允许终端使用蓝牙。获取系统识别的设备 UUID 后执行 `python3 receive.py DEVICE_UUID run001.csv`，Ctrl+C 停止。文件必须尚不存在。再执行 `python3 logbook.py run001.csv > run001.md`。实时流有可能漏掉短暂丢线，分析以车载原始记录为准。
-
-## 逐步移植与验收
-
-- 静态检查八路顺序、极性，编码器方向，转一圈计数，陀螺零偏。架空检查电机方向，再落地测负载轮速。用标尺实测轮距和轮程。
-- 低速直线重复五次，先测 0.10、0.15、0.20 m/s 的跟踪、滞后和停稳距离。按场地留出缓冲，使用可直接切断电机的开关。每次仅改一个参数。
-- 左右单弯、连续同向弯、S 弯、交叉口、终点分别复测，逐次检查冲线、误判、最差停车余量与丢帧。先稳定版，后 S0.2，再尝试 S0.3 的分段提速。出现失控、误判或控制超时立即停止提速。0.90 m/s 只在仿真中作为速度上限。
-- 同一路线交替跑两个版本，保持电量和地面条件接近。分别开关 BLE，比较循环抖动与丢帧。实车编码器只能推算里程，需外部标尺和独立计时验证，不能只靠编码器证明无打滑。保留失败试次。
+The packet layout is in [packet.h](packet.h). With compatible peripheral firmware and Python bleak installed, run `python3 receive.py DEVICE_UUID run001.csv` from this folder. Use a new filename for each run. Check sequence gaps before comparing wheel speeds. The receiver has no accompanying flashable ESP32 firmware here.

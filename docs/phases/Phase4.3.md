@@ -41,4 +41,4 @@ lsrb 左手法则，dfs 深度优先，frontier 最近前沿，hybrid 原混合�
 - astar 采用 A* 的 g+h 前沿排序。已知图用 Dijkstra 求从起点到各前沿的代价，未知余程用洪泛距离乐观估计。实际回溯消耗可能较大。
 - adaptive 在上述评分中加入回溯成本和未知余程惩罚，预算越紧越倾向于探索附近出口。参数为经验值。
 
-使用 node build43.cjs 从 4.2 生成离线版。运行 node tests/compare43.cjs {1..30} lab ppt rulebook level2 可在 zsh 重跑。tests/compare43.csv 内含 238 条记录。python3 tests/report43.py 生成统计表。node tests/distance43.cjs 单独核验探图后切换为距离最短的竞速。批测用 v43/plant.js 提前排除不可能与光斑相交的矩形，保留原采样点和积分。Phase 5 尚未开始。
+使用 node build43.cjs 从 4.2 生成离线版。运行 node tests/compare43.cjs {1..30} lab ppt rulebook level2 可在 zsh 重跑。tests/compare43.csv 内含 238 条记录。node tests/distance43.cjs 单独核验探图后切换为距离最短的竞速。批测用 v43/plant.js 提前排除不可能与光斑相交的矩形，保留原采样点和积分。Phase 5 尚未开始。
