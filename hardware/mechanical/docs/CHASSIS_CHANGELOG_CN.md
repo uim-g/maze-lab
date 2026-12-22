@@ -4,15 +4,15 @@
 
 # 迷宫小车底盘与整车变更总记录
 
-**当前正式模型为 V14。** 已完成两块独立打印件、彩色整车、离线查看器和数字回读。尚未切片、打印或实车试装。保留原厂弯排针的 180° 旋转方案暂称 V15，仍在讨论，未改动 V14 文件中的几何结构。
+**当前版本为 [V16](../cad/README_CN.md)**，更新了 J4 线序、驱动插座和支架模型。下文保留 V14 的历史校核记录。
 
 ## 从哪里开始看
 
-- 查设计理由、紧固件选型与审核图，见 [V14 设计稿](CHASSIS_DESIGN_V14_CN.md)。早期设计稿保留于本地归档。下表按轮次归纳关键决策，历史图仅供对照，打印尺寸以 V14 为准。
-- 查实际模型，见 [底板](../cad/01_Bottom_V14.3mf)、[顶板](../cad/02_Top_V14.3mf)、[彩色总装](../cad/03_Assembly_V14.3mf)、[离线查看器](../cad/V14_Viewer.html) 和 [V14 建模目录](../cad/)。仅前两个文件用于板件切片。
+- 查设计理由、紧固件选型与审核图，见 [V14 设计稿](CHASSIS_DESIGN_V14_CN.md)。早期设计稿保留于本地归档。下表按轮次归纳关键决策，历史图仅供对照，V16 打印件见上方链接。
+- 查实际模型，见 [底板](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/01_Bottom_V14.3mf)、[顶板](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/02_Top_V14.3mf)、[彩色总装](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/03_Assembly_V14.3mf)、[离线查看器](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/V14_Viewer.html) 和 [V14 建模目录](https://github.com/uim-g/maze-lab/tree/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/)。仅前两个文件用于板件切片。
 - 查制造依据和复现方式，见 [建模说明](../cad/README_CN.md) 和 [独立部件](../cad/parts/)。下文尺寸单位为 mm，模型值与实测值分开记录。
 
-![V14 装配渲染](../cad/Car.png)
+![V14 装配渲染](https://raw.githubusercontent.com/uim-g/maze-lab/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/Car.png)
 
 ## 1. 从初稿到批准建模
 
@@ -68,7 +68,7 @@ V14 审核后已获准正式建模。上级目录的旧 3MF 和旧脚本保留�
 
 板件外形和部分安装点继承旧版布局脚本（见仓库历史提交）。旧模型中的 72 × 54 载板、偏置安装孔、整条红外槽、30 铜柱及多处热熔固定均已更新，不应直接复用旧孔表。旧图中的线路和螺丝为示意。
 
-![左为底板，右为翻面打印的顶板](../cad/Decks.png)
+![左为底板，右为翻面打印的顶板](https://raw.githubusercontent.com/uim-g/maze-lab/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/Decks.png)
 
 ## 3. 正式建模时复核及重绘的部件
 

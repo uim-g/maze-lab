@@ -2,9 +2,9 @@
 
 # Chassis & Mechanical Assembly Changelog (V1–V14)
 
-**Current formal CAD baseline: V14** ([`hardware/mechanical/cad/`](../cad/)). Both printable PETG decks ([`01_Bottom_V14.3mf`](../cad/01_Bottom_V14.3mf), [`02_Top_V14.3mf`](../cad/02_Top_V14.3mf)), the 18-group colored assembly ([`03_Assembly_V14.3mf`](../cad/03_Assembly_V14.3mf)), and the self-contained viewer ([`V14_Viewer.html`](../cad/V14_Viewer.html)) have passed watertight and pairwise boolean collision checks.
+**[V16](../cad/README.md)** updates the J4 wiring, driver connectors and bracket. The following checks describe V14.
 
-![V14 Assembly Render](../cad/Car.png)
+![V14 Assembly Render](https://raw.githubusercontent.com/uim-g/maze-lab/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/Car.png)
 
 ## Iteration Summary
 

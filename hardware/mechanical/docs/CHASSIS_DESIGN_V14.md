@@ -2,7 +2,7 @@
 
 # Dual-Deck Chassis & Top Plate Design Spec (V14)
 
-> **Status**: V14 parametric 3MF printable decks (`01_Bottom_V14.3mf`, `02_Top_V14.3mf`) and 18-group colored assembly (`03_Assembly_V14.3mf`) are generated and boolean-verified, awaiting physical PETG slicing and trial fitment. See [V1–V14 Changelog](CHASSIS_CHANGELOG.md) and [V14 CAD README](../cad/README.md).
+> **Status**: V14 parametric 3MF printable decks (`01_Bottom_V14.3mf`, `02_Top_V14.3mf`) and 18-group colored assembly (`03_Assembly_V14.3mf`) are generated and boolean-verified, awaiting physical PETG slicing and trial fitment. See [V1–V14 Changelog](CHASSIS_CHANGELOG.md) and [V14 CAD README](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/README.md).
 >
 > All linear dimensions are in `mm`. Rectangles are written as lateral `X ×` longitudinal `Y`; `R` denotes fillet radius, `Ø` denotes diameter.
 

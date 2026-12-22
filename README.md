@@ -12,15 +12,15 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 [![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
 
-[Interactive V14 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V14_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 part files](hardware/mechanical/cad/parts/) · [V14 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
+[Interactive V16 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V16_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 part files](hardware/mechanical/cad/parts/) · [V16 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
 
-The V14 3MF assembly includes 18 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V14.3mf` and `02_Top_V14.3mf` are intended for slicing.**
+The V16 3MF assembly includes 19 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V16.3mf` and `02_Top_V16.3mf` are intended for slicing.**
 
 ### Hardware overview
 
 | Subsystem | Selected Component / Target Spec | Notes |
 | :--- | :--- | :--- |
-| **Chassis & Envelope (V14)** | Custom double-deck Black PETG (`100 × 175 × 3 mm`, `R7`, `4× M3×35 mm` nylon standoffs + `M3×6 mm` PCB standoffs) | Bare deck `100 × 175 mm`; modeled envelope with indicative cables **`155 × 179.53 × 80.52 mm`** (rule limit `230 × 230 × 100 mm`); 8-hole flared IR shroud & bottom battery swap window |
+| **Chassis & Envelope (V16)** | Custom double-deck Black PETG (`100 × 175 × 3 mm`, `R7`, `4× M3×35 mm` nylon standoffs + `M3×6 mm` PCB standoffs) | Bare deck `100 × 175 mm`; modeled envelope with indicative cables **`155 × 179.53 × 95.95 mm`** (rule limit `230 × 230 × 100 mm`); 8-hole flared IR shroud & bottom battery swap window |
 | **Controller & Carrier PCB** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on finalized **`BHB_v1.0_RevB`** 2-layer PCB (`80.0 × 76.0 mm`, 28 parts) | `25.40 mm` socketed headers, dual-layer antenna keepout, `0.96"` I²C OLED, 6 diagonal buttons & `MLT-7525` buzzer (`GPIO 42`) |
 | **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `84.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
 | **Drive & Encoders** | **2× XTARK MC310** (`7.4 V`, `450 RPM`, `1:20`, 13-line Hall) + `65 × 26 mm` rubber tires | `129 mm` wheel track; `1040 counts/rev` (`~0.20 mm/count`), XTARK `2 mm` steel U-bracket |
@@ -200,7 +200,7 @@ sh simulator/rebuild.sh
 | Path | Contents |
 |---|---|
 | [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic & high-res renders) |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V14 printable bottom/top 3MF decks, 18-group colored assembly & offline viewer |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V16 printable bottom/top 3MF decks, 19-group colored assembly & offline viewer |
 | [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 chassis design spec, V1–V14 changelog & review diagrams |
 | [hardware/reference/specs/](hardware/reference/specs/) | Component dimension drawings (`01`–`07`) |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |

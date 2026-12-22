@@ -12,15 +12,15 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 [![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
 
-[在线查看 V14](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/V14_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V14.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V14.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V14.3mf) · [16 类独立零件](hardware/mechanical/cad/parts/) · [V14 设计稿与变更记录](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md)
+[在线查看 V16](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/V16_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 类独立零件](hardware/mechanical/cad/parts/) · [V16 装配说明](hardware/mechanical/cad/README_CN.md)
 
-V14 彩色总装包含 18 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V14.3mf` 与 `02_Top_V14.3mf`。**
+V16 彩色总装包含 19 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V16.3mf` 与 `02_Top_V16.3mf`。**
 
 ### 核心硬件规格速查
 
 | 子系统 | 选型与设计参数 | 说明 |
 | :--- | :--- | :--- |
-| **底盘与包络（V14）** | 自制双层黑色 PETG 板（`100 × 175 × 3 mm`，`R7`，`4× M3×35 mm` 尼龙柱 + `M3×6 mm` 载板柱） | 裸板 `100 × 175 mm`，含示意线束包络 **`155 × 179.53 × 80.52 mm`**（规则上限 `230 × 230 × 100 mm`）；含八孔扩口遮光框与底窗快换电池仓 |
+| **底盘与包络（V16）** | 自制双层黑色 PETG 板（`100 × 175 × 3 mm`，`R7`，`4× M3×35 mm` 尼龙柱 + `M3×6 mm` 载板柱） | 裸板 `100 × 175 mm`，含示意线束包络 **`155 × 179.53 × 95.95 mm`**（规则上限 `230 × 230 × 100 mm`）；含八孔扩口遮光框与底窗快换电池仓 |
 | **主控与载板** | **YD-ESP32-S3-N16R8**（44 针双 USB-C）+ 定版 **`BHB_v1.0_RevB`** 双层 PCB（`80.0 × 76.0 mm`，28 颗器件） | `25.40 mm` 排母插接、双层天线禁铜区、集成 `0.96"` I²C OLED、6 颗对角按键与 `MLT-7525` 无源蜂鸣器（`GPIO 42`） |
 | **循迹传感** | **亚博 `YB-MUX04-2.0`** 八路数字红外（间距 `11.1 mm`，轴前 `84.95 mm`） | 8 路并行 GPIO 低延迟读取 + 板载 `KEY` 一键校准 |
 | **动力与编码** | **2× 塔克 MC310**（`7.4 V`, `450 RPM`, `1:20`, 13 线霍尔）+ `65 × 26 mm` 橡胶胎 | 轮距 `129 mm`；四倍频 `1040 counts/rev`（`~0.20 mm/count`），配 `2 mm` 钢制 U 型支架 |
@@ -200,7 +200,7 @@ sh simulator/rebuild.sh
 | 路径 | 内容 |
 |---|---|
 | [hardware/electronics/pcb/](hardware/electronics/pcb/README_CN.md) | 定版 `BHB_v1.0_RevB` 主控载板（`.epro2`、Gerber、原理图与高清渲染） |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/README_CN.md) | V14 底板/顶板可打印 3MF、18 组彩色总装与离线查看器 |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/README_CN.md) | V16 底板/顶板可打印 3MF、19 组彩色总装与离线查看器 |
 | [hardware/mechanical/docs/](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) | V14 底盘设计稿、V1–V14 变更记录与结构审核图 |
 | [hardware/reference/specs/](hardware/reference/specs/) | 外设机械尺寸规格图（`01`–`07`） |
 | [simulator/](simulator/) | 仿真源码、构建脚本和[离线成品](simulator/MazeLab-Apple-Dark.html) |
