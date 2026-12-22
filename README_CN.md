@@ -1,4 +1,4 @@
-**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · **[查看 3D 装配](https://uim-g.github.io/maze-lab/cad/)** · [English README](./README.md)
+**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · **[下载 V16 查看器](hardware/mechanical/cad/V16_Viewer.html)** · [English README](./README.md)
 
 # Maze Lab
 
@@ -10,9 +10,11 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 ## 底盘与三维装配
 
-[![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
+[![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V16_Viewer.html)
 
-[在线查看 V16](https://uim-g.github.io/maze-lab/cad/) · [离线 HTML](hardware/mechanical/cad/V16_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 类独立零件](hardware/mechanical/cad/parts/) · [V16 装配说明](hardware/mechanical/cad/README_CN.md)
+下载 HTML 文件后用浏览器打开，即可离线查看 V16 和 J4 线束。
+
+[离线 HTML](hardware/mechanical/cad/V16_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 类独立零件](hardware/mechanical/cad/parts/) · [V16 装配说明](hardware/mechanical/cad/README_CN.md)
 
 V16 彩色总装包含 19 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V16.3mf` 与 `02_Top_V16.3mf`。**
 

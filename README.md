@@ -1,4 +1,4 @@
-**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · **[Explore 3D assembly](https://uim-g.github.io/maze-lab/cad/)** · [中文版 README](./README_CN.md)
+**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · **[Download V16 viewer](hardware/mechanical/cad/V16_Viewer.html)** · [中文版 README](./README_CN.md)
 
 # Maze Lab
 
@@ -10,9 +10,11 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 ## Chassis and 3D assembly
 
-[![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](https://uim-g.github.io/maze-lab/cad/)
+[![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V16_Viewer.html)
 
-[Interactive V16 viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline HTML](hardware/mechanical/cad/V16_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 part files](hardware/mechanical/cad/parts/) · [V16 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
+Download the HTML file and open it in a browser to inspect V16 and the J4 harness offline.
+
+[Offline HTML](hardware/mechanical/cad/V16_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 part files](hardware/mechanical/cad/parts/) · [V16 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
 
 The V16 3MF assembly includes 19 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V16.3mf` and `02_Top_V16.3mf` are intended for slicing.**
 

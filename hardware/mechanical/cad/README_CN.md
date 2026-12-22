@@ -2,6 +2,8 @@
 
 # V16 整车与驱动排线
 
+下载 HTML 文件后用浏览器打开，即可离线查看 V16 和 J4 线束。
+
 [离线查看器](V16_Viewer.html) 可切换 J4 驱动线束和红外走线，支持单独显示零件及分解视图。打印只用 [底板](01_Bottom_V16.3mf) 和 [顶板](02_Top_V16.3mf)。[整车](03_Assembly_V16.3mf) 与 [分件](parts/) 用于装配审核。
 
 ![整车](Car.png)
@@ -21,4 +23,4 @@
 
 厂家未标注的偏移量依据图片估算。OLED、轮毂转接件、线材弯曲与余量均为示意。未验证实物插拔、动态变形、加工公差和电气性能。
 
-[在线查看 V16](https://uim-g.github.io/maze-lab/cad/) · [V14 历史版](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/README_CN.md)
+[V14 历史版](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/README_CN.md)

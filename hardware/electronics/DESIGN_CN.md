@@ -2,7 +2,7 @@
 
 # 机械与电子设计
 
-[物料清单](../BOM_CN.md) · [交互式装配](https://uim-g.github.io/maze-lab/cad/) · [系统架构](../../docs/ARCHITECTURE_CN.md)
+[物料清单](../BOM_CN.md) · [交互式装配](../mechanical/cad/V16_Viewer.html) · [系统架构](../../docs/ARCHITECTURE_CN.md)
 
 ![双层差速底盘，图中线缆为示意](../../docs/images/Chassis_CAD.png)
 

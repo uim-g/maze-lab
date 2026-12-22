@@ -2,7 +2,7 @@
 
 # Mechanical and electrical design
 
-[Parts list](../BOM.md) · [Interactive assembly](https://uim-g.github.io/maze-lab/cad/) · [System architecture](../../docs/ARCHITECTURE.md)
+[Parts list](../BOM.md) · [Interactive assembly](../mechanical/cad/V16_Viewer.html) · [System architecture](../../docs/ARCHITECTURE.md)
 
 ![Two-deck differential drive with illustrative cables](../../docs/images/Chassis_CAD.png)
 
