@@ -2,7 +2,7 @@
 
 # 机械与电子设计
 
-[物料清单](../BOM_CN.md) · [交互式装配](../mechanical/cad/V16_Viewer.html) · [系统架构](../../docs/ARCHITECTURE_CN.md)
+[物料清单](../BOM_CN.md) · [交互式装配](../mechanical/cad/V17_Viewer.html) · [系统架构](../../docs/ARCHITECTURE_CN.md)
 
 ![双层差速底盘，图中线缆为示意](../../docs/images/Chassis_CAD.png)
 
@@ -10,7 +10,7 @@
 
 两只独立驱动轮和一只从动轮构成三点支撑。下层定位驱动组件和前置探头，电池悬挂在上层板下方，上层承载驱动板与主控载板。查看器中先隐藏顶层查看探头与电池，再切换侧视检查净空。
 
-V16 网格回读与布尔核验记录裸板尺寸为 **100 × 175 × 3 mm**，含示意线束的整车包络为 **155 × 179.53 × 95.95 mm**（满足 `230 × 230 × 100 mm` 赛规上限）。两块板均为单实体水密网格且布尔干涉检查仅检出预期的热熔嵌件预压入重叠。完整坐标孔表、八孔扩口遮光框及底窗换电结构见 [V14 设计稿](../mechanical/docs/CHASSIS_DESIGN_V14_CN.md) 与 [V1–V14 变更总记录](../mechanical/docs/CHASSIS_CHANGELOG_CN.md)。
+V17 网格回读与布尔核验记录裸板尺寸为 **100 × 175 × 3 mm**，含示意线束的整车包络为 **155 × 184.68 × 94.08 mm**（满足 `230 × 230 × 100 mm` 赛规上限）。两块板均为单实体水密网格且布尔干涉检查仅检出预期的热熔嵌件预压入重叠。完整坐标孔表、八孔扩口遮光框及底窗换电结构见 [V17 设计记录](../mechanical/cad/DESIGN_V17_CN.md) 与 [V1–V17 变更总记录](../mechanical/docs/CHASSIS_CHANGELOG_CN.md)。
 
 ## 逻辑接口
 
@@ -31,6 +31,6 @@ V16 网格回读与布尔核验记录裸板尺寸为 **100 × 175 × 3 mm**，�
 
 ## 装配复核
 
-1. 对照 [V14 坐标与孔位总表](../mechanical/docs/CHASSIS_DESIGN_V14_CN.md)及 [V16 CAD 模型](../mechanical/cad/README_CN.md)核对实物板框和排针间距，检查 USB 与接插件拆装空间。
+1. 对照 [V17 安装坐标](../mechanical/cad/DESIGN_V17_CN.md)及 [V17 CAD 模型](../mechanical/cad/README_CN.md)核对实物板框和排针间距，检查 USB 与接插件拆装空间。
 2. 装入电池后测量探头高度，检查左右净空及从动轮对底板俯仰的影响。
 3. 记录两轮负载滚动周长和轮胎接地中心距。155 mm 是整车外宽，不能用作轮距。

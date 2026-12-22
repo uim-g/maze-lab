@@ -4,11 +4,13 @@
 
 # 迷宫小车底盘与整车变更总记录
 
-**当前版本为 [V16](../cad/README_CN.md)**，更新了 J4 线序、驱动插座和支架模型。下文保留 V14 的历史校核记录。
+**[V17 正式版](../cad/README_CN.md)** · [完整设计与变更记录](../cad/DESIGN_V17_CN.md)
+
+V15 调转红外模块并保留原厂弯排针。V16 修正 J4 线序、插座与支架。V17 采用双层 X 形骨架、两纵一横加强筋、8 mm 凸台、贴装电池盒及柔性排线。以下为 V14 及更早版本的历史记录。
 
 ## 从哪里开始看
 
-- 查设计理由、紧固件选型与审核图，见 [V14 设计稿](CHASSIS_DESIGN_V14_CN.md)。早期设计稿保留于本地归档。下表按轮次归纳关键决策，历史图仅供对照，V16 打印件见上方链接。
+- 查设计理由、紧固件选型与审核图，见 [V14 设计稿](CHASSIS_DESIGN_V14_CN.md)。早期设计稿保留于本地归档。下表按轮次归纳关键决策，历史图仅供对照，V17 打印件见上方链接。
 - 查实际模型，见 [底板](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/01_Bottom_V14.3mf)、[顶板](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/02_Top_V14.3mf)、[彩色总装](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/03_Assembly_V14.3mf)、[离线查看器](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/V14_Viewer.html) 和 [V14 建模目录](https://github.com/uim-g/maze-lab/tree/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/)。仅前两个文件用于板件切片。
 - 查制造依据和复现方式，见 [建模说明](../cad/README_CN.md) 和 [独立部件](../cad/parts/)。下文尺寸单位为 mm，模型值与实测值分开记录。
 

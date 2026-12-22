@@ -1,8 +1,10 @@
 [中文完整版](CHASSIS_CHANGELOG_CN.md) · [V14 Design Spec](CHASSIS_DESIGN_V14.md) · [Project home](../../../README.md)
 
-# Chassis & Mechanical Assembly Changelog (V1–V14)
+# Chassis & Mechanical Assembly Changelog (V1–V17)
 
-**[V16](../cad/README.md)** updates the J4 wiring, driver connectors and bracket. The following checks describe V14.
+**[V17 release](../cad/README.md)** · [Full engineering notes](../cad/DESIGN_V17.md)
+
+V15 rotated the IR module to keep its right-angle header. V16 corrected J4 routing, sockets and bracket geometry. V17 adds two X cutouts, two rails and one cross rib, 8 mm bosses, a flush battery tray and flexible ribbons. The records below cover V14 and earlier revisions.
 
 ![V14 Assembly Render](https://raw.githubusercontent.com/uim-g/maze-lab/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/Car.png)
 

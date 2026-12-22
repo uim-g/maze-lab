@@ -1,4 +1,4 @@
-**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · **[下载 V16 查看器](hardware/mechanical/cad/V16_Viewer.html)** · [English README](./README.md)
+**[在线体验 Maze Lab](https://uim-g.github.io/maze-lab/)** · **[下载 V17 查看器](hardware/mechanical/cad/V17_Viewer.html)** · [English README](./README.md)
 
 # Maze Lab
 
@@ -10,21 +10,21 @@ IEEE Maze Competition Season 4 · Bugs Help Bugs
 
 ## 底盘与三维装配
 
-[![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V16_Viewer.html)
+[![双层差速底盘后视图，可见驱动轮、驱动板与控制器](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V17_Viewer.html)
 
-下载 HTML 文件后用浏览器打开，即可离线查看 V16 和 J4 线束。
+下载 HTML 文件后用浏览器打开，即可离线查看 V17 和 J4 线束。
 
-[离线 HTML](hardware/mechanical/cad/V16_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 类独立零件](hardware/mechanical/cad/parts/) · [V16 装配说明](hardware/mechanical/cad/README_CN.md)
+[离线 HTML](hardware/mechanical/cad/V17_Viewer.html) · [底板 3MF](hardware/mechanical/cad/01_Bottom_V17.3mf) · [顶板 3MF](hardware/mechanical/cad/02_Top_V17.3mf) · [彩色总装 3MF](hardware/mechanical/cad/03_Assembly_V17.3mf) · [17 类独立零件](hardware/mechanical/cad/parts/) · [V17 装配说明](hardware/mechanical/cad/README_CN.md)
 
-V16 彩色总装包含 19 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V16.3mf` 与 `02_Top_V16.3mf`。**
+V17 彩色总装包含 19 组零件（可打印双层 PETG 板、定版 `BHB_v1.0_RevB` 主控载板、OLED、带魔术贴防脱带的电池仓及示意线束）。打开查看器可拖动旋转、滚轮缩放、拉动爆炸图并独立显隐各部件。**切片打印仅使用 `01_Bottom_V17.3mf` 与 `02_Top_V17.3mf`。**
 
 ### 核心硬件规格速查
 
 | 子系统 | 选型与设计参数 | 说明 |
 | :--- | :--- | :--- |
-| **底盘与包络（V16）** | 自制双层黑色 PETG 板（`100 × 175 × 3 mm`，`R7`，`4× M3×35 mm` 尼龙柱 + `M3×6 mm` 载板柱） | 裸板 `100 × 175 mm`，含示意线束包络 **`155 × 179.53 × 95.95 mm`**（规则上限 `230 × 230 × 100 mm`）；含八孔扩口遮光框与底窗快换电池仓 |
+| **底盘与包络（V17）** | 自制双层黑色 PETG 板（`100 × 175 × 3 mm`，`R7`，`4× M3×35 mm` 尼龙柱 + 8 个 `8 mm` 一体凸台） | 裸板 `100 × 175 mm`，含示意线束包络 **`155 × 184.68 × 94.08 mm`**（规则上限 `230 × 230 × 100 mm`）；含八孔扩口遮光框与底窗快换电池仓 |
 | **主控与载板** | **YD-ESP32-S3-N16R8**（44 针双 USB-C）+ 定版 **`BHB_v1.0_RevB`** 双层 PCB（`80.0 × 76.0 mm`，28 颗器件） | `25.40 mm` 排母插接、双层天线禁铜区、集成 `0.96"` I²C OLED、6 颗对角按键与 `MLT-7525` 无源蜂鸣器（`GPIO 42`） |
-| **循迹传感** | **亚博 `YB-MUX04-2.0`** 八路数字红外（间距 `11.1 mm`，轴前 `84.95 mm`） | 8 路并行 GPIO 低延迟读取 + 板载 `KEY` 一键校准 |
+| **循迹传感** | **亚博 `YB-MUX04-2.0`** 八路数字红外（间距 `11.1 mm`，轴前 `79.95 mm`） | 8 路并行 GPIO 低延迟读取 + 板载 `KEY` 一键校准 |
 | **动力与编码** | **2× 塔克 MC310**（`7.4 V`, `450 RPM`, `1:20`, 13 线霍尔）+ `65 × 26 mm` 橡胶胎 | 轮距 `129 mm`；四倍频 `1040 counts/rev`（`~0.20 mm/count`），配 `2 mm` 钢制 U 型支架 |
 | **驱动与稳压** | **塔克 AT8236（`TK-MD320A V2.0`）** 双路驱动模块 | 集成 `5V/5A` + `3.3V` 稳压、原生 `3.3V` 编码器口、总开关与 `VIN` 电压检测 |
 | **姿态与供电** | **GY-521 MPU6050**（I²C `0x68`）+ **2S EVE 18650**（`3500 mAh 3C` 底部快换） | 前置 **Zave `CY-12A`** 牛眼轮三点支承；所有物理参数均待实车装调标定 |
@@ -49,7 +49,8 @@ V16 彩色总装包含 19 组零件（可打印双层 PETG 板、定版 `BHB_v1.
 |---|---|
 | [物料清单](hardware/BOM_CN.md) | 单车用量、零件选型与替换核查 |
 | [硬件设计](hardware/electronics/DESIGN_CN.md) | 双层布局、信号方向、供电域和装配净空 |
-| [V14 底盘设计与变更记录](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) | V14 完整坐标与孔位总表、红外遮光框、电池仓与 [V1–V14 变更总记录](hardware/mechanical/docs/CHASSIS_CHANGELOG_CN.md) |
+| [V17 设计记录](hardware/mechanical/cad/DESIGN_V17_CN.md) | 当前安装尺寸、打印方向、间隙与线束检查。 |
+| [V14 底盘设计与变更记录](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) | V14 完整坐标与孔位总表、红外遮光框、电池仓与 [V1–V17 变更总记录](hardware/mechanical/docs/CHASSIS_CHANGELOG_CN.md) |
 | [元器件尺寸规格图](hardware/reference/specs/) | 建模依据的 7 份厂家机械尺寸参考图（`01`–`07`） |
 | [系统架构](docs/ARCHITECTURE_CN.md) | 采样与控制时序、数据流和标定测量 |
 | [开发记录](docs/development/README_CN.md) | 配对试验、失败案例与 CAD 复核方法 |
@@ -202,8 +203,8 @@ sh simulator/rebuild.sh
 | 路径 | 内容 |
 |---|---|
 | [hardware/electronics/pcb/](hardware/electronics/pcb/README_CN.md) | 定版 `BHB_v1.0_RevB` 主控载板（`.epro2`、Gerber、原理图与高清渲染） |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/README_CN.md) | V16 底板/顶板可打印 3MF、19 组彩色总装与离线查看器 |
-| [hardware/mechanical/docs/](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) | V14 底盘设计稿、V1–V14 变更记录与结构审核图 |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/README_CN.md) | V17 底板/顶板可打印 3MF、19 组彩色总装与离线查看器 |
+| [hardware/mechanical/docs/](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) | V14 底盘设计稿、V1–V17 变更记录与结构审核图 |
 | [hardware/reference/specs/](hardware/reference/specs/) | 外设机械尺寸规格图（`01`–`07`） |
 | [simulator/](simulator/) | 仿真源码、构建脚本和[离线成品](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | 浏览器使用的 C++ 与 WASM 控制器 |
@@ -220,4 +221,4 @@ Phase 从开环台架发展到离线竞速，Sprint 逐步优化速度、稳定�
 
 [Phase 1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab/releases/tag/v0.9.0-phase9) · [S0.1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-s0.1) · [S0.2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-s0.2) · [S0.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-s0.3) · [S0.3.1](https://github.com/uim-g/maze-lab/releases/tag/v0.3.1-s0.3.1) · [S0.3.2](https://github.com/uim-g/maze-lab/releases/tag/v0.3.2-s0.3.2) · [S0.3.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.3-s0.3.3) · [S0.3.4](https://github.com/uim-g/maze-lab/releases/tag/v0.3.4-s0.3.4) · [S0.3.5](https://github.com/uim-g/maze-lab/releases/tag/v0.3.5-s0.3.5) · [S0.3.6](https://github.com/uim-g/maze-lab/releases/tag/v0.3.6-s0.3.6) · [S0.3.7](https://github.com/uim-g/maze-lab/releases/tag/v0.3.7-s0.3.7) · [S0.3.8](https://github.com/uim-g/maze-lab/releases/tag/v0.3.8-s0.3.8) · [S0.3.9](https://github.com/uim-g/maze-lab/releases/tag/v0.3.9-s0.3.9) · [S0.4.0](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-s0.4.0) · [S0.4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-s0.4.1) · [S1.0](https://github.com/uim-g/maze-lab/releases/tag/v1.0.0-s1.0) · [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) · [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) · [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance)
 
-**硬件里程碑：** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B（最终打样版）](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** · **[Chassis V14（底盘定版）](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)**
+**硬件里程碑：** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B（最终打样版）](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** · **[Chassis V14（底盘定版）](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)** · **[Chassis V17](https://github.com/uim-g/maze-lab/tree/cad-v17/hardware/mechanical/cad)**

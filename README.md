@@ -1,4 +1,4 @@
-**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · **[Download V16 viewer](hardware/mechanical/cad/V16_Viewer.html)** · [中文版 README](./README_CN.md)
+**[Run Maze Lab online](https://uim-g.github.io/maze-lab/)** · **[Download V17 viewer](hardware/mechanical/cad/V17_Viewer.html)** · [中文版 README](./README_CN.md)
 
 # Maze Lab
 
@@ -10,21 +10,21 @@ A line-maze robotics project. Start with the [simulator](simulator/) or check [r
 
 ## Chassis and 3D assembly
 
-[![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V16_Viewer.html)
+[![Rear view of the two-deck chassis with drive wheels, driver and controller](docs/images/Chassis_CAD.png)](hardware/mechanical/cad/V17_Viewer.html)
 
-Download the HTML file and open it in a browser to inspect V16 and the J4 harness offline.
+Download the HTML file and open it in a browser to inspect V17 and the J4 harness offline.
 
-[Offline HTML](hardware/mechanical/cad/V16_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V16.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V16.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V16.3mf) · [17 part files](hardware/mechanical/cad/parts/) · [V16 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
+[Offline HTML](hardware/mechanical/cad/V17_Viewer.html) · [Bottom deck 3MF](hardware/mechanical/cad/01_Bottom_V17.3mf) · [Top deck 3MF](hardware/mechanical/cad/02_Top_V17.3mf) · [Assembly 3MF](hardware/mechanical/cad/03_Assembly_V17.3mf) · [17 part files](hardware/mechanical/cad/parts/) · [V17 CAD guide](hardware/mechanical/cad/README.md) · [V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md)
 
-The V16 3MF assembly includes 19 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V16.3mf` and `02_Top_V16.3mf` are intended for slicing.**
+The V17 3MF assembly includes 19 colored groups (printable PETG decks, finalized `BHB_v1.0_RevB` carrier PCB, OLED, battery tray with retention strap, and indicative cable routes). Open the viewer, drag to orbit, scroll to zoom, and use the explosion slider or visibility toggles to inspect clearances. **Only `01_Bottom_V17.3mf` and `02_Top_V17.3mf` are intended for slicing.**
 
 ### Hardware overview
 
 | Subsystem | Selected Component / Target Spec | Notes |
 | :--- | :--- | :--- |
-| **Chassis & Envelope (V16)** | Custom double-deck Black PETG (`100 × 175 × 3 mm`, `R7`, `4× M3×35 mm` nylon standoffs + `M3×6 mm` PCB standoffs) | Bare deck `100 × 175 mm`; modeled envelope with indicative cables **`155 × 179.53 × 95.95 mm`** (rule limit `230 × 230 × 100 mm`); 8-hole flared IR shroud & bottom battery swap window |
+| **Chassis & Envelope (V17)** | Custom double-deck Black PETG (`100 × 175 × 3 mm`, `R7`, `4× M3×35 mm` nylon standoffs + eight integral `8 mm` bosses) | Bare deck `100 × 175 mm`; modeled envelope with indicative cables **`155 × 184.68 × 94.08 mm`** (rule limit `230 × 230 × 100 mm`); 8-hole flared IR shroud & bottom battery swap window |
 | **Controller & Carrier PCB** | **YD-ESP32-S3-N16R8** (44-pin Dual USB-C) on finalized **`BHB_v1.0_RevB`** 2-layer PCB (`80.0 × 76.0 mm`, 28 parts) | `25.40 mm` socketed headers, dual-layer antenna keepout, `0.96"` I²C OLED, 6 diagonal buttons & `MLT-7525` buzzer (`GPIO 42`) |
-| **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `84.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
+| **Line Sensor** | **Yahboom `YB-MUX04-2.0`** 8-ch digital IR array (`11.1 mm` pitch, `79.95 mm` ahead of axle) | 8-ch parallel digital GPIO + onboard one-button `KEY` calibration |
 | **Drive & Encoders** | **2× XTARK MC310** (`7.4 V`, `450 RPM`, `1:20`, 13-line Hall) + `65 × 26 mm` rubber tires | `129 mm` wheel track; `1040 counts/rev` (`~0.20 mm/count`), XTARK `2 mm` steel U-bracket |
 | **Motor Driver** | **XTARK AT8236 (`TK-MD320A V2.0`)** dual-channel driver | Onboard `5V/5A` + `3.3V` regulators, native `3.3V` encoder ports, master switch & `VIN` sense |
 | **IMU & Power** | **GY-521 MPU6050** (I²C `0x68`) + **2S EVE 18650** (`3500 mAh 3C`, underslung quick-swap) | Front **Zave `CY-12A`** ball caster for three-point contact; all physical specs await bench calibration |
@@ -49,7 +49,8 @@ For offline use, open the HTML link above, choose **Download raw file** on GitHu
 |---|---|
 | [Bill of materials](hardware/BOM.md) | Quantities for one robot, part variants and substitution checks |
 | [Hardware design](hardware/electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
-| [Chassis V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V14 changelog](hardware/mechanical/docs/CHASSIS_CHANGELOG.md) |
+| [V17 engineering notes](hardware/mechanical/cad/DESIGN_V17.md) | Current mounting dimensions, print orientation, clearances and harness checks. |
+| [Chassis V14 design & changelog](hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V17 changelog](hardware/mechanical/docs/CHASSIS_CHANGELOG.md) |
 | [Reference dimension drawings](hardware/reference/specs/) | Manufacturer mechanical dimension specs (`01`–`07`) used for CAD modeling |
 | [System architecture](docs/ARCHITECTURE.md) | Sensor and control timing, data flow and calibration measurements |
 | [Engineering record](docs/development/README.md) | Paired tests, failure cases and reproducible CAD comparisons |
@@ -202,8 +203,8 @@ sh simulator/rebuild.sh
 | Path | Contents |
 |---|---|
 | [hardware/electronics/pcb/](hardware/electronics/pcb/) | Finalized `BHB_v1.0_RevB` carrier PCB (`.epro2`, Gerber ZIP, schematic & high-res renders) |
-| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V16 printable bottom/top 3MF decks, 19-group colored assembly & offline viewer |
-| [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 chassis design spec, V1–V14 changelog & review diagrams |
+| [hardware/mechanical/cad/](hardware/mechanical/cad/) | V17 printable bottom/top 3MF decks, 19-group colored assembly & offline viewer |
+| [hardware/mechanical/docs/](hardware/mechanical/docs/) | V14 chassis design spec, V1–V17 changelog & review diagrams |
 | [hardware/reference/specs/](hardware/reference/specs/) | Component dimension drawings (`01`–`07`) |
 | [simulator/](simulator/) | Simulation source, build scripts and [offline app](simulator/MazeLab-Apple-Dark.html) |
 | [simulator/firmware/](simulator/firmware/) | C++ and WASM controller for the browser |
@@ -220,4 +221,4 @@ Phases cover the bench through offline racing. Sprints cover speed, robustness, 
 
 [Phase 1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-phase1) · [Phase 2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-phase2) · [Phase 3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-phase3) · [Phase 4](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-phase4) · [Phase 4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-phase4.1) · [Phase 4.2](https://github.com/uim-g/maze-lab/releases/tag/v0.4.2-phase4.2) · [Phase 4.3](https://github.com/uim-g/maze-lab/releases/tag/v0.4.3-phase4.3) · [Phase 5](https://github.com/uim-g/maze-lab/releases/tag/v0.5.0-phase5) · [Phase 6](https://github.com/uim-g/maze-lab/releases/tag/v0.6.0-phase6) · [Phase 6.1](https://github.com/uim-g/maze-lab/releases/tag/v0.6.1-phase6.1) · [Phase 7](https://github.com/uim-g/maze-lab/releases/tag/v0.7.0-phase7) · [Phase 8](https://github.com/uim-g/maze-lab/releases/tag/v0.8.0-phase8) · [Phase 9](https://github.com/uim-g/maze-lab/releases/tag/v0.9.0-phase9) · [S0.1](https://github.com/uim-g/maze-lab/releases/tag/v0.1.0-s0.1) · [S0.2](https://github.com/uim-g/maze-lab/releases/tag/v0.2.0-s0.2) · [S0.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.0-s0.3) · [S0.3.1](https://github.com/uim-g/maze-lab/releases/tag/v0.3.1-s0.3.1) · [S0.3.2](https://github.com/uim-g/maze-lab/releases/tag/v0.3.2-s0.3.2) · [S0.3.3](https://github.com/uim-g/maze-lab/releases/tag/v0.3.3-s0.3.3) · [S0.3.4](https://github.com/uim-g/maze-lab/releases/tag/v0.3.4-s0.3.4) · [S0.3.5](https://github.com/uim-g/maze-lab/releases/tag/v0.3.5-s0.3.5) · [S0.3.6](https://github.com/uim-g/maze-lab/releases/tag/v0.3.6-s0.3.6) · [S0.3.7](https://github.com/uim-g/maze-lab/releases/tag/v0.3.7-s0.3.7) · [S0.3.8](https://github.com/uim-g/maze-lab/releases/tag/v0.3.8-s0.3.8) · [S0.3.9](https://github.com/uim-g/maze-lab/releases/tag/v0.3.9-s0.3.9) · [S0.4.0](https://github.com/uim-g/maze-lab/releases/tag/v0.4.0-s0.4.0) · [S0.4.1](https://github.com/uim-g/maze-lab/releases/tag/v0.4.1-s0.4.1) · [S1.0](https://github.com/uim-g/maze-lab/releases/tag/v1.0.0-s1.0) · [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) · [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) · [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance)
 
-**Hardware milestones:** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** · **[Chassis V14](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)**
+**Hardware milestones:** [PCB S01](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.1-s01) · [PCB S02](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.2-s02) · [PCB L06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.5-l06) · [PCB R06](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.6-r06) · [PCB R09](https://github.com/uim-g/maze-lab/releases/tag/pcb-v0.9-r09) · **[PCB v1.0 Rev B](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)** · **[Chassis V14](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)** · **[Chassis V17](https://github.com/uim-g/maze-lab/tree/cad-v17/hardware/mechanical/cad)**

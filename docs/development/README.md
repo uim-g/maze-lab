@@ -36,4 +36,4 @@ The [S1.1 start suite](../../simulator/sprint/S1.1/starts.csv) contains eight st
 
 ## 6. Check the model version
 
-The [simulator mesh metadata](../../simulator/render/parts.json) describes an earlier assembly with 15 groups and 324,580 triangles. For print dimensions use the [V16 CAD guide](../../hardware/mechanical/cad/README.md). V16 has 19 groups and 502,044 triangles including illustrative wiring. Wheel slip, physical clearance and sensor latency still need measurement.
+The [simulator mesh metadata](../../simulator/render/parts.json) describes an earlier assembly with 15 groups and 324,580 triangles. For print dimensions use the [V17 CAD guide](../../hardware/mechanical/cad/README.md). V17 has 19 groups and 841,446 triangles including illustrative wiring. Wheel slip, physical clearance and sensor latency still need measurement.
