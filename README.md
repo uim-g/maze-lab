@@ -1,14 +1,14 @@
 # Maze Lab
 
-[简体中文](README_CN.md) · [Simulator](simulator/MazeSimulator-V17.html) · [CAD viewer](hardware/mechanical/cad/V17_Viewer.html)
+[简体中文](README_CN.md) · **[Run the simulator](https://uim-g.github.io/maze-lab/)** · **[Open the 3D CAD viewer](https://uim-g.github.io/maze-lab/cad/)**
 
 We’re Bugs Help Bugs. We built Maze Lab to test how our robot follows a line, recognises a junction and chooses a route through a maze.
 
-[![V17 chassis with its motor driver, carrier board and ribbon cables](docs/images/V17.png)](hardware/mechanical/cad/V17_Viewer.html)
+[![V17 chassis with its motor driver, carrier board and ribbon cables](docs/images/V17.png)](https://uim-g.github.io/maze-lab/cad/)
 
 ## Try a run
 
-Open the [simulator file](simulator/MazeSimulator-V17.html) on GitHub, choose **Download raw file** and open the saved HTML in Chrome. Both the simulator and the CAD viewer work offline.
+Open the [simulator](https://uim-g.github.io/maze-lab/) in your browser. No download is needed.
 
 1. Select **Loop course** and press **Run**. Watch the map grow as the robot finds new exits.
 2. When it reaches the goal, select **Race saved route**. Watch how it crosses a junction on the way back through the maze.
@@ -16,7 +16,7 @@ Open the [simulator file](simulator/MazeSimulator-V17.html) on GitHub, choose **
 
 ## Why the sensor position matters
 
-The V17 sensor row sits 79.95 mm ahead of the axle. When the sensor reaches the edge of a 20 mm crossing, the wheels still need to travel about 90 mm before they can turn at its centre. Open the [CAD viewer](hardware/mechanical/cad/V17_Viewer.html) and choose **Inspect** to see how the sensor cable passes the front caster.
+The V17 sensor row sits 79.95 mm ahead of the axle. When the sensor reaches the edge of a 20 mm crossing, the wheels still need to travel about 90 mm before they can turn at its centre. Open the [CAD viewer](https://uim-g.github.io/maze-lab/cad/) and choose **Inspect** to see how the sensor cable passes the front caster.
 
 | Project files | Where to start |
 |---|---|
