@@ -6,6 +6,11 @@
 
 [![V17 双层底盘、电机驱动板、主控载板和排线](docs/images/V17.png)](https://uim-g.github.io/maze-lab/cad/)
 
+| 工具 | 在线使用 | 下载 |
+|---|---|---|
+| 迷宫模拟器 | [打开模拟器](https://uim-g.github.io/maze-lab/) | [下载 V17](https://github.com/uim-g/maze-lab/releases/tag/sim-v17.0) |
+| 3D CAD 查看器 | [打开查看器](https://uim-g.github.io/maze-lab/cad/) | [下载 STL、3MF 和查看器](https://github.com/uim-g/maze-lab/releases/tag/cad-v17.1) |
+
 ## 先跑一圈
 
 直接打开[模拟器](https://uim-g.github.io/maze-lab/)，点击右上角「中文」即可切换语言。

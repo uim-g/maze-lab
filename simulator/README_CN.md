@@ -2,7 +2,7 @@
 
 # Maze Lab 模拟器
 
-直接打开[在线模拟器](https://uim-g.github.io/maze-lab/)，或下载 [MazeSimulator-V17.html](MazeSimulator-V17.html) 用 Chrome 离线打开。点击右上角「中文」，选择「闭环训练场」并运行。小车找到终点后，点击「按已知地图竞速」，观察第二次经过同一路口时的变化。
+直接打开[在线模拟器](https://uim-g.github.io/maze-lab/)，或从 [V17 模拟器发布页](https://github.com/uim-g/maze-lab/releases/tag/sim-v17.0)下载 `MazeSimulator-V17.html` 用 Chrome 离线打开。点击右上角「中文」，选择「闭环训练场」并运行。小车找到终点后，点击「按已知地图竞速」，观察第二次经过同一路口时的变化。
 
 按 5 看传感器，按 7 看整车，按 8 看爆炸图。刷新后会保留语言偏好，但会清空地图。需要复盘时请先导出记录。
 

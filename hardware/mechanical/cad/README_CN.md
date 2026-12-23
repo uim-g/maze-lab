@@ -2,7 +2,7 @@
 
 # V17 迷宫小车正式版
 
-**V17 为当前机械模型版本。** 打印装配、结构强度和实车性能仍需验证。可在[在线三维查看器](https://uim-g.github.io/maze-lab/cad/)预览，或下载[离线 HTML 查看器](V17_Viewer.html)在本地打开。
+**V17 为当前机械模型版本。** 打印装配、结构强度和实车性能仍需验证。可在[在线三维查看器](https://uim-g.github.io/maze-lab/cad/)预览，或前往 [V17 底盘发布页](https://github.com/uim-g/maze-lab/releases/tag/cad-v17.1)下载 STL、3MF 打印文件与离线查看器。
 
 ![V17 整车及柔性排线](Car.png)
 

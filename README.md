@@ -6,6 +6,11 @@ We’re Bugs Help Bugs. We built Maze Lab to test how our robot follows a line, 
 
 [![V17 chassis with its motor driver, carrier board and ribbon cables](docs/images/V17.png)](https://uim-g.github.io/maze-lab/cad/)
 
+| Tool | Open online | Download |
+|---|---|---|
+| Maze Simulator | [Open simulator](https://uim-g.github.io/maze-lab/) | [V17 release](https://github.com/uim-g/maze-lab/releases/tag/sim-v17.0) |
+| 3D CAD Viewer | [Open viewer](https://uim-g.github.io/maze-lab/cad/) | [STL, 3MF and viewer](https://github.com/uim-g/maze-lab/releases/tag/cad-v17.1) |
+
 ## Try a run
 
 Open the [simulator](https://uim-g.github.io/maze-lab/) in your browser. No download is needed.

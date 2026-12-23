@@ -2,7 +2,7 @@
 
 # V17 robot assembly
 
-**V17 is the released CAD revision.** Physical fit, printed strength and driving performance still need testing. Open the [online 3D viewer](https://uim-g.github.io/maze-lab/cad/), or download the [offline HTML viewer](V17_Viewer.html) to open locally without a server.
+**V17 is the released CAD revision.** Physical fit, printed strength and driving performance still need testing. Open the [online 3D viewer](https://uim-g.github.io/maze-lab/cad/), or download the STL, 3MF and offline viewer files from the [V17 CAD release](https://github.com/uim-g/maze-lab/releases/tag/cad-v17.1).
 
 ![V17 assembly with ribbon cables](Car.png)
 
