@@ -506,10 +506,9 @@ class Pilot{
    if(this.white&&count&&travel<.04){this.enter('循迹');this.clear()}
    else if(this.black&&this.fullAt!==null&&dist-this.fullAt>=.06){
     this.center=this.fullAt+.07995
-    const cells=Math.round((this.center-this.anchor)/.2)
-    this.goal=move(this.k,this.dir,cells)!=='0,0'
+    const cells=Math.round((this.center-this.anchor)/.2),n=Math.max(1,cells)
+    this.goal=move(this.k,this.dir,n)!=='0,0'
     if(this.goal&&!this.racing){
-     const n=Math.max(1,cells)
      this.confirmedNew=!this.graph.goals.includes(move(this.k,this.dir,n))
      this.graph.record(this.k,this.dir,n,[],true)
      this.revision++
@@ -523,7 +522,7 @@ class Pilot{
     if(this.white&&!this.front&&(this.center-this.anchor<.14||Math.abs((this.center-this.anchor)/.2-Math.round((this.center-this.anchor)/.2))>.18)){
      this.searchOrigin=yaw;this.scan=0;startTurn((this.lastSign||1)*.26,'搜线')
     }else if(!this.left&&!this.right&&this.front){this.clear();this.enter('循迹')}
-    else if(this.racing&&!this.patch&&Math.abs(this.center-this.anchor-.2*this.graph.nodes[this.k][this.dir].n)<.038&&
+    else if(this.racing&&!this.patch&&Math.abs(this.center-this.anchor-.2*this.graph.nodes[this.k]?.[this.dir]?.n)<.038&&
       ((this.fly&&this.front)||(!through&&[1,3].includes(mod(this.route[0]-this.dir))&&(mod(this.route[0]-this.dir)===1?this.left:this.right)))){
      let next=this.choose([this.front?this.dir:-1,this.left?mod(this.dir+1):-1,this.right?mod(this.dir-1):-1],false,Math.round((this.center-this.anchor)/.2))
      if(this.finished)return
@@ -1260,10 +1259,9 @@ class Pilot{
    if(this.white&&count&&travel<.04){this.enter('循迹');this.clear()}
    else if(this.black&&this.fullAt!==null&&dist-this.fullAt>=.06){
     this.center=this.fullAt+.07995
-    const cells=Math.round((this.center-this.anchor)/.2)
-    this.goal=move(this.k,this.dir,cells)!=='0,0'
+    const cells=Math.round((this.center-this.anchor)/.2),n=Math.max(1,cells)
+    this.goal=move(this.k,this.dir,n)!=='0,0'
     if(this.goal&&!this.racing){
-     const n=Math.max(1,cells)
      this.confirmedNew=!this.graph.goals.includes(move(this.k,this.dir,n))
      this.graph.record(this.k,this.dir,n,[],true)
      this.revision++
@@ -1277,7 +1275,7 @@ class Pilot{
     if(this.white&&!this.front&&(this.center-this.anchor<.14||Math.abs((this.center-this.anchor)/.2-Math.round((this.center-this.anchor)/.2))>.18)){
      this.searchOrigin=yaw;this.scan=0;startTurn((this.lastSign||1)*.26,'搜线')
     }else if(!this.left&&!this.right&&this.front){this.clear();this.enter('循迹')}
-    else if(this.racing&&!this.patch&&Math.abs(this.center-this.anchor-.2*this.graph.nodes[this.k][this.dir].n)<.038&&
+    else if(this.racing&&!this.patch&&Math.abs(this.center-this.anchor-.2*this.graph.nodes[this.k]?.[this.dir]?.n)<.038&&
       ((this.fly&&this.front)||(!through&&[1,3].includes(mod(this.route[0]-this.dir))&&(mod(this.route[0]-this.dir)===1?this.left:this.right)))){
      let next=this.choose([this.front?this.dir:-1,this.left?mod(this.dir+1):-1,this.right?mod(this.dir-1):-1],false,Math.round((this.center-this.anchor)/.2))
      if(this.finished)return
@@ -1463,7 +1461,7 @@ const fields={
 let p={...defaults},body,eye,floor,run=false,brake=false,rows,trail,last,remain
 const keys=Object.keys(fields)
 $('params').innerHTML=keys.map(k=>{let [name,min,max]=fields[k];return '<label>'+name+'<input required type="number" id="p_'+k+'" min="'+min+'" max="'+max+'" step="'+(['seed','delay'].includes(k)?1:'any')+'" value="'+p[k]+'"></label>'}).join('')
-$('form').onsubmit=e=>{e.preventDefault();let q=Object.fromEntries(keys.map(k=>[k,+$('p_'+k).value]));if(q.staticMu<q.slideMu||q.black>=q.white)return alert('静摩擦系数须 ≥ 动摩擦系数，黑反射率须低于白反射率');p=q;reset()}
+$('form').onsubmit=e=>{e.preventDefault();let q=Object.fromEntries(keys.map(k=>[k,+$('p_'+k).value]));if(q.staticMu<q.slideMu||q.black>=q.white)return alert(tr('静摩擦系数须 ≥ 动摩擦系数，黑反射率须低于白反射率'));p=q;reset()}
 $('restore').onclick=()=>{$('form').reset();p={...defaults};reset()}
 let pilot,archive={},key
 let deadline=0,matchId=0,level=1,csvParts=[],planVersion=-1,historyMaps={},trailOrigin=0
@@ -1591,7 +1589,7 @@ function advance(n){inputs();logControls();
  if(expired()&&!pilot.finished)stopRun("比赛时间用完")
 }
 function draw(){$('faultNow').textContent=(body.random?'随机注入 '+body.faultCount+' 次　':'')+(body.active?'⚠ '+body.active:'');window.paint3?.();const a=body;
- $('ir').innerHTML=eye.channels.map((z,i)=>'<div class="'+(eye.bits[i]?'on':'')+'" title="'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?'等待首次采样':'')+'">'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?'—':eye.bits[i])+'<span>'+Math.round(z.coverage*100)+'%</span></div>').join('')
+ $('ir').innerHTML=eye.channels.map((z,i)=>'<div class="'+(eye.bits[i]?'on':'')+'" title="'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?tr('等待首次采样'):'')+'">'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?'—':eye.bits[i])+'<span>'+Math.round(z.coverage*100)+'%</span></div>').join('')
  $('metrics').innerHTML=Object.entries({'时间 s':(a.tick/1000).toFixed(3),'轮速 RPM':a.omega.map(o=>(o*30/PI).toFixed(1)).join(' / '),'速度 m/s':a.v.toFixed(3),'航向 °':(a.yaw*180/PI).toFixed(1),'X / Y mm':[a.x,a.y].map(v=>Math.round(v*1000)).join(' / '),'轮胎状态':a.slip.map(v=>v?'滑动':'滚动').join(' / '),'电压 V / 电流 A':a.V.toFixed(2)+' / '+a.current.toFixed(2)}).map(([k,v])=>'<div class="row"><label>'+k+'</label><code>'+v+'</code></div>').join('')
  $('play').textContent=run?'暂停':'运行';
  $('pos').value=$('shift').value+' mm'
@@ -1601,7 +1599,7 @@ function draw(){$('faultNow').textContent=(body.random?'随机注入 '+body.faul
 }
 
 $('play').onclick=()=>{if(preview||!startClock())return;if(pilot.finished)reset();run=!run;last=performance.now();draw()}
-$('one').onclick=()=>{if(!startClock()||pilot.finished)return;run=false;advance(10);draw()}
+$('one').onclick=()=>{if(preview)return;if(!startClock()||pilot.finished)return;run=false;advance(10);draw()}
 $('reset').onclick=$('corner').onchange=$('scene').onchange=$('shift').oninput=reset
 $('center').onclick=()=>{$('shift').value=0;reset()}
 function header5(){return 'ms,left_pct,right_pct,brake,x_m,y_m,yaw_rad,v_m_s,yaw_rad_s,left_rpm,right_rpm,left_rad,right_rad,slip_l,slip_r,V,A,'+['IR','coverage','signal'].flatMap(k=>eye.bits.map((_,i)=>k+(i+1))).join(',')+',countL,countR,gz_deg_s,gyro_rad,prevL,speedL,intL,pwmL,targetL,prevR,speedR,intR,pwmR,targetR,error,last,deriv,integral,P,I,D,lostTicks,braking,base,fused_rad,enc_rad,done,staleL,staleR,fault,'+Object.keys(c).join(',')+',state,nodeX,nodeY,direction,odoX_m,odoY_m,position_error_mm'}
@@ -1609,7 +1607,7 @@ $('save').onclick=()=>{const head=header5()
  let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([head,'\n',...csvParts,rows.join('\n')],{type:'text/csv'}));link.download='phase5-'+$('scene').value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
 }
 const clone=structuredClone
-let book,parentBook,preview=false,playing=false,odo,selected=-1
+let loadingRecording=false,book,parentBook,preview=false,playing=false,odo,selected=-1
 function initBook(){
  book={id:Date.now(),frames:[],samples:[],end:0,edits:[],stops:[],origin:{plan:clone(plan6),angle:angle6,scene:$('scene').value,seed:+$('seedNum').value,corner:+$('corner').value,shift:+$('shift').value,p:clone(p),cfg:clone(pilot.cfg),race:pilot.racing,graph:clone(pilot.graph),c:clone(c)}}
  odo={x:body.x,y:body.y,h:body.yaw,l:0,r:0}
@@ -1806,7 +1804,7 @@ $('bundle').onclick=()=>{
 }
 $('file5').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;e.target.value=''
- if(competitive())return alert('请先切换到工程模式')
+ if(preview||loadingRecording)return; if(competitive())return alert(tr('请先切换到工程模式'))
  try{
   const rec=JSON.parse(await file.text()),o=rec.origin
   if(![5,6,8].includes(rec.version)||!Number.isSafeInteger(rec.end)||rec.end<0||!Array.isArray(rec.edits)||!Array.isArray(rec.stops))throw Error()
@@ -1816,21 +1814,22 @@ $('file5').onchange=async e=>{
   p=o.p;for(const k of keys)$('p_'+k).value=p[k]
   setPlan6(o.plan||[],o.angle||0);c=clone(o.c);syncControls();reset()
   if(o.race){archive[key]=Object.assign(new Graph(),o.graph);reset(true)}
+  const stops=rec.stops.slice().sort((a,b)=>a.at-b.at)
   let i=0
-  $('load5').disabled=true
+  loadingRecording=true;$('load5').disabled=true
   book.forkAt=rec.forkAt;const active=book
   while(body.tick<rec.end){
    if(active!==book)return
    while(rec.edits[i]?.at===body.tick){c=clone(rec.edits[i++].c);syncControls()}
-   let stop=rec.stops.find(z=>z.at===body.tick)
-   if(stop){stopRun(stop.reason);break}
+   const stop=stops.find(z=>z.at>=body.tick)
+   if(stop?.at===body.tick){stopRun(stop.reason);break}
    let t=body.tick
-   advance(Math.min(2500,rec.end-t,(rec.edits[i]?.at??Infinity)-t,(rec.stops[0]?.at??Infinity)-t))
+   advance(Math.min(2500,rec.end-t,(rec.edits[i]?.at??Infinity)-t,(stop?.at??Infinity)-t))
    if(t===body.tick)throw Error()
    if(t%25000===0){draw();await new Promise(resolve=>setTimeout(resolve,0))}
   }
   draw()
- }catch{alert('无法加载，请使用 Phase 5 的记录或 config.json')}finally{$('load5').disabled=false}
+ }catch{alert(tr('无法加载，请使用 Maze Lab V17 或兼容的历史记录 / config.json'))}finally{loadingRecording=false;$('load5').disabled=preview}
 }
 $('load5').onclick=()=>$('file5').click()
 
@@ -1888,8 +1887,31 @@ Object.assign(dictionary,{
  '红外 IR':'IR sensors','电源 Power':'Power','定位 Position mm':'Position (mm)','编码器 ENC':'Encoders','姿态 IMU':'Orientation (IMU)','Flood Fill · 洪泛':'Flood fill',
  '正在载入 3MF 装配…':'Loading assembly…','3D 加载失败':'3D view unavailable',
  '相对地图 · 橙色短线为未知出口，绿色为已知最优路线，多个终点节点表示同一黑块的不同入口':'Orange marks unexplored exits. Green shows the best known route. Several entrances can lead to the same goal.',
- '迷宫模拟器':'Simulator','三维装配':'CAD Viewer','等待首次采样':'Waiting for first sample'
+ '迷宫模拟器':'Simulator','三维装配':'CAD Viewer','等待首次采样':'Waiting for first sample',
+ '无法加载，请使用 Maze Lab V17 或兼容的历史记录 / config.json':'Load failed. Choose a Maze Lab V17 recording, compatible history file, or config.json.',
+ '请先切换到工程模式':'Switch to engineering mode first.',
+ '起点出线失败':'Failed to leave start','动作超时':'Maneuver timed out','终点位置异常':'Unexpected finish position',
+ '航向反馈冲突':'Heading conflict','探图预算用完':'Mapping budget exhausted','丢线停车':'Stopped after losing line',
+ '车身越界':'Out of bounds','误判终点':'False finish','达到批测时限':'Trial timed out',
+ '起点与朝向':'Start and heading','仿真倍速':'Simulation speed','切换语言':'Switch language',
+ '运行':'Run','暂停':'Pause','复位':'Reset','单步':'Step'
 })
+function tr(msg){return english?(dictionary[msg]??msg):msg}
+const attrOrig=new WeakMap(),TR_ATTRS=['title','placeholder','aria-label','alt']
+function trStr(v){let out=v;for(const w of words)if(out.includes(w))out=out.split(w).join(dictionary[w]);return out.replace(/(^|s)1 nodes/g,'$11 node')}
+function translateAttrs(el){
+ if(!el||el.nodeType!==1)return
+ let saved=attrOrig.get(el)
+ for(const a of TR_ATTRS){
+  const v=el.getAttribute(a)
+  if(v==null)continue
+  if(!english){if(saved&&a in saved){el.setAttribute(a,saved[a]);delete saved[a]};continue}
+  if(!/[一-龥]/.test(v))continue
+  if(!saved){saved={};attrOrig.set(el,saved)}
+  if(!(a in saved))saved[a]=v
+  el.setAttribute(a,trStr(saved[a]))
+ }
+}
 const words=Object.keys(dictionary).sort((a,b)=>b.length-a.length),originals=new WeakMap()
 let english=false
 function translate(root){
@@ -1905,13 +1927,13 @@ function translate(root){
   if(value.startsWith('自适应 ·'))value='Adaptive scoring favors nearby exits as the time budget shrinks.'
   for(const w of words)if(value.includes(w))value=value.split(w).join(dictionary[w])
   root.data=value.replace(/(^|\s)1 nodes\b/g,"$11 node")
- }else for(let n of root.childNodes)translate(n)
+ }else{translateAttrs(root);for(let n of root.childNodes)translate(n)}
 }
 new MutationObserver(changes=>{if(english)for(const x of changes)for(const n of x.addedNodes)translate(n)}).observe(document.querySelector('main'),{childList:true,subtree:true})
 $('lang').onclick=()=>{english=!english;document.documentElement.lang=english?'en':'zh';$('lang').textContent=english?'中文':'EN';translate(document.querySelector('main'));try{localStorage.setItem('bhbSim',english?'en':'zh')}catch{}}
 $('collapse').onclick=()=>{$('collapse').textContent=document.body.classList.toggle('wide')?'展开侧栏':'收起侧栏'}
 
-function frame(now){if(playing)seek(body.tick+Math.max(1,Math.round(Math.min(100,now-last)*parseFloat($('rate').value))),true);if(run&&expired())stopRun("比赛时间用完");if(run){remain+=Math.max(0,Math.min(100,now-last))*parseFloat($('rate').value);let n=Math.floor(remain);remain-=n;advance(n);draw()}last=now;requestAnimationFrame(frame)}
+function frame(now){if(playing)seek(body.tick+Math.max(1,Math.round(Math.min(100,now-last)*(parseFloat($('rate').value)||1))),true);if(run&&expired())stopRun("比赛时间用完");if(run){remain+=Math.max(0,Math.min(100,now-last))*(parseFloat($('rate').value)||1);let n=Math.floor(remain);remain-=n;advance(n);draw()}last=now;requestAnimationFrame(frame)}
 function createCase(job,seed){
  let n=seed>>>0
  function r(){n=(Math.imul(1664525,n)+1013904223)>>>0;return n/2147483648-1}
@@ -2071,7 +2093,7 @@ function setPlan6(plan,angle){
 $('angle6').oninput=list6
 $('add6').onclick=()=>{
  const type=get6('faultType'),value=num6('amount6'),channel=num6('channel6'),at=Math.round(num6('at6')*1000),duration=Math.round(num6('duration6')*1000)
- if(['amount6','at6','duration6'].some(k=>get6(k)==='')||at<0||duration<1||value<specs6[type][1]||value>specs6[type][2])return alert('请检查强度和时间范围')
+ if(['amount6','at6','duration6'].some(k=>get6(k)==='')||at<0||duration<1||value<specs6[type][1]||value>specs6[type][2])return alert(tr('请检查强度和时间范围'))
  draft6.push({type,value,channel,at,duration});list6()
 }
 $('commit6').onclick=()=>{if(!$('angle6').checkValidity())return $('angle6').reportValidity();if($('enable61').checked)for(const id of ['rate61','dur61','seed61'])if(!$(id).reportValidity())return;setPlan6(proposed(),num6('angle6'));reset()}
@@ -2080,19 +2102,19 @@ function trial6(){
  const box=$('trial6'),old=box.value;box.replaceChildren()
  result6.rows.forEach((r,i)=>{if(get6('filter6')==='all'||!r.ok)box.add(new Option([r.tag,r.strategy,'#'+r.seed,r.status,r.map_s+' s'].join(' · '),i))})
  if([...box.options].some(v=>v.value===old))box.value=old
- $('repro6').disabled=!box.options.length||!!worker6
+ $('repro6').disabled=preview||!box.options.length||!!worker6
 }
 $('filter6').onchange=()=>{if(result6)trial6()}
 function done6(){
  if(worker6)worker6.terminate()
- worker6=null;$('go6').disabled=false;$('cancel6').disabled=true;$('export6').disabled=!result6.rows.length
+ worker6=null;$('go6').disabled=preview;$('cancel6').disabled=true;$('export6').disabled=!result6.rows.length
  trial6()
 }
 $('cancel6').onclick=()=>{result6.cancelled=true;$('verdict6').textContent='已停止，保留已完成试次';done6()}
 $('go6').onclick=()=>{
- if(competitive()||preview||run)return alert('请先暂停并返回工程模式的实时末尾')
+ if(competitive()||preview||run)return alert(tr('请先暂停并返回工程模式的实时末尾'))
  for(let id of ['n6','limit6','seed6'])if(!get6(id)||!$(id).checkValidity())return $(id).reportValidity()
- if(pending())return alert('请先应用或清除故障')
+ if(pending())return alert(tr('请先应用或清除故障'))
  inputs()
  const job={mode:get6('mode6'),n:num6('n6'),seed:num6('seed6'),scene:get6('maps6')==='random'?'random':get6('scene'),corner:num6('corner'),angle:angle6,shift:num6('shift'),plan:clone(plan6),p:clone(p),c:clone(c),cfg:{strategy:get6('strategy'),stop:get6('finish'),metric:get6('metric'),budgetMs:num6('limit6')*1000},perturb:$('perturb6').checked,race:$('race6').checked}
  result6={job,rows:[],summary:[]}
@@ -2124,7 +2146,7 @@ $('apply6').onclick=()=>{
  Object.assign(c,result6.validation.candidate.params);syncControls();reset()
 }
 $('repro6').onclick=()=>{
- if(run||preview||competitive())return alert('请先暂停并返回工程模式的实时末尾')
+ if(run||preview||competitive())return alert(tr('请先暂停并返回工程模式的实时末尾'))
  const row=result6.rows[num6('trial6')],o=createCase(result6.job,row.seed)
  for(const id of ['kp','ki','kd'])o.c[id]=row[id]
  for(const [id,v] of Object.entries({scene:o.scene,seedNum:o.seed,shift:o.shift,corner:o.corner,finish:o.cfg.stop,metric:o.cfg.metric,strategy:row.strategy,budget:o.cfg.budgetMs/60000}))$(id).value=v
@@ -2205,7 +2227,7 @@ THE SOFTWARE.
  }
  const plane=box(track,[2000,14,2000],standard(0xf3f6f9,0,.82),[800,-7,-800])
  box(track,[2016,15,2016],standard(0xb8c1c8),[800,-15,-800])
- const ink=new T.MeshBasicMaterial({color:0x151b22}),lines=group(track)
+ const ink=new T.MeshBasicMaterial({color:0x151b22,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}),lines=group(track)
  const matShadow=(()=>{let cv=document.createElement('canvas');cv.width=cv.height=128;let c=cv.getContext('2d'),gr=c.createRadialGradient(64,64,6,64,64,64);gr.addColorStop(0,'#0009');gr.addColorStop(1,'#0000');c.fillStyle=gr;c.fillRect(0,0,128,128);return new T.MeshBasicMaterial({map:new T.CanvasTexture(cv),transparent:true,depthWrite:false})})()
  const shadow=mesh(root,new T.PlaneGeometry(220,270),matShadow,[0,.45,-44]);shadow.rotation.x=-Math.PI/2
  const trailGeo=new T.BufferGeometry(),positions=new T.BufferAttribute(new Float32Array(61000*3),3)
@@ -2245,7 +2267,7 @@ THE SOFTWARE.
   if(lastFloor!==floor){
    for(let m of lines.children)m.geometry.dispose()
    lines.clear();lastFloor=floor;n=0
-   for(let [x,y,u,v] of floor)box(lines,[(v-y)*1000,.25,(u-x)*1000],ink,[-500*(v+y),.13,-500*(u+x)])
+   for(let [x,y,u,v] of floor)box(lines,[(v-y)*1000,.25,(u-x)*1000],ink,[-500*(v+y),.13+(u-x>.05&&v-y>.05?.04:(v-y>u-x?.01:0)),-500*(u+x)])
   }
   if(renderedOrigin!==trailOrigin){renderedOrigin=trailOrigin;n=0}for(;n<trail.length;n++){positions.setXYZ(n,-1000*trail[n][1],1,-1000*trail[n][0]);odPos.setXYZ(n,-1000*trail[n][3],1.5,-1000*trail[n][2])}
   odPos.needsUpdate=true;odGeo.setDrawRange(0,n);odLine.visible=$('odo5').checked
