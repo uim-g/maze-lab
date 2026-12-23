@@ -2,7 +2,7 @@
 
 # 工程开发记录
 
-[系统架构](../ARCHITECTURE_CN.md) · [版本历史](../../CHANGELOG.md) · [仿真器文件](../../simulator/MazeSimulator-V17.html)
+[系统架构](../ARCHITECTURE_CN.md) · [版本历史](../../CHANGELOG_CN.md) · [仿真器文件](../../simulator/MazeSimulator-V17.html)
 
 本记录依据仓库源码和存档结果梳理设计变化。以下数字由留存的仿真试次重新统计。各节使用不同测试集，不能直接横向排名，也不能作为实车成绩。
 

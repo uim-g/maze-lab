@@ -37,6 +37,7 @@
 | [S1.1](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1) | 四角双朝向与四边随机入口，96 组全部完成探图和竞速。 | [MazeSimulator-Sprint-S1.1.html](https://github.com/uim-g/maze-lab/releases/download/v1.1.0-s1.1/MazeSimulator-Sprint-S1.1.html) | [↗](simulator/sprint/S1.1/starts.csv) |
 | [S1.1-Apple](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-apple) | 浅色响应式界面重组视角、遥测和导航区，Chrome 离线验证探图与回放。 | [MazeLab-Apple.html](https://github.com/uim-g/maze-lab/releases/download/v1.1.0-s1.1-apple/MazeLab-Apple.html) | [↗](simulator/sprint/S1.1-Apple/layout.js) |
 | [S1.1-Appearance](https://github.com/uim-g/maze-lab/releases/tag/v1.1.0-s1.1-appearance) | 支持跟随系统、深色与浅色。修正零格回起点、回放锁定、翻译、工具栏对齐和全屏按钮。Chrome 检查覆盖 390 与 1440 像素。 | [MazeLab-Apple-Dark.html](https://github.com/uim-g/maze-lab/releases/download/v1.1.0-s1.1-appearance/MazeLab-Apple-Dark.html) | [↗](simulator/sprint/S1.1-Appearance/verify.cjs) |
+| **V17（当前版本）** | 对齐 V17 几何参数（`79.95 mm` 红外前距、`20 mm` 线宽、19 组网格），统一模拟器与 CAD 查看器导航并补齐双语提示词翻译；修复返回起点误判终点、未定义图边访问、回放排序与并发保护、Orbit 视角 Z-fighting 及手机端 CAD 顶栏布局，新增 V17 回归测试集（4 张固定图 + 120 组随机图）。 | [在线运行](https://uim-g.github.io/maze-lab/) · [离线 HTML](simulator/MazeSimulator-V17.html) | [↗](simulator/tests/v17-regression.cjs) |
 
 ## 主控载板 PCB 里程碑
 
@@ -55,7 +56,7 @@
 
 | 版本 | 更新内容 | 核心文件 |
 |---|---|---|
-| **[Chassis V17（当前版本）](hardware/mechanical/cad/DESIGN_V17_CN.md)** | 双层 X 形骨架、8 mm 凸台、后移的红外模块与柔性排线。 | [在线预览](https://uim-g.github.io/maze-lab/cad/) · [3MF](hardware/mechanical/cad/03_Assembly_V17.3mf) · [离线 HTML](hardware/mechanical/cad/V17_Viewer.html) |
+| **[Chassis V17（当前版本）](hardware/mechanical/cad/DESIGN_V17_CN.md)** | 双层 X 形骨架、8 mm 凸台、后移的红外模块（`79.95 mm`）、柔性排线、可打印 STL 文件及经网表核对的 Rev B `J4` 引脚说明。 | [在线预览](https://uim-g.github.io/maze-lab/cad/) · [3MF](hardware/mechanical/cad/03_Assembly_V17.3mf) · [STL](hardware/mechanical/cad/README_CN.md) · [离线 HTML](hardware/mechanical/cad/V17_Viewer.html) |
 | **[Chassis V16](https://github.com/uim-g/maze-lab/blob/e79147ae2e5e39179459b9a3b6db0fcdd7f2ee68/hardware/mechanical/cad/README_CN.md)** | 修正 J4 线序、驱动插座和支架，含 19 组零件。 | [3MF](https://github.com/uim-g/maze-lab/blob/e79147ae2e5e39179459b9a3b6db0fcdd7f2ee68/hardware/mechanical/cad/03_Assembly_V16.3mf) · [3D](https://github.com/uim-g/maze-lab/blob/e79147ae2e5e39179459b9a3b6db0fcdd7f2ee68/hardware/mechanical/cad/V16_Viewer.html) |
 | **[Chassis V14（历史版本）](https://github.com/uim-g/maze-lab/releases/tag/cad-v14)** | V14 双层 PETG 底盘（`100 × 175 × 3 mm`、`R7`），匹配 `BHB_v1.0_RevB`（`72 × 68 mm` 孔距）、`M3×35 mm` 尼龙柱、八孔扩口红外遮光框与底窗快换电池仓，双板单实体水密且布尔零干涉（含线束包络 `155 × 179.53 × 80.52 mm`）。 | [01_Bottom_V14.3mf](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/01_Bottom_V14.3mf) · [02_Top_V14.3mf](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/02_Top_V14.3mf) · [V14_Viewer.html](https://github.com/uim-g/maze-lab/blob/e9758106d22075eb5eb80a8c41397e358062a0f1/hardware/mechanical/cad/V14_Viewer.html) · [设计稿](hardware/mechanical/docs/CHASSIS_DESIGN_V14_CN.md) |
 
