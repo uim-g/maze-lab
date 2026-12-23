@@ -11,7 +11,7 @@ This list describes **one robot** in the [3MF assembly](mechanical/cad/). Quanti
 | Inertial sensor | GY-521 with MPU6050 | 1 | Axis orientation and I²C interface |
 | Gearmotor | MC310 with encoder, nominal 7.4 V, 450 RPM, 1:20 | 2 | Output shaft, loaded speed and counts per wheel turn |
 | Motor driver | AT8236 dual-channel module, TK-MD320A V2.0 | 1 | Board revision, connector order and logic levels |
-| Logic carrier | Custom 2-layer PCB `BHB_v1.0_RevB`, `80.0 × 76.0 mm` (28 parts: OLED, 6 switches, buzzer driver, SS34, passives) | 1 | Final tapeout in [electronics/pcb/](electronics/pcb/); aligned with V17 top deck (`72 × 68 mm` holes) |
+| Logic carrier | Custom 2-layer PCB `BHB_v1.0_RevB`, `80.0 × 76.0 mm` (28 parts: OLED, 6 switches, buzzer driver, SS34, passives) | 1 | Rev B fabrication files in [electronics/pcb/](electronics/pcb/); aligned with V17 top deck (`72 × 68 mm` holes) |
 | Battery assembly | 2S EVE 18650 pack, nominal 3,500 mAh | 1 | Holder dimensions, mass and connector clearance |
 | Drive wheels | 65 × 26 mm with hubs | 2 | Hub fit and loaded rolling circumference |
 | Motor bracket | Shared 2 mm steel U-bracket | 1 | Hole spacing and axle alignment |

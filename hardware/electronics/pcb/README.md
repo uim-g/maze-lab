@@ -1,6 +1,6 @@
 [中文版](README_CN.md) · [Project home](../../../README.md)
 
-# Bugs Help Bugs Carrier PCB — v1.0 Rev B (Final Tapeout)
+# Bugs Help Bugs Carrier PCB — v1.0 Rev B
 
 > **Fabrication Notice**: Only use `Gerber_BHB_v1.0_RevB_FINAL.zip` from this folder (or the [`pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb) official Release) for manufacturing. Historical commits (`S01`–`P02`) are preserved strictly as engineering revision history and must **not** be fabricated.
 
@@ -15,7 +15,7 @@
 
 ## Files in This Folder
 
-- [`BHB_v1.0_RevB.epro2`](BHB_v1.0_RevB.epro2) — EasyEDA Pro native project (final tapeout)
+- [`BHB_v1.0_RevB.epro2`](BHB_v1.0_RevB.epro2) — EasyEDA Pro native project (Rev B source project)
 - [`Gerber_BHB_v1.0_RevB_FINAL.zip`](Gerber_BHB_v1.0_RevB_FINAL.zip) — JLCPCB-ready Gerber & Excellon manufacturing package
 - [`SCH_P1.png`](SCH_P1.png) — Final 28-component schematic
 - [`top.png`](top.png) / [`bottom.png`](bottom.png) — Top & bottom silkscreen/copper renders

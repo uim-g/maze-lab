@@ -2,14 +2,14 @@
 
 # V17 robot assembly
 
-**V17 is the released CAD revision.** Physical fit, printed strength and driving performance still need testing. Download the [offline 3D viewer](V17_Viewer.html) and open it in a browser. It contains the complete assembly and works without a server.
+**V17 is the released CAD revision.** Physical fit, printed strength and driving performance still need testing. Open the [online 3D viewer](https://uim-g.github.io/maze-lab/cad/), or download the [offline HTML viewer](V17_Viewer.html) to open locally without a server.
 
 ![V17 assembly with ribbon cables](Car.png)
 
 | File | Use |
 |---|---|
-| [Bottom deck](01_Bottom_V17.3mf) | Print flat with the ribs and infrared shroud facing up. |
-| [Top deck](02_Top_V17.3mf) | Print flat with all bosses facing up. Do not flip the file. |
+| [Bottom deck 3MF](01_Bottom_V17.3mf) / [STL](01_Bottom_V17.stl) | Printing. Print flat with the ribs and infrared shroud facing up. |
+| [Top deck 3MF](02_Top_V17.3mf) / [STL](02_Top_V17.stl) | Printing. Print flat with all bosses facing up. Do not flip the file. |
 | [Complete assembly](03_Assembly_V17.3mf) | Inspect the 19 assembly groups, mounting locations and wire routing. |
 | [17 individual component groups](parts/) | Inspect components outside the assembly. Their local origins differ from the installed positions. |
 

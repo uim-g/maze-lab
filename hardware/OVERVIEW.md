@@ -17,9 +17,9 @@
 
 | Top Render (`top.png`) | Bottom Render (`bottom.png`) |
 | :---: | :---: |
-| ![Top Render](../hardware/electronics/pcb/top.png) | ![Bottom Render](../hardware/electronics/pcb/bottom.png) |
+| ![Top Render](electronics/pcb/top.png) | ![Bottom Render](electronics/pcb/bottom.png) |
 
-[PCB folder & checklist](../hardware/electronics/pcb/) · [EasyEDA Pro project](../hardware/electronics/pcb/BHB_v1.0_RevB.epro2) · [Final Gerber ZIP](../hardware/electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28-part schematic](../hardware/electronics/pcb/SCH_P1.png) · [High-res renders & PDF](../hardware/electronics/pcb/renders/) · [Hardware release `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
+[PCB folder & checklist](electronics/pcb/) · [EasyEDA Pro project](electronics/pcb/BHB_v1.0_RevB.epro2) · [Final Gerber ZIP](electronics/pcb/Gerber_BHB_v1.0_RevB_FINAL.zip) · [28-part schematic](electronics/pcb/SCH_P1.png) · [High-res renders & PDF](electronics/pcb/renders/) · [Hardware release `pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb)
 
 - **`80.0 × 76.0 mm` (`R2`), 2-layer FR-4 (`1.6 mm`, `1 oz`)**, `72.0 × 68.0 mm` M3 mounting pattern, **28 parts / 141 pads / 34 nets / 237 tracks / 28 vias (`22 GND` stitching + `6 signal`) / 115 teardrops / 0 native DRC errors**.
 - **Power & Protection**: `D1 SS34` anti-backfeed diode, `2× 220µF/16V` bulk + `3× 100nF` decoupling; `J4.9/J4.11` (`3V3`) left `NC`; `R1/R2/R4` `DNP`; `R3` (`0Ω`) held open until `J4.10` is bench-verified at `8.4 V`.
@@ -29,10 +29,10 @@
 
 | Guide | What you can check |
 |---|---|
-| [Bill of materials](../hardware/BOM.md) | Quantities for one robot, part variants and substitution checks |
-| [Hardware design](../hardware/electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
-| [V17 engineering notes](../hardware/mechanical/cad/DESIGN_V17.md) | Current mounting dimensions, print orientation, clearances and harness checks. |
-| [Chassis V14 design & changelog](../hardware/mechanical/docs/CHASSIS_DESIGN_V14.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V17 changelog](../hardware/mechanical/docs/CHASSIS_CHANGELOG.md) |
-| [Reference dimension drawings](../hardware/reference/specs/) | Manufacturer mechanical dimension specs (`01`–`07`) used for CAD modeling |
+| [Bill of materials](BOM.md) | Quantities for one robot, part variants and substitution checks |
+| [Hardware design](electronics/DESIGN.md) | Deck layout, signal directions, power domains and clearances |
+| [V17 engineering notes](mechanical/cad/DESIGN_V17.md) | Current mounting dimensions, print orientation, clearances and harness checks. |
+| [Chassis V14 design & changelog](mechanical/docs/CHASSIS_DESIGN_V14.md) | Full V14 coordinate/hole table, IR shading shroud, battery tray & [V1–V17 changelog](mechanical/docs/CHASSIS_CHANGELOG.md) |
+| [Reference dimension drawings](reference/specs/) | Manufacturer mechanical dimension specs (`01`–`07`) used for CAD modeling |
 | [System architecture](../docs/ARCHITECTURE.md) | Sensor and control timing, data flow and calibration measurements |
 | [Engineering record](../docs/development/README.md) | Paired tests, failure cases and reproducible CAD comparisons |

@@ -1,6 +1,6 @@
 [English](README.md) · [项目首页](../../../README_CN.md)
 
-# Bugs Help Bugs 主控载板 PCB — v1.0 Rev B（最终打样版）
+# Bugs Help Bugs 主控载板 PCB — v1.0 Rev B（Rev B 制造版本）
 
 > **打样提示**：投板仅使用本目录（或官方 [`pcb-v1.0-revb`](https://github.com/uim-g/maze-lab/releases/tag/pcb-v1.0-revb) Release）内的 `Gerber_BHB_v1.0_RevB_FINAL.zip`。仓库历史提交（`S01`–`P02`）仅供工程演进追溯，**禁止投产**。
 
@@ -15,7 +15,7 @@
 
 ## 本目录文件
 
-- [`BHB_v1.0_RevB.epro2`](BHB_v1.0_RevB.epro2) — 嘉立创 EDA Pro 原生工程（最终打样版）
+- [`BHB_v1.0_RevB.epro2`](BHB_v1.0_RevB.epro2) — 嘉立创 EDA Pro 原生工程（Rev B 制造工程）
 - [`Gerber_BHB_v1.0_RevB_FINAL.zip`](Gerber_BHB_v1.0_RevB_FINAL.zip) — 嘉立创打样用 Gerber 与 Excellon 生产包
 - [`SCH_P1.png`](SCH_P1.png) — 28 器件定版原理图
 - [`top.png`](top.png) / [`bottom.png`](bottom.png) — 顶面与底面丝印/铜层渲染图

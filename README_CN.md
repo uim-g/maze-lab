@@ -21,7 +21,7 @@ V17 的传感器在轮轴前方 79.95 mm。以 20 mm 宽的黑线为例，传感
 | 项目 | 文件 |
 |---|---|
 | 硬件 | [物料清单](hardware/BOM_CN.md) · [尺寸与接线](hardware/OVERVIEW_CN.md) · [Rev B 载板](hardware/electronics/pcb/README_CN.md) |
-| 底盘 | [打印文件](hardware/mechanical/cad/README_CN.md) · [V17 设计说明](hardware/mechanical/cad/DESIGN_V17_CN.md) |
+| 底盘 | [打印文件（3MF / STL）](hardware/mechanical/cad/README_CN.md) · [V17 设计说明](hardware/mechanical/cad/DESIGN_V17_CN.md) |
 | 模拟器 | [构建与测试](simulator/README_CN.md) · [S1.1 深色版图文指南](docs/S1.1_CN.md) · [实验记录](docs/development/README_CN.md) |
 | 实车 | [固件进度](firmware/README_CN.md) · [版本记录](CHANGELOG_CN.md) |
 

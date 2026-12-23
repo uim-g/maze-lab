@@ -2,7 +2,7 @@
 
 # Maze Lab simulator
 
-Download [MazeSimulator-V17.html](MazeSimulator-V17.html) and open it in Chrome. Choose **Loop course**, press **Run** and wait for the robot to reach the goal. Use **Race saved route** to compare the two runs.
+Open the [online simulator](https://uim-g.github.io/maze-lab/) in your browser, or download [MazeSimulator-V17.html](MazeSimulator-V17.html) for offline use in Chrome. Choose **Loop course**, press **Run** and wait for the robot to reach the goal. Use **Race saved route** to compare the two runs.
 
 Press **5** to watch the sensors, **7** for a close view or **8** for the exploded assembly. Export the trace before reloading. The browser remembers your language but clears the map on reload.
 

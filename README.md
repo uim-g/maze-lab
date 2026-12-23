@@ -21,7 +21,7 @@ The V17 sensor row sits 79.95 mm ahead of the axle. When the sensor reaches the 
 | Project files | Where to start |
 |---|---|
 | Hardware | [Parts list](hardware/BOM.md) · [V17 dimensions and wiring](hardware/OVERVIEW.md) · [Rev B carrier PCB](hardware/electronics/pcb/) |
-| Chassis | [Print files](hardware/mechanical/cad/) · [Design notes](hardware/mechanical/cad/DESIGN_V17.md) |
+| Chassis | [Print files (3MF & STL)](hardware/mechanical/cad/) · [Design notes](hardware/mechanical/cad/DESIGN_V17.md) |
 | Simulator | [Build and test](simulator/) · [S1.1 guide and dark theme](docs/S1.1.md) · [Test records](docs/development/) |
 | Robot | [Firmware status](firmware/) · [Version history](CHANGELOG.md) |
 

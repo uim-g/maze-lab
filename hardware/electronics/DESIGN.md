@@ -2,9 +2,9 @@
 
 # Mechanical and electrical design
 
-[Parts list](../BOM.md) · [Interactive assembly](../mechanical/cad/V17_Viewer.html) · [System architecture](../../docs/ARCHITECTURE.md)
+[Parts list](../BOM.md) · [Online 3D viewer](https://uim-g.github.io/maze-lab/cad/) · [Offline viewer](../mechanical/cad/V17_Viewer.html) · [System architecture](../../docs/ARCHITECTURE.md)
 
-![Two-deck differential drive with illustrative cables](../../docs/images/Chassis_CAD.png)
+![V17 dual-deck robot chassis with ribbon cables](../../docs/images/V17.png)
 
 ## Mechanical layout
 
@@ -19,15 +19,36 @@ The table identifies signal direction and purpose. Pin numbers, connector orient
 | Signal | Direction | Interpretation and check |
 |---|---|---|
 | D1–D8 | IR array → MCU | `GPIO 4–7, 15–18` (`J3.5–J3.12`). Bench-confirmed `≤ 3.3 V` logic; `KEY`/`RST` active-low to `GND`. |
-| Left A/B, right A/B | Encoders → MCU | `GPIO 40/41` (left), `GPIO 38/39` (right) via `J4.5–J4.8`. Verify direction and counts per revolution. |
+| Left A/B, right A/B | Encoders → MCU | Interleaved on `J4.5–J4.8` (see table below): odd pins left (`GPIO 40/41`), even pins right (`GPIO 38/39`). Verify direction and counts per revolution. |
 | SDA, SCL | MCU ↔ IMU & OLED | `GPIO 8/9` shared I²C bus (`GY-521` on `J5`, `0.96"` OLED on `J6`). `R1/R2` (`4.7kΩ`) left `DNP` by default. |
-| Left and right input pairs | MCU → driver | `GPIO 10/11` (`L_IN1/2`), `GPIO 12/13` (`R_IN1/2`) via `J4.1–J4.4`. |
+| Left and right input pairs | MCU → driver | Interleaved on `J4.1–J4.4` (see table below): odd pins left (`GPIO 10/11`), even pins right (`GPIO 12/13`). |
 | Voltage observation | Driver sense → MCU | `GPIO 1` (`VIN_ADC`) via `J4.10` → `R3` (`0Ω`, hold open until `8.4 V` bench measurement) / `R4` (`DNP`). |
 | HMI & buzzer | Carrier ↔ MCU | `GPIO 2/14/21/47` (`UP/DN/L/R` diagonal switches) + `GPIO 42` (`MLT-7525` passive buzzer via `SS8050` low-side switch). |
 
+### `J4` motor driver header pinout (interleaved)
+
+Verified against the Rev B Gerber `FlyingProbeTesting.json` netlist:
+
+| J4 Pin | Signal | ESP32-S3 GPIO |
+|---|---|---|
+| J4.1 | `L_IN1` | GPIO 10 |
+| J4.2 | `R_IN1` | GPIO 12 |
+| J4.3 | `L_IN2` | GPIO 11 |
+| J4.4 | `R_IN2` | GPIO 13 |
+| J4.5 | `L_ENC_A` | GPIO 40 |
+| J4.6 | `R_ENC_A` | GPIO 38 |
+| J4.7 | `L_ENC_B` | GPIO 41 |
+| J4.8 | `R_ENC_B` | GPIO 39 |
+| J4.9 | NC on carrier | — |
+| J4.10 | `ADC_RAW` | GPIO 1 (via `R3`) |
+| J4.11 | NC on carrier | — |
+| J4.12 | `5 V` (`AT8236_5V`) | — |
+| J4.13 | `GND` | — |
+| J4.14 | `GND` | — |
+
 ## Power domains
 
-The finalized [`BHB_v1.0_RevB` carrier PCB](pcb/) separates `AT8236_5V` (feeding `J3` IR directly) from `ESP_5V` via a `D1 SS34` Schottky anti-backfeed diode, filtered by `2× 220µF/16V` (`C1/C2`) and `100nF` (`C3`). The passive buzzer (`MLT-7525`) is powered from `ESP_5V` through `R6` (`10Ω`) to avoid dipping the ESP32 onboard `3.3 V` LDO, which supplies only `MPU6050` (`J5`) and `OLED` (`J6`). Driver `3V3` pins (`J4.9/J4.11`) are explicitly `NC`.
+The [`BHB_v1.0_RevB` carrier PCB](pcb/) separates `AT8236_5V` (feeding `J3` IR directly) from `ESP_5V` via a `D1 SS34` Schottky anti-backfeed diode, filtered by `2× 220µF/16V` (`C1/C2`) and `100nF` (`C3`). The passive buzzer (`MLT-7525`) is powered from `ESP_5V` through `R6` (`10Ω`) to avoid dipping the ESP32 onboard `3.3 V` LDO, which supplies only `MPU6050` (`J5`) and `OLED` (`J6`). Driver `3V3` pins (`J4.9/J4.11`) are explicitly `NC`.
 
 ## Assembly review
 
