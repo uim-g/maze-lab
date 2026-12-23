@@ -14,7 +14,7 @@ fix('const words=Object.keys(dictionary)',`Object.assign(dictionary,{
  '起点出线失败':'Failed to leave start','动作超时':'Maneuver timed out','终点位置异常':'Unexpected finish position',
  '航向反馈冲突':'Heading conflict','探图预算用完':'Mapping budget exhausted','丢线停车':'Stopped after losing line',
  '车身越界':'Out of bounds','误判终点':'False finish','达到批测时限':'Trial timed out',
- '起点与朝向':'Start and heading','仿真倍速':'Simulation speed','切换语言':'Switch language',
+ '起点与朝向':'Start and heading','起点角落':'Start corner','仿真倍速':'Simulation speed','切换语言':'Switch language',
  '运行':'Run','暂停':'Pause','复位':'Reset','单步':'Step'
 })
 function tr(msg){return english?(dictionary[msg]??msg):msg}
@@ -54,6 +54,29 @@ ${hideUim}header{gap:16px!important;min-height:72px;padding:10px 3vw!important}
 .ml-nav .sep{opacity:.25;user-select:none}
 @media(max-width:720px){header{padding:10px 12px!important;gap:8px!important}.ml-nav{margin-left:0;width:100%;gap:10px;font-size:12px}header nav{width:100%;padding-top:6px;border-top:1px solid var(--line,#dde4e9)}}
 `)
+fix('</style>',`
+@media(max-width:620px){
+ .strip{gap:6px 12px;padding:8px 0;margin-bottom:14px}
+ .strip>details:first-of-type{margin-left:0}
+ .strip>details{font-size:13px}
+ #clock{font-size:12px}
+ #elapsed{flex:1 0 100%;font-size:12px;line-height:1.35}
+ .layout>section>nav:first-of-type{gap:6px}
+ .layout>section>nav:first-of-type label{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+ #seedNum{width:56px!important;min-width:52px}
+ #play{min-width:76px;margin-left:auto}
+ #options{gap:6px 10px;padding:8px 0}
+ #options label{font-size:11px;white-space:nowrap;gap:4px}
+ #expand{margin-left:auto;padding:4px 6px;font-size:11px}
+ #hud{max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #desk .row{gap:6px}
+ #desk button{padding:6px 8px;font-size:12px}
+}
+@media(max-width:480px){
+ #ir div{font-size:12px;padding:5px 0}
+ #ir span{font-size:9px;margin-top:4px}
+}
+</style>`)
 fix('<nav><button id="lang">',`<div class="ml-nav" aria-label="Maze Lab navigation"><a class="active" href="https://uim-g.github.io/maze-lab/" onclick="return false">迷宫模拟器</a><span class="sep">|</span><a href="https://uim-g.github.io/maze-lab/cad/" target="_blank" rel="noopener">三维装配</a><span class="sep">|</span><a href="https://github.com/uim-g/maze-lab" target="_blank" rel="noopener">GitHub</a></div><nav><button id="lang">`)
 fix(`'">'+eye.bits[i]+'<span>'+Math.round(z.coverage*100)+'%</span></div>'`,`'" title="'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?tr('等待首次采样'):'')+'">'+(a.tick===0&&eye.bits[i]===0&&z.coverage>0?'—':eye.bits[i])+'<span>'+Math.round(z.coverage*100)+'%</span></div>'`)
 return h
