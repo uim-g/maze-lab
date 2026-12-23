@@ -11,3 +11,8 @@ node sprint/S1.1/build.cjs
 node sprint/S1.1-Appearance/build.cjs
 node sprint/S1.1-Appearance/verify.cjs
 cmp MazeLab-Apple-Dark.html sprint/S1.1-Appearance/MazeLab-Apple-Dark.html
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+node v17.cjs "$tmp"
+cmp MazeSimulator-V17.html "$tmp"
+node tests/v17.cjs

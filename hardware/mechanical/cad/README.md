@@ -14,5 +14,4 @@
 | [17 individual component groups](parts/) | Inspect components outside the assembly. Their local origins differ from the installed positions. |
 
 Only the two deck files are intended for slicing. The [engineering notes](DESIGN_V17.md) cover all revisions since V16, dimensions, assembly hardware, clearance checks and remaining tests.
-
-The viewer controls use Chinese labels. Select **底板大 X** for the bare rear cutout, **支架透视** for the bracket overlay, **顶板两纵一横** for the upper ribs or **S 形缓坡** for the rib ends. Use **电机 6P**, **驱动 14P** and **红外 12P** for the three cable routes. Orange pins in the clearance views represent assumed solder projections.
+Use **Inspect** to check the bracket, ribs, connectors and wiring. Orange pins show an assumed 3 mm projection below the board. **Parts** controls all 19 groups. Press **Esc** to restore the assembly or **1–6** to change views. Select **中文** to switch languages.

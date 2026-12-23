@@ -2,7 +2,7 @@
 
 # Engineering record
 
-[System architecture](../ARCHITECTURE.md) · [Version history](../../CHANGELOG.md) · [Open the simulator](https://uim-g.github.io/maze-lab/)
+[System architecture](../ARCHITECTURE.md) · [Version history](../../CHANGELOG.md) · [Simulator file](../../simulator/MazeSimulator-V17.html)
 
 These notes trace design changes through public source files and archived results. The figures below are recalculations of stored simulation trials. Each section uses a different test set. The results do not measure a physical robot.
 
@@ -12,7 +12,7 @@ The [open-loop bench](../phases/Phase1.md) established wheel and optical behavio
 
 ### First-arrival comparison
 
-The [strategy table](../../README.md#exploration-strategies-compared) uses the [Phase 4.3 trials](../../simulator/tests/compare43.csv). Filter to `map=random` before grouping by `strategy`. Each group has 30 attempts. Count all attempts when reporting completion, then use `race_ok=1` for race times and `gap_pct=0` for a shortest route among finishes.
+The [strategy table](../S1.1.md#exploration-strategies-compared) uses the [Phase 4.3 trials](../../simulator/tests/compare43.csv). Filter to `map=random` before grouping by `strategy`. Each group has 30 attempts. Count all attempts when reporting completion, then use `race_ok=1` for race times and `gap_pct=0` for a shortest route among finishes.
 
 Hybrid and Adaptive both finished 30/30 with the same median race time of 29.92 s. Their median mapping times differed (36.3 s and 134.4 s), as did the number of shortest routes (26 and 29). A* found a shortest route on all 22 finishes, but eight attempts timed out. Comparing only successful races would hide that difference.
 

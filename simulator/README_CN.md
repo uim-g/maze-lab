@@ -1,16 +1,15 @@
 [English](README.md) · [项目首页](../README_CN.md)
 
-# Maze Lab 仿真器
+# Maze Lab 模拟器
 
-[在线体验](https://uim-g.github.io/maze-lab/) · [中文使用指南](../README_CN.md#start)
+下载 [MazeSimulator-V17.html](MazeSimulator-V17.html)，用 Chrome 打开。点击右上角「中文」，选择「闭环训练场」并运行。小车找到终点后，点击「按已知地图竞速」，观察第二次经过同一路口时的变化。
 
-使用支持 WebGL 2 的浏览器直接双击运行 `MazeLab-Apple-Dark.html`，或在本目录使用 Node.js 执行 `sh rebuild.sh` 按阶段重建。
+按 5 看传感器，按 7 看整车，按 8 看爆炸图。刷新后会保留语言偏好，但会清空地图。需要复盘时请先导出记录。
 
-| 路径 | 用途 |
-|---|---|
-| [MazeLab-Apple-Dark.html](MazeLab-Apple-Dark.html) | 单文件离线仿真成品 |
-| [physics/](physics/) · [navigation/](navigation/) | 车辆动力学与路径规划 |
-| [firmware/](firmware/) | 仿真用 C++ / WASM 控制器 |
-| [render/](render/) | Three.js 渲染与装配模型 |
-| [sprint/](sprint/) · [tests/](tests/) | 当前界面（`S1.1-Appearance`）、竞速实验与回归测试数据 |
-| [legacy/](legacy/) | 历史阶段构建脚本（`build*.cjs`）与增量补丁层（`v41`–`v9`） |
+## 构建与测试
+
+安装 Node.js 后，在仓库根目录运行 `sh simulator/rebuild.sh`。脚本会核对两个离线版本，再用四张固定地图测试探图和竞速。V17 使用[新版模型](render/v17/)，传感器前距为 79.95 mm，默认线宽为 20 mm。[测试脚本](tests/v17.cjs)直接读取 HTML 中的批测程序。
+
+## 旧版
+
+[S1.1 外观版](MazeLab-Apple-Dark.html)保留了深色主题和竞速实验。复现旧实验请看[图文指南](../docs/S1.1_CN.md)。旧模型和渲染器在 [render/](render/)，各阶段的构建脚本在 [legacy/](legacy/) 和 [sprint/](sprint/)。

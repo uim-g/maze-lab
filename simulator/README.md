@@ -1,16 +1,15 @@
-[中文版](README_CN.md) · [Project home](../README.md)
+[中文](README_CN.md) · [Project home](../README.md)
 
-# Maze Lab Simulator
+# Maze Lab simulator
 
-[Online demo](https://uim-g.github.io/maze-lab/) · [User guide](../README.md#start)
+Download [MazeSimulator-V17.html](MazeSimulator-V17.html) and open it in Chrome. Choose **Loop course**, press **Run** and wait for the robot to reach the goal. Use **Race saved route** to compare the two runs.
 
-Open `MazeLab-Apple-Dark.html` locally in any modern WebGL 2 browser, or run `sh rebuild.sh` from this directory with Node.js to rebuild all phases in sequence.
+Press **5** to watch the sensors, **7** for a close view or **8** for the exploded assembly. Export the trace before reloading. The browser remembers your language but clears the map on reload.
 
-| Path | Purpose |
-|---|---|
-| [MazeLab-Apple-Dark.html](MazeLab-Apple-Dark.html) | Self-contained offline simulator app |
-| [physics/](physics/) · [navigation/](navigation/) | Vehicle dynamics and route planning |
-| [firmware/](firmware/) | Simulated C++ / WASM controller |
-| [render/](render/) | Three.js renderer and 3D assembly mesh |
-| [sprint/](sprint/) · [tests/](tests/) | Current UI (`S1.1-Appearance`), racing experiments and regression tests |
-| [legacy/](legacy/) | Historical phase build scripts (`build*.cjs`) and incremental patch layers (`v41`–`v9`) |
+## Rebuild and test
+
+Run `sh simulator/rebuild.sh` from the repository root with Node.js. The script checks both offline builds and runs mapping and racing on four fixed tracks. V17 uses [the new mesh](render/v17/), a 79.95 mm sensor offset and a 20 mm line. The [test](tests/v17.cjs) reads the worker embedded in the HTML.
+
+## Earlier builds
+
+[S1.1 Appearance](MazeLab-Apple-Dark.html) includes the dark theme and sprint experiments. Use its [illustrated guide](../docs/S1.1.md) to reproduce those runs. The older renderer and mesh remain in [render/](render/), with build scripts in [legacy/](legacy/) and [sprint/](sprint/).
