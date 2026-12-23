@@ -84,6 +84,28 @@ small,label,p,#events,#options label{color:var(--sub)}b,output,code,#summary61{c
 /* Light header treatment for the original team artwork. */
 header .brand img{width:78px;height:auto;filter:grayscale(1) contrast(1.4) brightness(1.07);margin:-9px -5px -9px -9px}
 @media(max-width:620px){header .brand img{width:56px;margin:-5px -3px -5px -6px}}
+
+@media(max-width:620px){
+ .strip{gap:6px 12px;padding:8px 0;margin-bottom:14px}
+ .strip>details:first-of-type{margin-left:0}
+ .strip>details{font-size:13px}
+ #clock{font-size:12px}
+ #elapsed{flex:1 0 100%;font-size:12px;line-height:1.35}
+ .layout>section>nav:first-of-type{gap:6px}
+ .layout>section>nav:first-of-type label{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+ #seedNum{width:56px!important;min-width:52px}
+ #play{min-width:76px;margin-left:auto}
+ #options{gap:6px 10px;padding:8px 0}
+ #options label{font-size:11px;white-space:nowrap;gap:4px}
+ #expand{margin-left:auto;padding:4px 6px;font-size:11px}
+ #hud{max-width:calc(100% - 12px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ #desk .row{gap:6px}
+ #desk button{padding:6px 8px;font-size:12px}
+}
+@media(max-width:480px){
+ #ir div{font-size:12px;padding:5px 0}
+ #ir span{font-size:9px;margin-top:4px}
+}
 </style>
 <script type="text/plain" id="worker6">// SI units. x forward, y left, positive yaw CCW. Only optics has access to floor.
 const PI=Math.PI, clamp=(v,a,b)=>Math.max(a,Math.min(b,v))
@@ -1893,7 +1915,7 @@ Object.assign(dictionary,{
  '起点出线失败':'Failed to leave start','动作超时':'Maneuver timed out','终点位置异常':'Unexpected finish position',
  '航向反馈冲突':'Heading conflict','探图预算用完':'Mapping budget exhausted','丢线停车':'Stopped after losing line',
  '车身越界':'Out of bounds','误判终点':'False finish','达到批测时限':'Trial timed out',
- '起点与朝向':'Start and heading','仿真倍速':'Simulation speed','切换语言':'Switch language',
+ '起点与朝向':'Start and heading','起点角落':'Start corner','仿真倍速':'Simulation speed','切换语言':'Switch language',
  '运行':'Run','暂停':'Pause','复位':'Reset','单步':'Step'
 })
 function tr(msg){return english?(dictionary[msg]??msg):msg}
