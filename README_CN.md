@@ -4,7 +4,7 @@
 
 我们是 Bugs Help Bugs。为了弄清小车什么时候该转弯、遇到环路怎么选路，我们做了一个模拟器，把八路红外传感器的读数和小车走过的路线放在一起看。
 
-[![V17 双层底盘、电机驱动板、主控载板和排线](hardware/mechanical/cad/Car.png)](hardware/mechanical/cad/V17_Viewer.html)
+[![V17 双层底盘、电机驱动板、主控载板和排线](docs/images/V17.png)](hardware/mechanical/cad/V17_Viewer.html)
 
 ## 先跑一圈
 

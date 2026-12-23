@@ -4,7 +4,7 @@
 
 We’re Bugs Help Bugs. We built Maze Lab to test how our robot follows a line, recognises a junction and chooses a route through a maze.
 
-[![V17 chassis with its motor driver, carrier board and ribbon cables](hardware/mechanical/cad/Car.png)](hardware/mechanical/cad/V17_Viewer.html)
+[![V17 chassis with its motor driver, carrier board and ribbon cables](docs/images/V17.png)](hardware/mechanical/cad/V17_Viewer.html)
 
 ## Try a run
 
